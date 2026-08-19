@@ -1,0 +1,403 @@
+body {
+    margin: 0;
+    background: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow: hidden;
+}
+
+.video-container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: black;
+    overflow: hidden;
+    cursor: none;
+}
+
+video {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    z-index: 1;
+}
+
+/* --- OVERLAY & TOP INFO --- */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.4) 30%, transparent 100%);
+    opacity: 0;
+    transition: 0.3s ease;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.video-title {
+    position: absolute;
+    top: 25px;
+    left: 25px;
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+    opacity: 0;
+    transition: 0.3s;
+    z-index: 3;
+    letter-spacing: 0.5px;
+}
+
+.close-btn {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    opacity: 0;
+    transition: 0.3s;
+    z-index: 3;
+}
+
+/* --- MAIN CONTROLS UNIFIED --- */
+.controls {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 10px 25px 25px 25px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.7) 50%, transparent 100%);
+    opacity: 0;
+    transition: 0.3s ease;
+    z-index: 4;
+}
+
+.video-container.show-controls .controls,
+.video-container.show-controls .overlay,
+.video-container.show-controls .video-title,
+.video-container.show-controls .close-btn {
+    opacity: 1;
+}
+
+/* Progress Bar */
+.progress-container {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+#progress {
+    width: 100%;
+    height: 4px;
+    cursor: pointer;
+    accent-color: #ff0000;
+}
+
+/* --- BOTTOM CONTROLS GRID --- */
+.bottom-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.left-group {
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+
+.center-controls {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+}
+
+.right-controls {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+}
+
+/* --- BUTTONS & ICONS --- */
+.control-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s ease;
+}
+
+.control-btn svg {
+    width: 29px;
+    /* Pehle 28px tha, ab thoda aur bada kar diya */
+    height: 29px;
+    fill: white;
+    transition: transform 0.2s ease;
+}
+
+/* Play/Pause Button Centering Fix */
+.main-play {
+    width: 60px !important;
+    height: 60px !important;
+    background: rgba(255, 255, 255, 0.1) !important;
+    border: 2px solid rgba(255, 255, 255, 0.4) !important;
+    border-radius: 50% !important;
+    font-size: 22px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 0 !important;
+}
+
+.main-play:hover {
+    transform: scale(1.1);
+    border-color: #ff0000 !important;
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.3);
+}
+
+.control-btn:hover svg {
+    fill: #ff0000;
+    transform: scale(1.1);
+    /* Hover par halka sa zoom effect */
+}
+
+/* Volume Slider Logic */
+.volume-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.volume-slider {
+    width: 0;
+    opacity: 0;
+    transition: 0.3s ease;
+    accent-color: #ff0000;
+}
+
+.volume-container:hover .volume-slider {
+    width: 85px;
+    opacity: 1;
+}
+
+#timeDisplay {
+    color: #e0e0e0;
+    font-size: 14px;
+    margin-left: 15px;
+    font-variant-numeric: tabular-nums;
+}
+
+/* --- SETTINGS MENU (Sleek & Compact Fix) --- */
+.settings-menu {
+    position: absolute;
+    bottom: 85px;
+    right: 30px;
+    background: rgba(15, 15, 15, 0.95);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 8px 0;
+    display: none;
+    flex-direction: column;
+    width: 230px;
+    /* FIXED WIDTH - Isse menu phailta nahi hai */
+    z-index: 10;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+}
+
+.settings-item {
+    display: flex;
+    align-items: center;
+    padding: 10px 18px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.settings-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.settings-icon {
+    width: 20px;
+    height: 20px;
+    margin-right: 12px;
+    fill: #fff;
+    flex-shrink: 0;
+}
+
+.settings-label-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.settings-label {
+    font-size: 14px;
+    color: #ffffff;
+    font-weight: 500;
+}
+
+.settings-value {
+    font-size: 11px;
+    color: #b0b0b0;
+    margin-top: 1px;
+}
+
+.settings-arrow {
+    color: #666;
+    font-size: 16px;
+    margin-left: 8px;
+}
+
+
+
+/* --- LOADER --- */
+.loader {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 50px;
+    height: 50px;
+    border: 4px solid rgba(255, 255, 255, 0.1);
+    border-top: 4px solid #ff0000;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+    display: none;
+}
+
+@keyframes spin {
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+
+/* --- FINAL MOBILE RECOVERY FIX --- */
+
+@media (max-width: 480px) {
+
+    /* 1. Container ki height mobile bar ke hisaab se set ki */
+    .video-container {
+        height: 100dvh !important;
+        /* Dynamic Viewport Height */
+    }
+
+    /* 2. Controls ko thoda upar uthaya (Address bar se bachne ke liye) */
+    .controls {
+        bottom: 20px !important;
+        /* Niche se 20px upar */
+        padding: 0px 10px 0px 10px !important;
+        background: linear-gradient(transparent, rgba(0, 0, 0, 0.9) 80%) !important;
+        height: auto !important;
+        min-height: 110px !important;
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: flex-end !important;
+    }
+
+    /* 3. Progress bar aur buttons ke beech gap */
+    .progress-container {
+        margin-bottom: 20px !important;
+        width: 100% !important;
+    }
+
+    /* 4. Bottom icons ki layout */
+    .bottom-controls {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        width: 100% !important;
+    }
+
+    /* 5. Icons ka size (Mobile Friendly) */
+    .control-btn svg {
+        width: 22px !important;
+        height: 22px !important;
+    }
+
+    /* 6. Play button ko mobile par thoda chota kiya */
+    .main-play {
+        width: 45px !important;
+        height: 45px !important;
+        min-width: 45px !important;
+        font-size: 18px !important;
+    }
+
+    /* 7. Groups spacing fix */
+    .center-controls {
+        gap: 15px !important;
+        /* Gap kam kiya taaki sab screen par aaye */
+    }
+
+    .right-controls {
+        gap: 12px !important;
+    }
+
+    #timeDisplay {
+        font-size: 10px !important;
+        margin-left: 8px !important;
+        white-space: nowrap;
+    }
+
+    /* 8. Volume slider mobile par space khata hai, isliye chota kiya */
+    .volume-container:hover .volume-slider {
+        width: 50px !important;
+    }
+
+    /* Settings menu position for mobile */
+    .settings-menu {
+        bottom: 120px !important;
+        right: 15px !important;
+        width: 200px !important;
+    }
+}
+
+/* Landscape Mode Fix (Jab phone tedha ho) */
+@media (max-height: 480px) and (orientation: landscape) {
+    .controls {
+        bottom: 1px !important;
+        min-height: 80px !important;
+    }
+
+    .main-play {
+        width: 50px !important;
+        height: 50px !important;
+    }
+}
+
+/* --- MOBILE TAP HIGHLIGHT REMOVAL --- */
+
+Sabhi buttons aur clickable elements se blue highlight hatane ke liye
+button,
+.control-btn,
+.video-container,
+#playPause,
+#videoPlayer,
+.settings-item {
+    -webkit-tap-highlight-color: transparent !important;
+    /* Chrome, Safari, Android */
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0) !important;
+    outline: none !important;
+    /* Blue border hatane ke liye */
+    box-shadow: none !important;
+    /* Kisi bhi tarah ki shadow hatane ke liye */
+}
+
+/* Specifically play button ke liye taaki wo ekdam clean dikhe */
+.main-play:active,
+.main-play:focus {
+    background: rgba(255, 255, 255, 0.1) !important;
+    /* Tap karne par sirf halka white dikhega, blue nahi */
+    outline: none !important;
+}

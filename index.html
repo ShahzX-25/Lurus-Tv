@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-site-verification" content="Ug8fPyd1YvkQdSWEP45PUs6xhXGkRIBVsEcdzA_6pzE" />
+    <!-- Primary SEO -->
+    <title>LurusTV - Watch Movies, TV Shows & Animes Online...</title>
+    <meta name="description"
+        content="LurusTV is a premium OTT platform to watch latest movies, TV shows and animes online in HD quality. Stream anytime, anywhere.">
+    <meta name="keywords"
+        content="watch movies online, OTT platform, latest movies, TV shows, anime streaming, LurusTV">
+    <meta name="author" content="Lurus Studios">
+
+    <!-- Open Graph (Social Media SEO) -->
+    <meta property="og:title" content="LurusTV - Stream Movies & Shows Online">
+    <meta property="og:description" content="Watch unlimited movies, shows and animes in HD on LurusTV.">
+    <meta property="og:type" content="website">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/Images/icons.png">
+    <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          "name": "Lurus TV",
+          "url": "http://lurustv.cloud/"
+        }
+     </script>
+    <!-- CSS -->
+    <link rel="stylesheet" href="CSS/index.css">
+    <style>
+        /* Index page ke sabhi clickable items ke liye */
+        a,
+        button,
+        .movie-card,
+        img {
+            -webkit-tap-highlight-color: transparent !important;
+            outline: none !important;
+        }
+    </style>
+    <script>
+        // Ye script page load hone se pehle chal jayegi
+        (function () {
+            const hasSeenIntro = sessionStorage.getItem('intro-done');
+
+            // CSS inject kar rahe hain turant
+            const style = document.createElement('style');
+            if (hasSeenIntro) {
+                // Agar pehle dekh chuka hai: Intro hide karo, Home show karo
+                style.innerHTML = `
+            .intro { display: none !important; }
+            .home-content { display: block !important; opacity: 1 !important; transform: scale(1) !important; animation: none !important; }
+        `;
+            } else {
+                // Agar pehli baar hai: Intro show karo, Home hide rakho
+                style.innerHTML = `
+            .intro { display: flex !important; }
+            .home-content { display: none; }
+        `;
+            }
+            document.head.appendChild(style);
+        })();
+
+        // Baaki ka timer logic (Jab intro khatam ho jaye)
+        document.addEventListener('DOMContentLoaded', () => {
+            if (!sessionStorage.getItem('intro-done')) {
+                const homeContent = document.querySelector('.home-content');
+                const introOverlay = document.querySelector('.intro');
+
+                setTimeout(() => {
+                    // Home content ko dikhao
+                    if (homeContent) {
+                        homeContent.style.display = 'block';
+                        // Thodi der baad opacity badhao taaki smooth reveal ho
+                        setTimeout(() => { homeContent.style.opacity = '1'; }, 50);
+                    }
+
+                    // Intro ko memory mein save karo aur hide karo
+                    sessionStorage.setItem('intro-done', 'true');
+
+                    setTimeout(() => {
+                        if (introOverlay) introOverlay.style.display = 'none';
+                    }, 600); // Zoom-through khatam hone ka wait
+                }, 2800); // Jitna lamba tera intro animation hai
+            }
+        });
+    </script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CWH4NQGQ41"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-CWH4NQGQ41');
+    </script>
+
+</head>
+
+<body>
+
+
+    <!-- Intro Overlay -->
+    <div class="intro" id="intro-overlay" style="display: none;">
+        <h1 class="intro-text">LTV</h1>
+    </div>
+
+    <!-- ================= HEADER ================= -->
+    <header class="navbar">
+        <nav class="nav-container">
+            <h1 class="logo">Lurus <span>TV</span></h1>
+
+            <ul class="nav-links">
+                <li><a href="search.html"><svg width="20" height="20" viewBox="0,0,256,256">
+                            <g fill="currentColor" transform="scale(5.12,5.12)">
+                                <path
+                                    d="M21,3c-9.39844,0 -17,7.60156 -17,17c0,9.39844 7.60156,17 17,17c3.35547,0 6.46094,-0.98437 9.09375,-2.65625l12.28125,12.28125l4.25,-4.25l-12.125,-12.09375c2.17969,-2.85937 3.5,-6.40234 3.5,-10.28125c0,-9.39844 -7.60156,-17 -17,-17zM21,7c7.19922,0 13,5.80078 13,13c0,7.19922 -5.80078,13 -13,13c-7.19922,0 -13,-5.80078 -13,-13c0,-7.19922 5.80078,-13 13,-13z">
+                                </path>
+                            </g>
+                        </svg></a></li>
+                <li><a href="categories.html?category=movies">Movies</a></li>
+                <li><a href="categories.html?category=tvShows">Shows</a></li>
+                <li><a class="op" href="categories.html?category=animes">Animes</a></li>
+
+                <li>
+                    <a href="javascript:void(0)" id="openMyMenu">
+                        <svg width="22" height="22" viewBox="0,0,256,256">
+                            <g fill="currentColor" transform="scale(5.12,5.12)">
+                                <path d="M0,7.5v5h50v-5zM0,22.5v5h50v-5zM0,37.5v5h50v-5z"></path>
+                            </g>
+                        </svg>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <div id="sideDrawer"
+        style="position:fixed; top:0; right:-280px; width:260px; height:100%; background:#111; z-index:99999; transition:0.4s; display:flex; flex-direction:column; box-shadow:-5px 0 15px rgba(0,0,0,0.5); font-family:sans-serif;">
+        <div
+            style="padding:20px; background:#e50914; display:flex; justify-content:space-between; align-items:center; color:white;">
+            <span style="font-weight:bold;">Menu Bar</span>
+            <button id="closeMyMenu"
+                style="background:none; border:none; color:white; font-size:30px; cursor:pointer;">&times;</button>
+        </div>
+        <div style="display:flex; flex-direction:column; padding:10px 0;">
+            <style>
+                .drawer-link {
+                    color: white;
+                    padding: 15px 25px;
+                    text-decoration: none;
+                    border-bottom: 1px solid #222;
+                    transition: 0.3s;
+                }
+
+                .drawer-link:hover {
+                    background: #222;
+                    padding-left: 35px;
+                    color: #e50914;
+                }
+            </style>
+            <a href="categories.html?category=latestReleases" class="drawer-link">Latest Releases</a>
+            <a href="categories.html?category=bollywood" class="drawer-link">Bollywood</a>
+            <a href="categories.html?category=southIndian" class="drawer-link">South Indian</a>
+            <a href="categories.html?category=hollywood" class="drawer-link">Hollywood</a>
+            <a href="categories.html?category=action" class="drawer-link">Action</a>
+            <a href="categories.html?category=romance" class="drawer-link">Romance</a>
+            <a href="categories.html?category=horror" class="drawer-link">Horror</a>
+            <a href="categories.html?category=comedy" class="drawer-link">Comedy</a>
+        </div>
+    </div>
+
+    <div id="drawerOverlay"
+        style="position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.7); z-index:99998; display:none;">
+    </div>
+
+    <script>
+        // Inline script taaki file mismatch na ho
+        (function () {
+            const openBtn = document.getElementById('openMyMenu');
+            const closeBtn = document.getElementById('closeMyMenu');
+            const drawer = document.getElementById('sideDrawer');
+            const overlay = document.getElementById('drawerOverlay');
+
+            if (openBtn) {
+                openBtn.onclick = function () {
+                    drawer.style.right = "0";
+                    overlay.style.display = "block";
+                };
+            }
+
+            function hideMenu() {
+                drawer.style.right = "-280px";
+                overlay.style.display = "none";
+            }
+
+            if (closeBtn) closeBtn.onclick = hideMenu;
+            if (overlay) overlay.onclick = hideMenu;
+        })();
+    </script>
+
+    <!-- ================= CONTENT SECTION TEMPLATE ================= -->
+    <main>
+
+        <!-- =========== Movies Slider ================ -->
+        <section class="slider-section">
+            <div class="slider" aria-label="Featured Content">
+                <button class="prev">&#10094;</button>
+                <div class="slides">
+
+
+                    <a href="watch.html?id=Reacher">
+                        <img src="assets/Images/reac.jpg" alt="Movie 1">
+                    </a>
+                    <a href="watch.html?id=Godari Gattupaina">
+                        <img src="assets/Images/godari.jpg" alt="Movie 2">
+                    </a>
+                    <a href="watch.html?id=Aroopi">
+                        <img src="assets/Images/aroop.jpg" alt="Movie 3">
+                    </a>
+                    <a href="watch.html?id=In The Grey">
+                        <img src="assets/Images/inthe.jpg" alt="Movie 4">
+                    </a>
+                    <a href="watch.html?id=Batwara 1947">
+                        <img src="assets/Images/bateara.jpg" alt="Movie 5">
+                    </a>
+                    <a href="watch.html?id=Vampires of the Velvet Lounge">
+                        <img src="assets/Images/vampirs.jpg" alt="Movie 6">
+                    </a>
+
+
+
+                </div>
+
+
+                <button class="next">&#10095;</button>
+            </div>
+            <div class="dots"></div>
+        </section>
+
+        <!-- /* =============== Movie Cards ====================== */ -->
+
+        <!-- =========== Latest Release Cards ================ -->
+        <section class="latest-section">
+            <h2>Latest<a href="categories.html?category=latestReleases"> Releases ></a></h2>
+            <button class="l-prev">&#10094</button>
+            <div class="lcard">
+
+                <div>
+                    <a href="watch.html?id=Lenin">
+                        <img src="assets/Images/leninvv.jpg" alt="latest 13">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Liza, Liza, Skies Are Grey">
+                        <img src="https://image.tmdb.org/t/p/w400/ucp8mX2vqBChaoKPTeNLrt4qPYr.jpg" alt="latest 1">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Heartin">
+                        <img src="https://image.tmdb.org/t/p/w500/7xvMocNLZov64aOU1X3BRWawjD7.jpg" alt="latest 2">
+                    </a>
+                </div>
+
+                 <div>
+                    <a href="watch.html?id=Toy Story 5">
+                        <img src="https://image.tmdb.org/t/p/w500/ci5CieYTiOddV55qgdYebD4yOOM.jpg" alt="latest 3">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Jumper">
+                        <img src="https://image.tmdb.org/t/p/w400/vD6Q8CPglohe3KFj2DJRUHyp6Ql.jpg" alt="latest 4">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Stolen Girl">
+                        <img src="https://image.tmdb.org/t/p/w400/fZlNXEHZsBp7unqw009MeBbMv87.jpg" alt="latest 5">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Close to Me">
+                        <img src="https://image.tmdb.org/t/p/w400/nOGdCCuLdlEaAI8iFHseeLvoJUm.jpg" alt="latest 6">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Don’t Say Good Luck">
+                        <img src="https://image.tmdb.org/t/p/w500/w3NNwo7kImaJS7fL6YlBsJx0i6R.jpg" alt="latest 7">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Lanterns">
+                        <img src="https://image.tmdb.org/t/p/w500/sbBehMLO6Ge7Tbk374dIBtUjO6P.jpg" alt="latest 8">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Maa Inti Bangaram">
+                        <img src="https://image.tmdb.org/t/p/w500/v8JvcEmBfszcvEzwlB8FN1aPVaK.jpg" alt="latest 9">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=The Death of Robin Hood">
+                        <img src="https://image.tmdb.org/t/p/w500/92Tsfx7SFafOqWsotvrlJbHyehd.jpg" alt="latest 10">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Declassified: Operation Sindoor">
+                        <img src="https://image.tmdb.org/t/p/w500/w7eJIMCc4DRWM2o5HleNmy8ezKw.jpg" alt="latest 11">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Euphoria">
+                        <img src="https://image.tmdb.org/t/p/w500/8URM569W1ETAeGd33CPkrc6KF1O.jpg" alt="latest 12">
+                    </a>
+                </div>
+
+               
+
+
+
+            </div>
+
+            <button class="l-next">&#10095</button>
+        </section>
+
+        <!-- ================== Continue Watch ========= -->
+        <section id="continue-section" style="display: none;" class="movies-section">
+            <h2 class="section-title">Continue <span>Watching</span></h2>
+            <div class="slider-wrapper"> <button class="c-nav-btn c-l-prev">❮</button>
+                <div id="continue-container" class="ccards">
+                </div>
+                <button class="c-nav-btn c-l-next">❯</button>
+            </div>
+        </section>
+
+        <!-- =========== Movies Cards ================ -->
+        <section class="movies-section">
+            <h2>Top<a href="categories.html?category=movies"> Movies ></a></h2>
+            <button class="m-prev">&#10094</button>
+            <div class="mcard">
+
+                 <div>
+                    <a href="watch.html?id=Awarapan 2">
+                        <img src="https://image.tmdb.org/t/p/w500/l1rC9HMKvnKooIPVfNVN2Oukzx6.jpg" alt="Movie 13">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=The End of Oak Street">
+                        <img src="https://cdn.district.in/movies-assets/images/cinema/THE-END-OF-OAK-STREET-98f50b60-8fd8-11f1-96f0-d3487f5590bd.jpg"
+                            alt="Movie 14">
+                    </a>
+                </div>
+
+                 <div>
+                    <a href="watch.html?id=Batwara 1947">
+                        <img src="https://b.zmtcdn.com/data/edition_assets/17864545331433681.jpg" alt="Movie 1">
+                    </a>
+                </div>
+
+                 <div>
+                    <a href="watch.html?id=Honeymoon Express">
+                        <img src="https://image.tmdb.org/t/p/w400/uCt5k3coJbOF02hwXVT9gV59a2W.jpg" alt="Movie 2">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Vishwanath and Sons">
+                        <img src="https://cdn.district.in/movies-assets/images/cinema/Vishwanath-And-Sons-2e65d3f0-16d0-11f1-abbe-6dbadd0eb578.jpg"
+                            alt="Movie 3">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Moda Kavida Vaatavarana">
+                        <img src="https://image.tmdb.org/t/p/w500/7jTt2ctQElsjBsmHRoE36f1xiEv.jpg" alt="Movie 4">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Cocktail 2">
+                        <img src="https://occ-0-8407-2218.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABQnnZsyXnh7qUKRqz-4EdQMP2ElCwJUfrQ_76n4bxXpaBUjU_tFoMCdh2NWRA46EX2PuTO4bfN_dvebzK1cIGA7N2k6R5DFkzeqq.jpg?r=873"
+                            alt="Movie 5">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Aakhri Sawal">
+                        <img src="https://image.tmdb.org/t/p/w500/pabe4f0aT30qe6c8H6r8lAD1l3W.jpg" alt="Movie 6">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Achyuta Avataaram">
+                        <img src="https://image.tmdb.org/t/p/w500/hKp5WKKPrErrZ1XqAR8h3mt5kPe.jpg" alt="Movie 7">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Aroopi">
+                        <img src="https://image.tmdb.org/t/p/w500/eDFICKAMl1UdVSj3nYcp7QMrvAv.jpg" alt="Movie 8">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Bharat Bhhagya Viddhaata">
+                        <img src="https://image.tmdb.org/t/p/w500/57RMDlqWcoNnp0RjekNRH51N1hx.jpg" alt="Movie 9">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=G.D.N">
+                        <img src="https://image.tmdb.org/t/p/w500/aAbvbKbNU6YyYDZ5ntSQcOygliw.jpg" alt="Movie 10">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=In the Grey">
+                        <img src="https://image.tmdb.org/t/p/w500/dQgIcW6Th08kMRf2HBoYWoFE6OD.jpg" alt="Movie 11">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Our Hero, Balthazar">
+                        <img src="https://image.tmdb.org/t/p/w400/mxVTarvl5OLoU9YWIYygby6R0KI.jpg" alt="Movie 12">
+                    </a>
+                </div>
+
+               
+
+
+
+            </div>
+
+            <button class="m-next">&#10095</button>
+        </section>
+
+        <!-- =========== Shows Cards ================ -->
+        <section class="shows-section">
+            <h2>Tv<a href="categories.html?category=tvShows"> Shows ></a></h2>
+            <button class="s-prev">&#10094</button>
+            <div class="scard">
+
+                <div>
+                    <a href="watch.html?id=The Traitors">
+                        <img src="https://image.tmdb.org/t/p/w500/2w8S33Q71rpRrl57tq3I1gRPHb6.jpg" alt="Show 9">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=My Brilliant Career">
+                        <img src="https://image.tmdb.org/t/p/original/fhpa8B6USatHybK04XBbPAB6Mlz.jpg" alt="Show 10">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Spooky in Love">
+                        <img src="https://image.tmdb.org/t/p/w780/acVOH8Pr5LEZ7WKZCbzwNuHVr9x.jpg" alt="Show 11">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Reacher">
+                        <img src="https://image.tmdb.org/t/p/w500/f1VCQIG2iCyOookdgOzwtUpwWC0.jpg" alt="Show 12">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Our Sticky Love">
+                        <img src="https://image.tmdb.org/t/p/w500/tSZ4aFpTGc8Oj52SuzPUUZ7WKL0.jpg" alt="Show 1">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Operation Safed Sagar">
+                        <img src="https://image.tmdb.org/t/p/w500/f56PHAGbUFPmHMRippWWNpRgSao.jpg" alt="Show 2">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Vadhandhi">
+                        <img src="https://image.tmdb.org/t/p/w500/2EgR5kgv4yHbJpR3GutxzbGd4rw.jpg" alt="Show 3">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=My Life with the Walter Boys">
+                        <img src="https://image.tmdb.org/t/p/w400/5w09Tb1gnhxVYKXyMHLI7iivKGA.jpg" alt="Show 4">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=India’s Got Latent">
+                        <img src="https://image.tmdb.org/t/p/w500/eml0QA3zUMizBvrlfQKhWI0swVh.jpg" alt="Show 5">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=House of the Dragon">
+                        <img src="https://image.tmdb.org/t/p/w500/7V0Ebks0GgpKvQ7QbLAIdX5dos4.jpg" alt="Show 6">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Sterling Point">
+                        <img src="https://image.tmdb.org/t/p/w500/cThLWEGs6BEqY0QZMbU4FAeWwPT.jpg" alt="Show 7">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=The Apartment Job">
+                        <img src="https://image.tmdb.org/t/p/w500/fE8vX9aeIv7qkoC6ldcEbZA4Trk.jpg" alt="Show 8">
+                    </a>
+                </div>
+
+
+
+
+
+
+            </div>
+
+            <button class="s-next">&#10095</button>
+        </section>
+
+        <!-- =========== Anime Cards ================ -->
+
+        <section class="animes-section">
+            <h2>Hot<a href="categories.html?category=animes"> Animes ></a></h2>
+            <button class="a-prev">&#10094</button>
+            <div class="acard">
+
+                <div>
+                    <a href="watch.html?id=Daemons of the Shadow Realm">
+                        <img src="https://image.tmdb.org/t/p/w780/x9tqZfZLzu6T6q7wuySI8k7Qytf.jpg" alt="Anime 1">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Tamon’s B-Side">
+                        <img src="https://image.tmdb.org/t/p/w780/1iTCxEIK1xlmIXjHcLjt0UyOU8w.jpg" alt="Anime 2">
+                    </a>
+                </div>
+
+
+                <div>
+                    <a href="watch.html?id=Snowball Earth">
+                        <img src="https://image.tmdb.org/t/p/w780/rLin4VCC1QK7MDmeaSBZqw7SWRu.jpg" alt="Anime 3">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Sparks of Tomorrow">
+                        <img src="https://dnm.nflximg.net/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABaG4lYG0vyCgpf927LivRGqiUna3FsANUNJs_FVqRUap7Jwj3ImrIHTsSdz_DeacSJ-rwIYloIk6R9YJfY599zrQxiCyk0f3-vVX.jpg?r=294"
+                            alt="Anime 4">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Yowayowa Sensei">
+                        <img src="https://image.tmdb.org/t/p/w780/1WDp9RjN7odYw490WLNw79iceLa.jpg" alt="Anime 5">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Eren the Southpaw">
+                        <img src="https://image.tmdb.org/t/p/w780/AkhxnKGDcNKikr1xDP4mi1wpfEr.jpg" alt="Anime 6">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=An Observation Log of My Fiancée Who Calls Herself a Villainess">
+                        <img src="https://image.tmdb.org/t/p/w780/xlpYhXiyX52t6Dtg1fFN0CqLbK4.jpg" alt="Anime 7">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=The Warrior Princess and the Barbaric King">
+                        <img src="https://image.tmdb.org/t/p/w780/fv0Mr6ahZfmwksgDpVO46iMteA6.jpg" alt="Anime 8">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=The Angel Next Door Spoils Me Rotten">
+                        <img src="https://image.tmdb.org/t/p/w780/twCEEzmZZkgQIPXzw0JF350GO0P.jpg" alt="Anime 9">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Witch Hat Atelier">
+                        <img src="https://image.tmdb.org/t/p/w780/78m1Tv3suHmUryTI9VNPwKLKjHZ.jpg" alt="Anime 10">
+                    </a>
+                </div>
+
+
+
+
+
+
+
+
+
+
+            </div>
+
+            <button class="a-next">&#10095</button>
+        </section>
+
+        <!-- =========== Trending Cards ================ -->
+        <section class="blockbuster-section">
+            <h2>Trending <span>Now</span></h2>
+            <button class="b-prev">&#10094</button>
+            <div class="bcard">
+
+                <div>
+                    <a href="watch.html?id=Cocktail 2">
+                        <img src="https://occ-0-8407-2218.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABQnnZsyXnh7qUKRqz-4EdQMP2ElCwJUfrQ_76n4bxXpaBUjU_tFoMCdh2NWRA46EX2PuTO4bfN_dvebzK1cIGA7N2k6R5DFkzeqq.jpg?r=873" alt="Trending 5">
+                    </a>
+                </div>
+
+                 <div>
+                    <a href="watch.html?id=Jumper">
+                        <img src="https://image.tmdb.org/t/p/w400/vD6Q8CPglohe3KFj2DJRUHyp6Ql.jpg" alt="Trending 6">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Maa Inti Bangaram">
+                        <img src="https://image.tmdb.org/t/p/w500/v8JvcEmBfszcvEzwlB8FN1aPVaK.jpg" alt="Trending 7">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Awarapan 2">
+                        <img src="https://image.tmdb.org/t/p/w500/l1rC9HMKvnKooIPVfNVN2Oukzx6.jpg" alt="Trending 8">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Batwara 1947">
+                        <img src="https://b.zmtcdn.com/data/edition_assets/17864545331433681.jpg" alt="Trending 9">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=The End of Oak Street">
+                        <img src="https://cdn.district.in/movies-assets/images/cinema/THE-END-OF-OAK-STREET-98f50b60-8fd8-11f1-96f0-d3487f5590bd.jpg"
+                            alt="Trending 10">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=The Traitors">
+                        <img src="https://image.tmdb.org/t/p/w500/2w8S33Q71rpRrl57tq3I1gRPHb6.jpg" alt="Trending 1">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Aroopi">
+                        <img src="https://image.tmdb.org/t/p/w500/eDFICKAMl1UdVSj3nYcp7QMrvAv.jpg" alt="Trending 2">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=In The Grey">
+                        <img src="https://image.tmdb.org/t/p/w500/dQgIcW6Th08kMRf2HBoYWoFE6OD.jpg" alt="Trending 3">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="watch.html?id=Our Sticky Love">
+                        <img src="https://image.tmdb.org/t/p/w500/tSZ4aFpTGc8Oj52SuzPUUZ7WKL0.jpg" alt="Trending 4">
+                    </a>
+                </div>
+
+               
+
+
+
+
+
+            </div>
+
+            <button class="b-next">&#10095</button>
+        </section>
+
+        <!-- ===========  Categories Cards ================ -->
+        <section class="categories-section">
+            <h2>Categories</h2>
+            <button class="g-prev">&#10094</button>
+            <div class="gcards">
+
+                <div>
+                    <a href="categories.html?category=romance">
+                        <img
+                            src="https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/1112/1750239101112-a">
+                    </a>
+                </div>
+                <div>
+                    <a href="categories.html?category=action">
+                        <img src="https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/5302/1535302-a-e90748391e0d"
+                            alt=" Categories 1">
+                    </a>
+                </div>
+                <div>
+                    <a href="categories.html?category=horror">
+                        <img src="https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/5279/1535279-a-c92b487cb711"
+                            alt="Categories 2">
+                    </a>
+                </div>
+                <div>
+                    <a href="categories.html?category=animes">
+                        <img src="https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/2025/1750239042025-a"
+                            alt="Categories 3">
+                    </a>
+                </div>
+                <div>
+                    <a href="categories.html?category=adventure">
+                        <img src="https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/5301/1535301-a-9bb68bcd147c"
+                            alt="Categories 4">
+                    </a>
+                </div>
+                <div>
+                    <a href="categories.html?category=fantasy">
+                        <img src="https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/5282/1535282-a-ae97739962dc"
+                            alt="Categories 5">
+                    </a>
+                </div>
+                <div>
+                    <a href="categories.html?category=superhero">
+                        <img src="https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/8364/1538364-a-a3b574f36633"
+                            alt="Categories 6">
+                    </a>
+                </div>
+                <div>
+                    <a href="categories.html?category=crime">
+                        <img src="https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/5288/1535288-a-690bac400aa1"
+                            alt="Categories 7">
+                    </a>
+                </div>
+                <div>
+                    <a href="categories.html?category=drama">
+                        <img src="https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/5285/1535285-a-88035ca1ae69"
+                            alt="Categories 8">
+                    </a>
+                </div>
+                <div>
+                    <a href="categories.html?category=family">
+                        <img src="https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/5284/1535284-a-656c6b45a905"
+                            alt="Categories 9">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="categories.html?category=scienceFiction">
+                        <img src="https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/5259/1535259-a-6e0b7daffb29"
+                            alt="Categories 10">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="categories.html?category=comedy">
+                        <img src="https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/5292/1535292-a-5739f9c84b63"
+                            alt="Categories 11">
+                    </a>
+                </div>
+                <div>
+                    <a href="categories.html?category=kids">
+                        <img src="https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/5278/1535278-a-e9dbbe66922b"
+                            alt="Categories 12">
+                    </a>
+                </div>
+                <div>
+                    <a href="categories.html?category=historical">
+                        <img src="https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/5280/1535280-a-a1d64ccd7457"
+                            alt="Categories 13">
+                    </a>
+                </div>
+                <div>
+                    <a href="categories.html?category=thriller">
+                        <img src="https://img10.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/5246/1535246-a-27373cc1a222"
+                            alt="Categories 14">
+                    </a>
+                </div>
+
+            </div>
+
+
+
+            <button class="g-next">&#10095</button>
+        </section>
+
+    </main>
+
+    <!-- ===================== Footer Details ============= -->
+    <footer>
+        <section class="footer-details">
+            <div class="footer-box1">
+                <h4>About LTV</h4>
+                <ul>
+                    <li>Owned by Lurus.Pvt.Ltd</li>
+                    <li>Development Branch Lurus.Studios</li>
+                    <li>Location India/Delhi</li>
+                </ul>
+            </div>
+
+            <div class="footer-box22">
+                <h4>Accounts</h4>
+                <ul>
+                    <li>
+                        <a href="https://www.instagram.com/lurustv_official/reels/">
+                            <!-- Instagram -->
+                            <svg class="icon" viewBox="0 0 24 24">
+                                <path
+                                    d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm5 5a5 5 0 110 10 5 5 0 010-10zm6.5-.9a1.1 1.1 0 110 2.2 1.1 1.1 0 010-2.2z" />
+                            </svg>
+                            Instagram
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://www.facebook.com/profile.php?id=61570662718573">
+                            <!-- Facebook -->
+                            <svg class="icon" viewBox="0 0 24 24">
+                                <path
+                                    d="M22 12a10 10 0 10-11.5 9.9v-7H8v-3h2.5V9.5c0-2.5 1.5-4 3.8-4 1.1 0 2.2.2 2.2.2v2.4H15c-1.3 0-1.7.8-1.7 1.6V12H17l-.6 3h-3v7A10 10 0 0022 12z" />
+                            </svg>
+                            Facebook
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://www.youtube.com/@Lurustv_Latest">
+                            <!-- YouTube -->
+                            <svg class="icon" viewBox="0 0 24 24">
+                                <path
+                                    d="M23 12s0-3-1-4.3c-.6-.7-1.3-.9-2-.9C17.6 6.5 12 6.5 12 6.5h0s-5.6 0-8 .3c-.7 0-1.4.2-2 .9C1 9 1 12 1 12s0 3 1 4.3c.6.7 1.3.9 2 .9 2.4.3 8 .3 8 .3s5.6 0 8-.3c.7 0 1.4-.2 2-.9 1-1.3 1-4.3 1-4.3zM10 15.5v-7l6 3.5-6 3.5z" />
+                            </svg>
+                            YouTube
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer-box">
+                <h4>Support Team</h4>
+                <a href="mailto:support@lurustv.com">
+                    <svg class="icon" viewBox="0 0 24 24">
+                        <path
+                            d="M20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM20 8L12 13L4 8V6L12 11L20 6V8Z" />
+                    </svg>
+                    Email Support
+                </a>
+
+        </section>
+
+        <p class="copyright">
+            © 2026 LurusTV. All Rights Reserved.
+        </p>
+    </footer>
+    <!-- Java.script -->
+    <script src="JS/index.js" defer></script>
+
+</body>
+
+</html>
