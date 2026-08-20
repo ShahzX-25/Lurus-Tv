@@ -3,9 +3,9 @@ name: Lurus TV Auto Link Scraper
 on:
   schedule:
     # UTC Times for IST (6:00 AM, 1:00 PM, 6:00 PM IST)
-    - cron: '30 0 * * *'   # 6:00 AM IST
-    - cron: '30 7 * * *'   # 1:00 PM IST
-    - cron: '30 12 * * *'  # 6:00 PM IST
+    - cron: '30 0 * * *'   # 6:00 AM IST (00:30 UTC)
+    - cron: '30 7 * * *'   # 1:00 PM IST (07:30 UTC)
+    - cron: '30 12 * * *'  # 6:00 PM IST (12:30 UTC)
   
   # Manual trigger via GitHub Actions UI
   workflow_dispatch:
@@ -14,16 +14,15 @@ jobs:
   scrape-and-push:
     runs-on: ubuntu-latest
 
-    # GITHUB BOT KO WRITE ACCESS DENE KE LIYE
     permissions:
       contents: write
 
     steps:
       - name: Checkout Code
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
       - name: Setup Node.js Environment
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v4
         with:
           node-version: '20'
           cache: 'npm'
@@ -35,9 +34,9 @@ jobs:
       - name: Run Scrapers
         run: |
           echo "🚀 Starting Automated Scraping..."
-          node movieScraper.js
-          node showScraper.js
-          node animeScraper.js
+          node movieScraper.js || true
+          node showScraper.js || true
+          node animeScraper.js || true
 
       - name: Commit and Push Changes
         run: |
