@@ -12741,6 +12741,12 @@ const movies = [
           },
           // 4
           {
+            title: "Karambits and Pieces",
+            thumbnail: "https://m.media-amazon.com/images/S/pv-target-images/2d5b562dd92b3b70c624a4e5ec94a4a760d46e9696f86df6a802bd1f25d819c7._BR-6_AC_SX360_FMavif_PQ65_.jpg",
+            links: { "720p": "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/c5131ad7b6a1b53b36e927366bc67622", "1080p": "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/3a022f1e907c57766a400d59bb2bde6a" }
+          },
+          // 5
+          {
             title: "! More Eps Releasing Soon !",
             thumbnail: "https://img.freepik.com/premium-vector/coming-soon-banner-with-grunge-brush-stroke-vector-illustration_275806-2107.jpg",
             links: { "New Episodes Coming soon": "", }
@@ -12839,13 +12845,13 @@ const movies = [
           {
             title: "Episode 9",
             thumbnail: "https://occ-0-2590-3647.1.nflxso.net/dnm/api/v6/9pS1daC2n6UGc3dUogvWIPMR_OU/AAAABUPweZzOCFPAOqwyCxPY2b4UAs2zMtv1zJL4a6YtEF3BP3Yp6xdBglNmIRbiqXCB8jm8TlLmM1zH0iugZgeILBEdUs8wAJ3Y76i8cF92wOA5YUNAjtRGF9_s.webp?r=702",
-            links: { "720p": "https://pub-99ab51611fb343c8adf926302c492a7d.r2.dev/73bc02d0b25440c9bdd60eba5e9ae6e1?token=1786838835", "1080p": "https://3a771b2296d1c87878ede7f6b1346c1e.r2.cloudflarestorage.com/hub/45c68d6054415deb806823dfa3481196?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=eb323da762571bdb4777624ba6dd0424%2F20260819%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260819T111648Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E09.1080p.NF.WEB-DL.Multi.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=9faa49f13ecc94ad75d0818135523fb9dbafb96b0d88b18fc23dfa502f2d9206" }
+            links: { "720p": "https://pub-99ab51611fb343c8adf926302c492a7d.r2.dev/73bc02d0b25440c9bdd60eba5e9ae6e1?token=1786838835", "1080p": "https://3a771b2296d1c87878ede7f6b1346c1e.r2.cloudflarestorage.com/hub/45c68d6054415deb806823dfa3481196?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=eb323da762571bdb4777624ba6dd0424%2F20260820%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260820T005745Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E09.1080p.NF.WEB-DL.Multi.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=7cb051ace69755f58f11faaeedadae0e25ff792352bd8ca5487072e598d2b0fa" }
           },
           // 10
           {
             title: "Episode 10",
             thumbnail: "https://occ-0-2590-3647.1.nflxso.net/dnm/api/v6/9pS1daC2n6UGc3dUogvWIPMR_OU/AAAABYGICV6SoKVsOnjJB5Q7nX71Ex3v8ZcREtTEEnfJYdiCd0Tz647Tqw4Op-xOFrUaeyGCF19q59CZT4BeTXoVZ5NNgrLmTEvGIpIS0SbP6jup02Bq2LmzroIu.webp?r=c33",
-            links: { "720p": "https://3a771b2296d1c87878ede7f6b1346c1e.r2.cloudflarestorage.com/hub/e39d834d902332e93370de75446ed362?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=eb323da762571bdb4777624ba6dd0424%2F20260819%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260819T112627Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E10.720p.NF.WEB-DL.Multi.AAC2.0.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=5100c95e78c745a69bb572a13ca63b44ea39214d4acb7cdbc80c6774acd32467", "1080p": "https://3a771b2296d1c87878ede7f6b1346c1e.r2.cloudflarestorage.com/hub/190877538d7a97d70df22b079ee2bbc6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=eb323da762571bdb4777624ba6dd0424%2F20260819%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260819T113825Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E10.1080p.NF.WEB-DL.Multi.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=23bd327273837e56807eb03934da2bf198994a1cb5086105e1c1ca4926225bcc" }
+            links: { "720p": "https://3a771b2296d1c87878ede7f6b1346c1e.r2.cloudflarestorage.com/hub/e39d834d902332e93370de75446ed362?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=eb323da762571bdb4777624ba6dd0424%2F20260820%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260820T014030Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E10.720p.NF.WEB-DL.Multi.AAC2.0.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=d4b365facf82e5da2d34168d26b7adff600af22eea427e40eeb8c623db0ddd0b", "1080p": "https://3a771b2296d1c87878ede7f6b1346c1e.r2.cloudflarestorage.com/hub/190877538d7a97d70df22b079ee2bbc6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=eb323da762571bdb4777624ba6dd0424%2F20260820%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260820T013909Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E10.1080p.NF.WEB-DL.Multi.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=637011e571aad6d62c9455b3e478030ecdbd960fb5ebe1b5b423f60c38fcc1c9" }
           },
           // 11
           {
