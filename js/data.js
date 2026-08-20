@@ -121,6 +121,9 @@ const movies = [
 
 // =========================================This is creting ariya========>
 
+ 
+  
+
 
 
 
@@ -140,6 +143,79 @@ const movies = [
 
 
 //================= letest Releases Movie =====================\\
+
+ {
+  id: "Srinivasa Mangapuram",
+  title: "Srinivasa Mangapuram",
+  year: "2026",
+  imdb: "5.2",
+  type: "movie",
+  updatedAt: "2026-08-20 17:46",
+  category: ["movies","action","drama","romance","southIndian","latestReleases" ],
+  duration: "2h 29m",
+  description: "When Srinu arrives in Tirupati, he falls instantly for Manga, but she wants nothing to do with him...",
+  image: "https://image.tmdb.org/t/p/w500/fqV5a8SPAP0oW59MzMshIJra3r4.jpg",
+  banner: "https://m.media-amazon.com/images/S/pv-target-images/604bb283b3f5792e992cbffc89bd1ff0c3a3bab890dabac54ca51b56e5c7621c._SX1920_FMavif_PQ65_.jpg",
+
+  qualities: [
+
+    { name: "480p", size: "570MB", link: "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/4242ecc3468f775b6fbf90e84375e0af" },
+    { name: "720p 10Bit HEVC", size: "1.1GB", hubcloud: "https://hubcloud.cx/drive/ppnwvcvpkpxjpmc", link: "" },
+    { name: "720p x264", size: "1.4GB", link: "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/a4aca30fd3534ed4289f515b12836d3c" },
+    { name: "1080p 10Bit HEVC", size: "2.5GB", hubcloud: "https://hubcloud.cx/drive/memel3ldtvk3d0m", link: "" },
+    { name: "1080p x264", size: "3.2GB", link: "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/8a7c901c7fabdd2c65787deebf23eb92" },    
+    { name: "1440p MULTi WEB-DL", size: "12.8GB", hubcloud: "https://hubcloud.cx/drive/ariysraanmmbimi", link: "" },
+    { name: "4K[2160p]", size: "18.7GB", hubcloud: "https://hubcloud.cx/drive/qrf1lncik1rp9hq", link: "" },
+
+  ],
+
+
+
+  link: {
+
+    "480p": "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/4242ecc3468f775b6fbf90e84375e0af",
+    "720p": "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/a4aca30fd3534ed4289f515b12836d3c",
+    "1080p": "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/8a7c901c7fabdd2c65787deebf23eb92"
+
+  }
+
+},
+
+{
+  id: "Ranapati Shivray Swari Agra",
+  title: "Ranapati Shivray Swari Agra",
+  year: "2026",
+  imdb: "6.1",
+  type: "movie",
+  updatedAt: "2026-08-20 17:38",
+  category: ["movies","drama","historycal","latestReleases" ],
+  duration: "2h 47m",
+  description: "Ranapati Shivaray - Swari Agra is a historical drama based on the Agra epi...",
+  image: "https://image.tmdb.org/t/p/w500/qzsTOE3Jn09FDEZdpjGZ1oUEtR8.jpg",
+  banner: "https://m.media-amazon.com/images/S/pv-target-images/a8b9bc61452c8a78394ae4ee747664dad6654cc24ed947a00afe0f5e3f2ea619._SX1920_FMavif_PQ65_.jpg",
+
+  qualities: [
+
+    { name: "480p", size: "470MB", link: "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/88648601a21949a7bf837fcdc717da23" },
+    { name: "720p HEVC", size: "670MB", hubcloud: "https://hubcloud.cx/drive/9xejrtlmkmcmktp", link: "" },
+    { name: "720p x264", size: "1GB", link: "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/af3784e2d2a98953ac75a559ad608123" },
+    { name: "1080p HEVC", size: "1.5GB", hubcloud: "https://hubcloud.cx/drive/d1j1aggc81g07yy", link: "" },
+    { name: "1080p x264", size: "2.5GB", link: "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/09c985aa6ae52aba3b31d571388ee8cf" },    
+    { name: "1440p MULTi WEB-DL", size: "4.4GB", hubcloud: "https://hubcloud.cx/drive/flbhbghwglqaqq1", link: "" },
+
+  ],
+
+
+
+  link: {
+
+    "480p": "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/88648601a21949a7bf837fcdc717da23",
+    "720p": "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/af3784e2d2a98953ac75a559ad608123",
+    "1080p": "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/09c985aa6ae52aba3b31d571388ee8cf"
+
+  }
+
+},
 
 {
   id: "Dheeram",
@@ -190,9 +266,15 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "510MB", link: "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/ae6b52cc97e74ecb06532b3348d8d02f" },
-  { name: "720p x264", size: "1.2GB", link: "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/ac30fb5cf4b3558a23127288a94b0549" },
-  { name: "1080p x264", size: "3GB", link: "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/4dc8174dee0c6099d357f40fbb858572" }],
+    { name: "480p", size: "510MB", link: "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/ae6b52cc97e74ecb06532b3348d8d02f" },
+    { name: "720p HEVC", size: "900MB", hubcloud: "https://hubcloud.cx/drive/higgsoglg0vh1iu", link: "" },
+    { name: "720p x264", size: "1.2GB", link: "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/ac30fb5cf4b3558a23127288a94b0549" },
+    { name: "1080p HEVC", size: "2GB", hubcloud: "https://hubcloud.cx/drive/xj1xhvjufuu8vj1", link: "" },
+    { name: "1080p x264", size: "3GB", link: "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/4dc8174dee0c6099d357f40fbb858572" },    
+    { name: "1440p MULTi WEB-DL", size: "6.6GB", hubcloud: "https://hubcloud.cx/drive/fcdxeadxne35u5i", link: "" },
+    { name: "4K[2160p]", size: "9.4GB", hubcloud: "https://hubcloud.cx/drive/blxbdcxfixxfbau", link: "" },
+
+  ],
 
 
 
