@@ -2,10 +2,9 @@ name: Lurus TV Auto Link Scraper
 
 on:
   schedule:
-    # UTC Times for IST (6:00 AM, 1:00 PM, 6:00 PM IST)
+    # UTC Times for IST (6:00 AM, 1:00 PM IST)
     - cron: '30 0 * * *'   # 6:00 AM IST (00:30 UTC)
     - cron: '30 7 * * *'   # 1:00 PM IST (07:30 UTC)
-    - cron: '30 12 * * *'  # 6:00 PM IST (12:30 UTC)
   
   # Manual trigger via GitHub Actions UI
   workflow_dispatch:
