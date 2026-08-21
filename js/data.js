@@ -122,6 +122,11 @@ const movies = [
 // =========================================This is creting ariya========>
 
 
+  
+  
+  
+
+
 
 
 
@@ -143,6 +148,115 @@ const movies = [
 
 
 //================= letest Releases Movie =====================\\
+
+{
+  id: "Welcome to the Jungle",
+  title: "Welcome to the Jungle",
+  year: "2026",
+  imdb: "5.1",
+  type: "movie",
+  updatedAt: "2026-08-21 09:23",
+  category: ["movies","action","comedy","adventure","bollywood","latestReleases" ],
+  duration: "2h 42m",
+  description: "Follows a group of quirky characters gets stuck in a dangerous jungle duri...",
+  image: "https://image.tmdb.org/t/p/w400/1JlfUuvvX5xLP2LIDah4JhWUtTx.jpg",
+  banner: "https://img10.hotstar.com/image/upload/f_auto,q_auto/sources/r1/cms/prod/396/1787162060396-i",
+
+  qualities: [
+
+    { name: "480p", size: "550MB", link: "https://pub-bb3047cda4324954adc1d55b39aaeccc.r2.dev/c56cd43b0e0c1d81c425615db6809f38" },
+    { name: "720p HEVC", size: "1GB", hubcloud: "https://hubcloud.cx/drive/bke9dpkukp93zax", link: "https://ce73dcf1f1adf0d34e9368dc47a3a010.r2.cloudflarestorage.com/hub/fec6c7e0fc2a215c22dd120161fe5fec?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=1495fbd81e7b92b3f114eca664a8500b%2F20260821%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260821T031008Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Welcome.to.The.Jungle.2026.DS4K.720p.HEVC.Hindi.WEB-DL.5.1.ESub.x265-HDHub4u.Ag.mkv%22&X-Amz-Signature=7b558a75f13b74bb907fe6252d71a48c328b721fd2bbaf60695fbed4c2de6fea" },
+    { name: "720p x264", size: "1.4GB", link: "https://pub-bb3047cda4324954adc1d55b39aaeccc.r2.dev/a466eaaca31051311474e02eb173e465" },
+    { name: "1080p HEVC", size: "2.2GB", hubcloud: "https://hubcloud.cx/drive/jsjpthdvptrpbxx", link: "https://ce73dcf1f1adf0d34e9368dc47a3a010.r2.cloudflarestorage.com/hub/d3537e8c4fff398e205c59ce83f5f927?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=1495fbd81e7b92b3f114eca664a8500b%2F20260821%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260821T034724Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Welcome.to.The.Jungle.2026.DS4K.1080p.HEVC.Hindi.WEB-DL.5.1.ESub.x265-HDHub4u.Ag.mkv%22&X-Amz-Signature=d231e36cca1b43c8c2841b314a6129d298b41401e52cfc2f153f3997bab35a53" },
+    { name: "1080p x264", size: "3.1GB", link: "https://pub-bb3047cda4324954adc1d55b39aaeccc.r2.dev/9d30ebcddfa106e84384c07bdfdeb9d0" },    
+    { name: "1440p MULTi WEB-DL", size: "3.9GB", hubcloud: "https://hubcloud.cx/drive/suaimtpag01aori", link: "https://ce73dcf1f1adf0d34e9368dc47a3a010.r2.cloudflarestorage.com/hub/6f9aeecec26b4f545b6fa78f3d6b7f8f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=1495fbd81e7b92b3f114eca664a8500b%2F20260821%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260821T030946Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Welcome.to.the.Jungle.2026.1080p.JHS.WEB-DL.Hindi.DDP5.1.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=7059744a81681f04a709c9dd993963c8da40822172e7fc6e851f1ad7424a6d48" },
+    { name: "4K[2160p]", size: "15.2GB", hubcloud: "https://hubcloud.cx/drive/eeo1mridnbovwta", link: "https://ce73dcf1f1adf0d34e9368dc47a3a010.r2.cloudflarestorage.com/hub/c1f9f3ed3598f2b1b217c06720abdde7?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=1495fbd81e7b92b3f114eca664a8500b%2F20260821%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260821T034158Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Welcome.to.the.Jungle.2026.4K-2160p.SDR.JHS.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=32abae2d28dca6aedd32fa1c2c6f6175eb7814b3ecd1a551bbabd73c365788c5" },
+
+  ],
+
+
+
+  link: {
+
+    "480p": "https://pub-bb3047cda4324954adc1d55b39aaeccc.r2.dev/c56cd43b0e0c1d81c425615db6809f38",
+    "720p": "https://pub-bb3047cda4324954adc1d55b39aaeccc.r2.dev/a466eaaca31051311474e02eb173e465",
+    "1080p": "https://pub-bb3047cda4324954adc1d55b39aaeccc.r2.dev/9d30ebcddfa106e84384c07bdfdeb9d0"
+
+  }
+
+},
+
+{
+  id: "Mutiny",
+  title: "Mutiny",
+  year: "2026",
+  imdb: "5.6",
+  type: "movie",
+  updatedAt: "2026-08-21 08:59",
+  category: ["movies","action","thriller","hollywood","latestReleases" ],
+  duration: "English",
+  description: "After his billionaire industrialist boss is murdered in front of him, Cole Reed is set up to take...",
+  image: "https://b.zmtcdn.com/data/edition_assets/17866899467360655.jpg",
+  banner: "https://dx35vtwkllhj9.cloudfront.net/lionsgateus/mutiny/images/desktop_bg.jpg",
+
+  qualities: [
+
+    { name: "480p", size: "340MB", link: "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/251253a5cf6013caae3f0553f99b8298" },
+    { name: "720p 10Bit HEVC", size: "640MB", hubcloud: "https://hubcloud.cx/drive/gprnqwp1runjnkk", link: "https://cdn.valentine.guru/Mutiny.2026.720p.10Bit.English.WEB-DL.5.1.HEVC.x265-HDHub4u.Ms.mkv?token=bf8d7daccf3bd6bb23d05af5d9fa37da_19" },
+    { name: "720p x264", size: "900MB", link: "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/a325b7e5b087f48fbf699abe60fbe51b" },
+    { name: "1080p 10Bit HEVC", size: "1.5GB", hubcloud: "https://hubcloud.cx/drive/qb9x11dkdr119yl", link: "https://cdn.pongala.life/Mutiny.2026.1080p.10Bit.English.WEB-DL.5.1.HEVC.x265-HDHub4u.Ms.mkv?token=bf8d7daccf3bd6bb23d05af5d9fa37da_18" },
+    { name: "1080p x264", size: "1.9GB", link: "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/030bf72581d31ff37c49c968810b9cf5" },    
+    { name: "1440p MULTi WEB-DL", size: "4.4GB", hubcloud: "https://hubcloud.cx/drive/lgx52c2qfvzp2xz", link: "https://cdn.cocktail.beer/Mutiny.2026.1080p.AMZN.WEB-DL.English.DDP5.1.ESub.x264-HDHub4u.Ms.mkv?token=bf8d7daccf3bd6bb23d05af5d9fa37da_19" },
+
+  ],
+
+
+
+  link: {
+
+    "480p": "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/251253a5cf6013caae3f0553f99b8298",
+    "720p": "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/a325b7e5b087f48fbf699abe60fbe51b",
+    "1080p": "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/030bf72581d31ff37c49c968810b9cf5"
+
+  }
+
+},
+
+{
+  id: "Shera",
+  title: "Shera",
+  year: "2026",
+  imdb: "6.6",
+  type: "movie",
+  updatedAt: "2026-08-21 08:11",
+  category: ["movies","action","drama","latestReleases" ],
+  duration: "2h 23m",
+  description: "A young man returns home to the Punjab hoping for a peaceful life with his beloved, but instead he is...",
+  image: "https://image.tmdb.org/t/p/w500/6UIMSol55qPM3qrKnwFiIrQympd.jpg",
+  banner: "https://punjabifront.com/wp-content/uploads/2026/08/parmish-verma-Sonal-Chauhan.webp",
+
+  qualities: [
+
+    { name: "480p", size: "500MB", link: "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/ca4ff75047c53c6faf9cb9a5ea8fe5da" },
+    { name: "720p HEVC", size: "880MB", hubcloud: "https://hubcloud.cx/drive/80q11x7skx37hnp", link: "https://cdn.pongala.life/Shera.2026.720p.HEVC.Punjabi.WEB-DL.ESub.x265-HDHub4u.Ms.mkv?token=0776fada67efe9b0035077cd0e45c54e_112" },
+    { name: "720p x264", size: "1.2GB", link: "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/081ed420fd9d5a6898714062b5714436" },
+    { name: "1080p HEVC", size: "2GB", hubcloud: "https://hubcloud.cx/drive/kridvsur1skddex", link: "https://cdn.bunker.monster/Shera.2026.1080p.HEVC.Punjabi.WEB-DL.2.0.ESub.x265-HDHub4u.Ms.mkv?token=bf8d7daccf3bd6bb23d05af5d9fa37da_112" },
+    { name: "1080p x264", size: "2.7GB", link: "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/354e709b09278a175f85fd74f8976706" },    
+    { name: "1440p MULTi WEB-DL", size: "3.1GB", hubcloud: "https://hubcloud.cx/drive/y9qtq4n1rtnq4bq", link: "https://cdn.lenin.buzz/Shera.2026.1080p.KONE.WEB-DL.Punjabi.AAC2.0.ESub.x264-HDHub4u.Ms.mkv?token=012022caa3a6f7a54c8b65c8fa022f28_112" },
+
+  ],
+
+
+
+  link: {
+
+    "480p": "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/ca4ff75047c53c6faf9cb9a5ea8fe5da",
+    "720p": "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/081ed420fd9d5a6898714062b5714436",
+    "1080p": "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/354e709b09278a175f85fd74f8976706"
+
+  }
+
+},
 
 {
   id: "Srinivasa Mangapuram",
@@ -4453,8 +4567,8 @@ const movies = [
 
   qualities: [
   { name: "480p", size: "440MB", link: "https://pub-9bd2f279ccfc49ac89b3d87bd8d540f8.r2.dev/f6353d69a2d756f058ac39cd239f624b" },
-  { name: "720p x264", size: "1.1GB", link: "https://pub-9bd2f279ccfc49ac89b3d87bd8d540f8.r2.dev/0e1ee81a59fe224a6416834d3b985394" },
-  { name: "1080p x264", size: "2.4GB", link: "https://pub-9bd2f279ccfc49ac89b3d87bd8d540f8.r2.dev/c8f3f1d59d8e50a520f3a51a8d3c5442" }],
+  { name: "720p x264", size: "1.1GB", link: "https://pub-bb3047cda4324954adc1d55b39aaeccc.r2.dev/0e1ee81a59fe224a6416834d3b985394" },
+  { name: "1080p x264", size: "2.4GB", link: "https://pub-bb3047cda4324954adc1d55b39aaeccc.r2.dev/c8f3f1d59d8e50a520f3a51a8d3c5442" }],
 
 
 
@@ -4462,8 +4576,8 @@ const movies = [
   link: {
 
     "480p": "https://pub-9bd2f279ccfc49ac89b3d87bd8d540f8.r2.dev/f6353d69a2d756f058ac39cd239f624b",
-    "720p": "https://pub-9bd2f279ccfc49ac89b3d87bd8d540f8.r2.dev/0e1ee81a59fe224a6416834d3b985394",
-    "1080p": "https://pub-9bd2f279ccfc49ac89b3d87bd8d540f8.r2.dev/c8f3f1d59d8e50a520f3a51a8d3c5442"
+    "720p": "https://pub-bb3047cda4324954adc1d55b39aaeccc.r2.dev/0e1ee81a59fe224a6416834d3b985394",
+    "1080p": "https://pub-bb3047cda4324954adc1d55b39aaeccc.r2.dev/c8f3f1d59d8e50a520f3a51a8d3c5442"
 
   }
 
@@ -5677,41 +5791,6 @@ const movies = [
     "480p": "https://hub.latent.click/b50f9178e0055c94e81b94a967394c0c",
     "720p": "https://hub.latent.click/6d7aebfd6d21e8a0943a8cda8930f6b8?token=1782450755",
     "1080p": "https://hub.latent.click/81905feea240f6721cbc63116a696a9c?token=1782445565"
-
-  }
-
-},
-
-{
-  id: "Welcome to the Jungle",
-  title: "Welcome to the Jungle",
-  year: "2026",
-  imdb: "5.1",
-  type: "movie",
-  updatedAt: "2026-06-25 10:04",
-  category: ["movies", "action", "adventure", "comedy", "crime", "bollywood", "latestReleases"],
-  duration: "2h 31m",
-  description: "Follows a group of quirky characters gets stuck in a dangerous jungle during a...",
-  image: "https://image.tmdb.org/t/p/w500/1JlfUuvvX5xLP2LIDah4JhWUtTx.jpg",
-  banner: "https://assets-in.bmscdn.com/discovery-catalog/events/et00369379-mclvlpffka-landscape.jpg",
-
-  qualities: [
-  { name: "480p", size: "540MB", link: "https://hub.latent.click/85ccf61f9f2922470cc554d4e480d671" },
-  { name: "720p HEVC", size: "880MB", link: "https://hub.latent.click/fe324500e3d386d03c6ce8128bbebc43?token=1782446035" },
-  { name: "720p x264", size: "1.3GB", link: "https://hub.latent.click/46cadd5cc81b23309e314036fb98ca2c?token=1782444649" },
-  { name: "1080p HEVC", size: "2GB", link: "https://hub.latent.click/e767b1044edce5dd8c736f04dad15ad9?token=1782444288" },
-  { name: "1080p x264", size: "3GB", link: "https://hub.latent.click/d08ce1fc3f8c4aa36fd06c8b4dfa0263?token=1782443705" },
-  { name: "HQ-Rip 1080p", size: "8.1GB", link: "https://hub.latent.click/b9b0906b3623eabc98a66480f97d44a2?token=1782446553" },
-  { name: "HQ 1080p", size: "16GB", link: "https://hub.latent.click/6e484d135ed6bf1d585b9fcc55c00b66?token=1782444707" }],
-
-
-
-
-  link: {
-
-    "480p": "https://hub.latent.click/85ccf61f9f2922470cc554d4e480d671",
-    "720p": "https://hub.latent.click/46cadd5cc81b23309e314036fb98ca2c?token=1782444649",
-    "1080p": "https://hub.latent.click/d08ce1fc3f8c4aa36fd06c8b4dfa0263?token=1782443705"
 
   }
 
@@ -8873,42 +8952,6 @@ const movies = [
   }
 
 },
-
-
-{
-  id: "War of Shera",
-  title: "War of Shera",
-  year: "2026",
-  imdb: "7.4",
-  type: "movie",
-  updatedAt: "2026-05-20 17:44",
-  category: ["movies", "action", "drama", "latestReleases"],
-  duration: "2h 18m",
-  description: "A young man returns home to the Punjab hoping for a peaceful life with his beloved, but...",
-  image: "https://catimages.org/images/2026/05/20/Shera-2026-HDHub4u.Ms.jpg",
-  banner: "https://m.media-amazon.com/images/M/MV5BZTRmN2IwYzctNGI5NC00ZTZmLTlmZmItN2RjMmEyNzIwNTI4XkEyXkFqcGc@._V1_FMjpg_UX1920_.jpg",
-
-  qualities: [
-  { name: "480p", size: "500MB", link: "https://video-downloads.googleusercontent.com/ADGPM2mDNi433aJuyQKM1nJrqiC-A5DrDN7igZqqAw4IxPvF5ONKb2RpKHEOdrSW3gL7ylYBNo8aycxpGlyBXGUHeoibCf_VALrhGGVPy9co1WWbGcCXtDuSdCM1sO3w72zs5DA50qwpE3VAQCH-ZOrjxChx_PJQgU9UrBAGbG54PKkTJ2ijkhHmA-Pmc7cvswARFYY6qOofAiigOTec6GCGUyS2j2foX6UXyakor1C7MEWuNUKInp0" },
-
-  { name: "720p x264", size: "1.2GB", link: "https://hub.homelander.buzz/d6f7e7a2e00eef4c4c64f2ba887240b8?token=1779277577" },
-
-  { name: "1080p x264", size: "2.7GB", link: "https://hub.homelander.buzz/a220f0e7366d63e167034e4e8d55aff6?token=1779278191" },
-  { name: "HQ 1080p", size: "6GB", link: "https://hub.homelander.buzz/bedb76f60c3450a7ec6b8d3b80a4e45d?token=1779277572" }],
-
-
-
-  link: {
-
-
-    "720p": "https://hub.homelander.buzz/d6f7e7a2e00eef4c4c64f2ba887240b8?token=1779277577",
-    "1080p": "https://hub.homelander.buzz/a220f0e7366d63e167034e4e8d55aff6?token=1779278191"
-
-  }
-
-},
-
-
 
 {
   id: "Lee Cronin’s The Mummy",
@@ -12820,6 +12863,24 @@ const movies = [
     },
     // 4
     {
+      title: "Episode 4",
+      thumbnail: "https://m.media-amazon.com/images/S/pv-target-images/a9b05efc3af0884b3f35a60313201107911ce4eabb33c71cc358115ed24b4f0e._BR-6_AC_SX360_FMavif_PQ65_.jpg",
+      links: { "720p": "https://pub-bb3047cda4324954adc1d55b39aaeccc.r2.dev/2944071f0fe31d4a48e8dd2d310dc533", "1080p": "https://pub-bb3047cda4324954adc1d55b39aaeccc.r2.dev/6034707ef7b99966ec5ca4406581f413" }
+    },
+    // 5
+    {
+      title: "Episode 5",
+      thumbnail: "https://m.media-amazon.com/images/S/pv-target-images/4142b575b54a4c91db62ba4c4fae1583ca5e9c69274597f3fc67239b4a76eb43._BR-6_AC_SX360_FMavif_PQ65_.jpg",
+      links: { "720p": "https://pub-bb3047cda4324954adc1d55b39aaeccc.r2.dev/e2dee090cbfe1264c06f80c9af96c74b", "1080p": "https://pub-bb3047cda4324954adc1d55b39aaeccc.r2.dev/8ca6305652e3d38d31f382d9e0ef8454" }
+    },
+    // 6
+    {
+      title: "Episode 6",
+      thumbnail: "https://m.media-amazon.com/images/S/pv-target-images/d60fce5ad8d566d07eec4619dc741d756ea42ca1c052ebde85bd917abc2f1975._BR-6_AC_SX360_FMavif_PQ65_.jpg",
+      links: { "720p": "https://pub-bb3047cda4324954adc1d55b39aaeccc.r2.dev/1a36d2ad773e27ee6a4be70fb5e893d4", "1080p": "https://pub-bb3047cda4324954adc1d55b39aaeccc.r2.dev/e6ec463ec46e810daf9e97062b3ccd03" }
+    },
+    // 7
+    {
       title: "! New Eps Every Week !",
       thumbnail: "https://img.freepik.com/premium-vector/coming-soon-banner-with-grunge-brush-stroke-vector-illustration_275806-2107.jpg",
       links: { "New Episodes Coming soon": "" }
@@ -12988,13 +13049,13 @@ const movies = [
     {
       title: "Episode 9",
       thumbnail: "https://occ-0-2590-3647.1.nflxso.net/dnm/api/v6/9pS1daC2n6UGc3dUogvWIPMR_OU/AAAABUPweZzOCFPAOqwyCxPY2b4UAs2zMtv1zJL4a6YtEF3BP3Yp6xdBglNmIRbiqXCB8jm8TlLmM1zH0iugZgeILBEdUs8wAJ3Y76i8cF92wOA5YUNAjtRGF9_s.webp?r=702",
-      links: { "720p": "https://pub-99ab51611fb343c8adf926302c492a7d.r2.dev/73bc02d0b25440c9bdd60eba5e9ae6e1?token=1786838835", "1080p": "https://3a771b2296d1c87878ede7f6b1346c1e.r2.cloudflarestorage.com/hub/45c68d6054415deb806823dfa3481196?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=eb323da762571bdb4777624ba6dd0424%2F20260820%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260820T005745Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E09.1080p.NF.WEB-DL.Multi.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=7cb051ace69755f58f11faaeedadae0e25ff792352bd8ca5487072e598d2b0fa" }
+      links: { "720p": "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/73bc02d0b25440c9bdd60eba5e9ae6e1?token=1787202094", "1080p": "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/a319dcfa320fd33a72b04329dd3c526b?token=1787278200" }
     },
     // 10
     {
       title: "Episode 10",
       thumbnail: "https://occ-0-2590-3647.1.nflxso.net/dnm/api/v6/9pS1daC2n6UGc3dUogvWIPMR_OU/AAAABYGICV6SoKVsOnjJB5Q7nX71Ex3v8ZcREtTEEnfJYdiCd0Tz647Tqw4Op-xOFrUaeyGCF19q59CZT4BeTXoVZ5NNgrLmTEvGIpIS0SbP6jup02Bq2LmzroIu.webp?r=c33",
-      links: { "720p": "https://3a771b2296d1c87878ede7f6b1346c1e.r2.cloudflarestorage.com/hub/e39d834d902332e93370de75446ed362?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=eb323da762571bdb4777624ba6dd0424%2F20260820%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260820T014030Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E10.720p.NF.WEB-DL.Multi.AAC2.0.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=d4b365facf82e5da2d34168d26b7adff600af22eea427e40eeb8c623db0ddd0b", "1080p": "https://3a771b2296d1c87878ede7f6b1346c1e.r2.cloudflarestorage.com/hub/190877538d7a97d70df22b079ee2bbc6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=eb323da762571bdb4777624ba6dd0424%2F20260820%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260820T013909Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E10.1080p.NF.WEB-DL.Multi.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=637011e571aad6d62c9455b3e478030ecdbd960fb5ebe1b5b423f60c38fcc1c9" }
+      links: { "720p": "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/16ac579355adb14d7e9ca1509687580e?token=1787230442", "1080p": "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/643c23749dd8db2cb83956a76d9156be?token=1787224542" }
     },
     // 11
     {
