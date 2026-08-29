@@ -1,10 +1,10 @@
 name: Lurus TV Auto Link Scraper
 
 on:
-  # Internal GitHub Cron Schedules (6:00 AM & 1:00 PM IST)
-  schedule:
-    - cron: '30 0 * * *'   # 6:00 AM IST (00:30 UTC)
-    - cron: '30 7 * * *'   # 1:00 PM IST (07:30 UTC)
+  # # Internal GitHub Cron Schedules (6:00 AM & 1:00 PM IST)
+  # schedule:
+  #   - cron: '30 0 * * *'   # 6:00 AM IST (00:30 UTC)
+  #   - cron: '30 7 * * *'   # 1:00 PM IST (07:30 UTC)
 
   # External Webhook Trigger (e.g. Cron-Job.org)
   repository_dispatch:
