@@ -177,6 +177,9 @@ const movies = [
 
 
 
+
+
+
 // ========================================================\\
 
 
@@ -28984,6 +28987,145 @@ const movies = [
 // ====================================Animes============================>
 
 {
+  id: "Tomb Raider King",
+  title: "Tomb Raider King",
+  year: "2026",
+  imdb: "6.4",
+  type: "anime",
+  updatedAt: "2026-09-19 16:43",
+  duration: "Season 1",
+  category: ["animes", "action", "adventure", "fantasy", "latestReleases"],
+  description: "Chaos ensues overnight when mysterious tombs suddenly surface, filled with divine relics...",
+  image: "https://image.tmdb.org/t/p/w780/xDW6cor12UD0b2IqboQWnrIn0UO.jpg",
+  banner: "https://m.media-amazon.com/images/S/pv-target-images/1d2fd1b7b269bf927c4768bda7fdba1723ac31aeb335229ce731ddd565c5ae94._SX1920_FMavif_PQ65_.jpg",
+
+  seasons: [
+  {
+    seasonNumber: 1,
+
+    qualities: [
+
+      // { name: "480p", size: "470MB", hubcloud: "", link: "" },
+      // { name: "720p x264", size: "1GB", hubcloud: "", link: "" },
+      // { name: "1080p x264", size: "2.7GB", hubcloud: "", link: "" },
+      // { name: "1440p MULTi WEB-DL", size: "5GB", hubcloud: "", link: "" },
+    ],
+
+
+    episodes: [
+    //Ep 1  
+    {
+      epNumber: 1,
+      title: "Episode 1",
+      thumbnail: "https://m.media-amazon.com/images/S/pv-target-images/b49bd4731c66c2c3d09db835e38077c13baa8874b65e6bfa4756ad9274c6d988._BR-6_AC_SX360_FMavif_PQ65_.jpg",
+      hubcloudLinks: {
+        "1080p": "https://hubcloud.ist/drive/zjvsgqygvygmr6r"
+      },
+      links: {
+        "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/47bac0dbbcb80f7df8db7dc946f69500?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20260919%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260919T113300Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20Tomb%20Raider%20King%20S01E01%201080p%20x264%20HQ%20WEB-DL%20Multi%20Audio%20ESub.mkv%22&X-Amz-Signature=05084d605c5d46bf12a419344e6fc410fb2ba878273bf741a37a93288e3b0bf8"
+      }
+    },
+    //Ep 2  
+    {
+      epNumber: 2,
+      title: "Episode 2",
+      thumbnail: "https://images.slivcdn.com/videoasset_images/blitz_assets/1090536254/landscapeThumb/1785384016508_E00383362A00380403_tile_artwork_landscapeThumb.png?h=131&w=234&q=high",
+      hubcloudLinks: {
+        "1080p": "https://hubcloud.ist/drive/gmbtzxgh5xuzq5t"
+      },
+      links: {
+        "1080p": "https://972443b7f7f661c00fd5df781148f3ac.r2.cloudflarestorage.com/hub/7ca423ba2b9982cd490fc954a5687397?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=40129b9c5f92a71519e7acff161d9074%2F20260919%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260919T113304Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20Tomb%20Raider%20King%20S01E02%201080p%20x264%20HQ%20WEB-DL%20Multi%20Audio%20ESub.mkv%22&X-Amz-Signature=f48d6cf1fbe603c81f1dc286556dd1c620ce9150f4f2f45172d157d954725599"
+      }
+    },
+    //Ep 3  
+    {
+      epNumber: 3,
+      title: "Episode 3",
+      thumbnail: "https://m.media-amazon.com/images/S/pv-target-images/a348e7d0e834b3938795d9c3a7b8b43f3e7833fc053570e62b680fa90d7144a7._BR-6_AC_SX360_FMavif_PQ65_.jpg",
+      hubcloudLinks: {
+        "1080p": "https://hubcloud.ist/drive/omkr7ug1kzcz7qk"
+      },
+      links: {
+        "1080p": "https://cb2845a9128677553d9c80d036ce7c5a.r2.cloudflarestorage.com/hub/f2b93e72ce054b268ef799f0504cf37d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=9be78e60983e5c8042baf5ebd2d45d9b%2F20260919%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260919T113307Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20Tomb%20Raider%20King%20S01E03%201080p%20x264%20HQ%20WEB-DL%20Multi%20Audio%20ESub.mkv%22&X-Amz-Signature=dfbf86137d09b8fe3ab629b09e77db1cf7d6cc10b80ae63b9998e4b00c3779c1"
+      }
+    },
+    //Ep 4  
+    {
+      epNumber: 4,
+      title: "Episode 4",
+      thumbnail: "https://images.slivcdn.com/videoasset_images/blitz_assets/1090536717/landscapeThumb/1785404082264_E00383364A00380405_tile_artwork_landscapeThumb.png?h=131&w=234&q=high",
+      hubcloudLinks: {
+        "1080p": "https://hubcloud.ist/drive/dtbbu2txbxb2o2b"
+      },
+      links: {
+        "1080p": "https://3a771b2296d1c87878ede7f6b1346c1e.r2.cloudflarestorage.com/hub/a1a2e74d1ce1ef7405049a4f64090b17?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=eb323da762571bdb4777624ba6dd0424%2F20260919%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260919T113310Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20Tomb%20Raider%20King%20S01E04%201080p%20x264%20HQ%20WEB-DL%20Multi%20Audio%20ESub.mkv%22&X-Amz-Signature=2446194b3a80338dd9a7e65c324da964c8d97771482169676b8d37d03fae4643"
+      }
+    },
+    //Ep 5  
+    {
+      epNumber: 5,
+      title: "Episode 5",
+      thumbnail: "https://images.slivcdn.com/videoasset_images/blitz_assets/1090536718/landscapeThumb/1785399147141_E00383365A00380406_tile_artwork_landscapeThumb.png?h=131&w=234&q=high",
+      hubcloudLinks: {
+        "1080p": "https://hubcloud.ist/drive/vpq33o3pee3rv1e"
+      },
+      links: {
+        "1080p": "https://f84f84ad3e96247f5d132e50e25ace74.r2.cloudflarestorage.com/hub/05b607cf81adb8799fb7e3cc40ddb67b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=6b349fefdaeb73f84bd7ed4a9105fe18%2F20260919%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260919T113313Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20Tomb%20Raider%20King%20S01E05%201080p%20x264%20HQ%20WEB-DL%20Multi%20Audio%20ESub.mkv%22&X-Amz-Signature=80105a1b751c36843a75122710051d043a8cae8e042560010dd02e6cb172970b"
+      }
+    },
+    //Ep 6  
+    {
+      epNumber: 6,
+      title: "Episode 6",
+      thumbnail: "https://images.slivcdn.com/videoasset_images/blitz_assets/1090536716/landscapeThumb/1785403102323_E00383366A00380407_tile_artwork_landscapeThumb.png?h=131&w=234&q=high",
+      hubcloudLinks: {
+        "1080p": "https://hubcloud.ist/drive/u4h4cutgslcglts"
+      },
+      links: {
+        "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/82f774335098e8755be6439d95dec3b2?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20260919%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260919T113316Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20Tomb%20Raider%20King%20S01E06%201080p%20x264%20HQ%20WEB-DL%20Multi%20Audio%20ESub.mkv%22&X-Amz-Signature=d5ea165d51afd75a4a5d4efcacf75a0ef8d5a8ee58aec5155fc1045bea6ec31a"
+      }
+    },
+    //Ep 7  
+    {
+      epNumber: 7,
+      title: "Episode 7",
+      thumbnail: "https://images.slivcdn.com/videoasset_images/blitz_assets/1090542719/landscapeThumb/1789564665877_E00383367A00380408_tile_artwork_landscapeThumb.png?h=131&w=234&q=high",
+      hubcloudLinks: {
+        "1080p": "https://hubcloud.ist/drive/vcibgfvp3cocyg0"
+      },
+      links: {
+        "1080p": "https://972443b7f7f661c00fd5df781148f3ac.r2.cloudflarestorage.com/hub/58725dd1396ee553c1902ee45e1cd849?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=40129b9c5f92a71519e7acff161d9074%2F20260919%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260919T113319Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20Tomb%20Raider%20King%20S01E07%201080p%20x264%20HQ%20WEB-DL%20Multi%20Audio%20ESub.mkv%22&X-Amz-Signature=cfb0cd29ff0cc9271f2b5294a783f6c03b69b80e36d4973ab29fa634d02a61dc"
+      }
+    },
+    //Ep 8  
+    {
+      epNumber: 8,
+      title: "Episode 8",
+      thumbnail: "https://images.slivcdn.com/videoasset_images/blitz_assets/1090542713/landscapeThumb/1789563598131_E00383368A00380409_tile_artwork_landscapeThumb.png?h=131&w=234&q=high",
+      hubcloudLinks: {
+        "1080p": "https://hubcloud.ist/drive/r1bbbq8aodqtqpt"
+      },
+      links: {
+        "1080p": "https://cb2845a9128677553d9c80d036ce7c5a.r2.cloudflarestorage.com/hub/2ed88eb52f7bae2732b01b9b36193ce0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=9be78e60983e5c8042baf5ebd2d45d9b%2F20260919%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260919T113322Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20Tomb%20Raider%20King%20S01E08%201080p%20x264%20HQ%20WEB-DL%20Multi%20Audio%20ESub.mkv%22&X-Amz-Signature=de92e8eeaf66cc8bdf6025be04e57a11ed2e6a2c3b8e40959fa9814d8b640c7a"
+      }
+    },
+    // 9
+    {
+      title: "! New Episode Every Wednesday !",
+      thumbnail: "https://img.freepik.com/premium-vector/coming-soon-banner-with-grunge-brush-stroke-vector-illustration_275806-2107.jpg",
+      links: { "New Episodes Coming soon": "" }
+    }]
+
+
+
+  }]
+
+
+
+
+},
+
+{
   id: "I Became a Legend After My 10 Year Long Last Stand",
   title: "I Became a Legend After My 10 Year Long Last Stand",
   year: "2026",
@@ -29102,7 +29244,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/ft5vyzvvbkzfzvk"
       },
       links: {
-        "1080p": "https://cb2845a9128677553d9c80d036ce7c5a.r2.cloudflarestorage.com/hub/0d9f22614227620fd1d95c3bc051c915?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=9be78e60983e5c8042baf5ebd2d45d9b%2F20260919%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260919T093207Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20I%20Became%20a%20Legend%20After%20My%2010%20Year%20Long%20Last%20Stand%20S01E08%20720p%20x264%20WEB-DL%20%5BHindi-Jap%5D%20ESub.mkv%22&X-Amz-Signature=c3113eede581897ae83a0a2ff0cc6ded2300ea004840657929aa3423ed2451ba"
+        "1080p": "https://cb2845a9128677553d9c80d036ce7c5a.r2.cloudflarestorage.com/hub/0d9f22614227620fd1d95c3bc051c915?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=9be78e60983e5c8042baf5ebd2d45d9b%2F20260919%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260919T113342Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20I%20Became%20a%20Legend%20After%20My%2010%20Year%20Long%20Last%20Stand%20S01E08%20720p%20x264%20WEB-DL%20%5BHindi-Jap%5D%20ESub.mkv%22&X-Amz-Signature=42791832e60ecdcf23bd08cf8c36de1ffbe982aa37b89e98f7f2f3d122560f1e"
       }
     },
     //Ep 9  
@@ -29114,7 +29256,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/wy1ftpvzd1fzzzt"
       },
       links: {
-        "1080p": "https://fb507c8169932d200a2746bc267fdd8b.r2.cloudflarestorage.com/hub/7a54fc5cda8766d0a7e84e3922e0636a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ee10dfd8cb16156ac2e6c8dae9cea3f6%2F20260919%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260919T083518Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20I%20Became%20a%20Legend%20After%20My%2010%20Year%20Long%20Last%20Stand%20S01E09%20720p%20x264%20WEB-DL%20%5BHindi-Jap%5D%20ESub.mkv%22&X-Amz-Signature=1589a6064b6b42cca16140ad239cc34627bbfcba1627d5e69394b362ad46917f"
+        "1080p": "https://fb507c8169932d200a2746bc267fdd8b.r2.cloudflarestorage.com/hub/7a54fc5cda8766d0a7e84e3922e0636a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ee10dfd8cb16156ac2e6c8dae9cea3f6%2F20260919%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260919T103630Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20I%20Became%20a%20Legend%20After%20My%2010%20Year%20Long%20Last%20Stand%20S01E09%20720p%20x264%20WEB-DL%20%5BHindi-Jap%5D%20ESub.mkv%22&X-Amz-Signature=f2e3d1949e5cbaf4d53db6e99b316bb377422e924a78c28e3581bf067aa4ffda"
       }
     },
     // 10
