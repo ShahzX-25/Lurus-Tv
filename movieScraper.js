@@ -125,6 +125,9 @@ async function startMovieScraper() {
   for (let movieObj of movieNodes) {
 
     // ---------------- 1. DOWNLOAD QUALITIES HANDLING ----------------
+
+    let playerLinkProp = movieObj.properties.find(p => p.key && (p.key.name === 'link' || p.key.value === 'link') && t.isObjectExpression(p.value));
+
     const qualitiesProp = movieObj.properties.find(p => p.key && (p.key.name === 'qualities' || p.key.value === 'qualities'));
     
     if (qualitiesProp && qualitiesProp.value && t.isArrayExpression(qualitiesProp.value)) {
@@ -147,43 +150,38 @@ async function startMovieScraper() {
             } else {
               qObj.properties.push(t.objectProperty(t.identifier('link'), t.stringLiteral(freshLink)));
             }
-
+            
             totalInjections++;
             console.log(`   ✅ Direct Link Injected into Qualities for [${qName}]`);
-          }
-        }
-      }
-    }
 
-    // ---------------- 2. STREAMING LINK (hubcloudLinks -> link) HANDLING ----------------
-    const hubcloudLinksProp = movieObj.properties.find(p => p.key && (p.key.name === 'hubcloudLinks' || p.key.value === 'hubcloudLinks') && t.isObjectExpression(p.value));
-    const playerLinkProp = movieObj.properties.find(p => p.key && (p.key.name === 'link' || p.key.value === 'link') && t.isObjectExpression(p.value));
+           // ---------------- 2. STREAMING LINK (hubcloudLinks -> link) HANDLING ----------------
+    
+            if (playerLinkProp) {
+              let streamKey = null;
 
-    if (hubcloudLinksProp && playerLinkProp) {
-      for (let hubProp of hubcloudLinksProp.value.properties) {
-        const resKey = hubProp.key.name || hubProp.key.value;
-        const hubUrl = hubProp.value ? hubProp.value.value : '';
+              if (qName.includes('480p')) {
+                streamKey = '480p';
+              } else if (qName.includes('720p x264') || qName === '720p') {
+                streamKey = '720p';
+              } else if (qName.includes('1080p x264') || qName === '1080p') {
+                streamKey = '1080p';
+              }
 
-        // Agar hubcloudLinks ke andar url diya hua hai
-        if (hubUrl && typeof hubUrl === 'string' && hubUrl.includes('hubcloud')) {
-          console.log(`📺 Processing Streaming Hubcloud Link for [${resKey}]...`);
+              if (streamKey) {
+                let targetStreamProp = playerLinkProp.value.properties.find(p => (p.key.name || p.key.value) === streamKey);
 
-          const freshStreamLink = await extractDirectLink(page, hubUrl);
+                if (targetStreamProp) {
+                  targetStreamProp.value = t.stringLiteral(freshLink);
+                } else {
+                  playerLinkProp.value.properties.push(
+                    t.objectProperty(t.stringLiteral(streamKey), t.stringLiteral(freshLink))
+                  );
+                }
 
-          if (freshStreamLink) {
-            // Find matching key in link: {} object
-            let targetStreamProp = playerLinkProp.value.properties.find(p => (p.key.name || p.key.value) === resKey);
-
-            if (targetStreamProp) {
-              targetStreamProp.value = t.stringLiteral(freshStreamLink);
-            } else {
-              playerLinkProp.value.properties.push(
-                t.objectProperty(t.stringLiteral(resKey), t.stringLiteral(freshStreamLink))
-              );
+                totalInjections++;
+                console.log(`   ✅ Streaming Direct Link Injected into link -> [${streamKey}]`);
+              }
             }
-
-            totalInjections++;
-            console.log(`   ✅ Streaming Direct Link Injected into link -> [${resKey}]`);
           }
         }
       }
