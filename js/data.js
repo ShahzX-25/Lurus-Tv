@@ -12,7 +12,7 @@ const movies = [
 //   year: "",
 //   imdb: "",
 //   type: "show",
-//   updatedAt: "2026-09-10 13:05",
+//   updatedAt: "2026-09-22 13:05",
 //   duration: "Season ",
 //   category: ["tvShows", ],
 //   description: "",
@@ -67,7 +67,7 @@ const movies = [
 //   year: "",
 //   imdb: "",
 //   type: "movie",
-//   updatedAt: "2026-09-10 10:05",
+//   updatedAt: "2026-09-22 10:05",
 //   category: ["movies", ],
 //   duration: "",
 //   description: "",
@@ -103,6 +103,12 @@ const movies = [
 
 // =========================================This is creting ariya========>
 
+ 
+  
+
+
+  
+
 
 
 
@@ -130,6 +136,73 @@ const movies = [
 
 
 //================= letest Releases Movie =====================\\
+
+ {
+  id: "One Night Only",
+  title: "One Night Only",
+  year: "2026",
+  imdb: "6.2",
+  type: "movie",
+  updatedAt: "2026-09-22 17:47",
+  category: ["movies","comedy","romance","hollywood","latestReleases" ],
+  duration: "1h 43m",
+  description: "One night can change everything! Recently dumped Owen and hopeful romantic Allie may be the...",
+  image: "https://image.tmdb.org/t/p/w500/rGIjFMxPgoVVnTPpAFRAkf8TH9M.jpg",
+  banner: "https://m.media-amazon.com/images/S/pv-target-images/212e044ec280f043ea4b469841b63099eaab243d733002be87e22cf74a1b6a01._SX1920_FMavif_PQ65_.jpg",
+
+  qualities: [
+
+    { name: "480p", size: "470MB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/84b790a00a03a040f864f7986ee70a6a" },
+    { name: "720p x264", size: "1GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/9f29a5da9b77df1ecd575c2e6236315d" },
+    { name: "1080p x264", size: "2.5GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/e1f1a42bd227e5f1f7c217a4604394aa" },    
+    { name: "1440p MULTi WEB-DL", size: "4.4GB", hubcloud: "https://hubcloud.ist/drive/51wijgki8m08fkx", link: "" },
+
+  ],
+
+
+
+  link: {
+
+    "480p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/84b790a00a03a040f864f7986ee70a6a",
+    "720p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/9f29a5da9b77df1ecd575c2e6236315d",
+    "1080p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/e1f1a42bd227e5f1f7c217a4604394aa"
+
+  }
+
+},
+
+{
+  id: "The Awakening",
+  title: "The Awakening",
+  year: "2026",
+  imdb: "5.3",
+  type: "movie",
+  updatedAt: "2026-09-22 17:40",
+  category: ["movies","horror","action","latestReleases","hollywood" ],
+  duration: "1h 32m",
+  description: "An elite military unit enters a jungle to hunt an enemy. But a supernatural force awakens...",
+  image: "https://image.tmdb.org/t/p/w400/7pUGiRg9Gq1JqmmNSJLLSonOKum.jpg",
+  banner: "https://img10.hotstar.com/image/upload/f_auto,q_auto/sources/r1/cms/prod/4651/1789467934651-i",
+
+  qualities: [
+
+    { name: "480p", size: "330MB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/829ab38d6b16f526ac7fea51a2d3e10e" },
+    { name: "720p x264", size: "810MB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/ebfb7a3a7219bd782baef94d853964ac" },
+    { name: "1080p x264", size: "1.8GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/9bac3a7e72dacbbbffd8b289679c79d3" },    
+
+  ],
+
+
+
+  link: {
+
+    "480p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/829ab38d6b16f526ac7fea51a2d3e10e",
+    "720p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/ebfb7a3a7219bd782baef94d853964ac",
+    "1080p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/9bac3a7e72dacbbbffd8b289679c79d3"
+
+  }
+
+},
 
 {
   id: "Resident Evil",
@@ -15446,7 +15519,7 @@ const movies = [
   year: "2026",
   imdb: "8.3",
   type: "show",
-  updatedAt: "2026-09-20 14:19",
+  updatedAt: "2026-09-22 18:04",
   duration: "Season 1",
   category: ["tvShows", "drama", "romance", "latestReleases"],
   description: "A realistic, emotionally resonant romance about a couple in their tenth...",
@@ -15494,7 +15567,16 @@ const movies = [
         "1080p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/9981a223ce716802e818dd79d4150f82"
       }
     },
-    // 4
+    //Ep 4  
+    {
+      title: "the Same Dream?",
+      thumbnail: "https://m.media-amazon.com/images/S/pv-target-images/8b2dbc8e52f94e7b49c14e68d533018a28f0f6a1fa13d7f889b545a66b1395af._BR-6_AC_SX360_FMavif_PQ65_.jpg",
+      links: {
+        "720p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/b22131062e73b8761ab2e9a2667ec4c7",
+        "1080p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/3e88ff9def675e884f7a9a44e6290156"
+      }
+    },
+    // 5
     {
       title: "! New Eps Every Week !",
       thumbnail: "https://img.freepik.com/premium-vector/coming-soon-banner-with-grunge-brush-stroke-vector-illustration_275806-2107.jpg",
@@ -15596,7 +15678,7 @@ const movies = [
   year: "2026",
   imdb: "x",
   type: "show",
-  updatedAt: "2026-09-20 15:25",
+  updatedAt: "2026-09-22 18:26",
   duration: "Season 20",
   category: ["tvShows", "drama", "bollywood", "latestReleases"],
   description: "Salman Khan brings season 20 of the greatest reality show, serving entertainment and drama—unfilte...",
@@ -15745,7 +15827,25 @@ const movies = [
         "1080p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/4250c0a32421dacaa5c55f00239930e3"
       }
     },
-    // 15
+    //Ep 15  
+    {
+      title: "Entertainment, Elimination,",
+      thumbnail: "https://img10.hotstar.com/image/upload/f_auto,h_124/sources/r1/cms/prod/8768/1789915448768-h",
+      links: {
+        "720p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/5f7a06366da04505f2c0a28209d6bab4",
+        "1080p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/834a51df2c71fe7c17beb0264715c6fc"
+      }
+    },
+    //Ep 16  
+    {
+      title: "Nominations with a Twist!",
+      thumbnail: "https://img10.hotstar.com/image/upload/f_auto,h_124/sources/r1/cms/prod/7371/1790000657371-h",
+      links: {
+        "720p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/037266de74d83c5403a3efb63baeaa2e",
+        "1080p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/3d1ff2b070b4ac8e9eef2a219c21ae67"
+      }
+    },
+    // 17
     {
       title: "! New Episodes Everyday !",
       thumbnail: "https://img.freepik.com/premium-vector/coming-soon-banner-with-grunge-brush-stroke-vector-illustration_275806-2107.jpg",
@@ -15869,7 +15969,7 @@ const movies = [
   year: "2026",
   imdb: "8.8",
   type: "show",
-  updatedAt: "2026-09-15 18:26",
+  updatedAt: "2026-09-22 18:20",
   duration: "Season 1",
   category: ["tvShows", "action", "adventure", "crime", "drama", "hollywood", "latestReleases"],
   description: "The series follows new recruit John Stewart and Lantern legend Hal Jordan, two intergalactic...",
@@ -15924,7 +16024,13 @@ const movies = [
       thumbnail: "https://img10.hotstar.com/image/upload/f_auto,h_124/sources/r1/cms/prod/661/1789379920661-h",
       links: { "720p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/fa2a3a9aa61de15b74988c3272b68a7c", "1080p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/db440745ac1ba9d1eb7ac522567acef9" }
     },
-    // 5
+    // 6
+    {
+      title: "Bad Optics",
+      thumbnail: "https://img10.hotstar.com/image/upload/f_auto,h_124/sources/r1/cms/prod/1818/1790058091818-h",
+      links: { "720p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/8802b8c2e99b3e6efd84091869184a36", "1080p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/0765cd65c305ba28c2741e06273e684b" }
+    },
+    // 7
     {
       title: "! New Eps Every Monday !",
       thumbnail: "https://img.freepik.com/premium-vector/coming-soon-banner-with-grunge-brush-stroke-vector-illustration_275806-2107.jpg",
@@ -16459,6 +16565,115 @@ const movies = [
 
 
 // ====================TV Showes==============================//
+
+ {
+  id: "Stranger Things: Tales from ’85",
+  title: "Stranger Things: Tales from ’85",
+  year: "2026",
+  imdb: "7.6",
+  type: "show",
+  updatedAt: "2026-09-22 18:06",
+  duration: "Season 2",
+  category: ["tvShows","scienceFiction","action","adventure","latestReleases" ],
+  description: "Winter. Hawkins. 1985. Welcome back to a town crawling with secr...",
+  image: "https://image.tmdb.org/t/p/w500/lvuUptiocARMbrh2jOol8PVd9f4.jpg",
+  banner: "https://occ-0-2590-3647.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABX59uJicPr5tSgWsq5ms2cmkUX2YP4DgMgnuOU7NkR3YsuUZux9oHhzdxmUoWXpxMo0US8qfADbacv6P_0fUQd3s15aOfB2Qxmb4XvsH1aRgjwOwE-yCdvF5Ww.webp?r=d5e",
+
+  seasons: [
+  {
+    seasonNumber: 2,
+
+    qualities: [
+
+      { name: "480p", size: "470MB", hubcloud: "https://hubcloud.ist/drive/yldgrffuf2zqrz1", link: "" },
+      { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/yldgrffuf2zqrz1", link: "" },
+      { name: "1080p x264", size: "2.7GB", hubcloud: "https://hubcloud.ist/drive/yhd1lba5ltawcmp", link: "" },
+      { name: "1440p MULTi WEB-DL", size: "5GB", hubcloud: "https://hubcloud.ist/drive/meacysmsv8hsm8y", link: "" },
+
+    ],
+
+    episodes: [
+    //Ep 1  
+    {
+      title: "A Haunting in Hawkins",
+      thumbnail: "https://occ-0-2590-3647.1.nflxso.net/dnm/api/v6/9pS1daC2n6UGc3dUogvWIPMR_OU/AAAABc74a77cUF8DFoah_yyqog6yTopLJdJ6fWtpXH1ugNqcvPPeBvVUhoOz-6xgujpULF8-YnqzTl1EE2mYMZh1vohCKvmIseKusE4.webp?r=b94",
+      links: {
+        "720p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/dffe3491d28d9f00d2243ef3ca2b9840",
+        "1080p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/6f0ea62748cd0dae0d77e2879d778be3"
+      }
+    },
+    //Ep 2  
+    {
+      title: "The Mine",
+      thumbnail: "https://occ-0-2590-3647.1.nflxso.net/dnm/api/v6/9pS1daC2n6UGc3dUogvWIPMR_OU/AAAABQYhPztfzoXO2nbklHgUN7_9vC0cKtj14OxY3groG69H4LN-xj9j_b3A_BmKc0QtlSq1D2fpS4XYv20v7Lohd29rz6d2tNRoMWw.webp?r=275",
+      links: {
+        "720p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/1ce67f175c81bfd64e30a714f4a03b58",
+        "1080p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/4b6809e4167c46cfb48537f76202431e"
+      }
+    },
+    //Ep 3  
+    {
+      title: "The Curse of Bloodaxe Bill",
+      thumbnail: "https://occ-0-2590-3647.1.nflxso.net/dnm/api/v6/9pS1daC2n6UGc3dUogvWIPMR_OU/AAAABc3r7S_m_CPzMaveAzyoB0FFjKcmP82ZwX2KwHZCiSJ1er-9RCsrwEFAGe-qN3hQ1NIsXwqShWuQANIaXMMG_4_9fOorMPM-DSY.webp?r=522",
+      links: {
+        "720p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/264a5de700f642d3f415ec2ac6697c0b",
+        "1080p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/2201c137f4e56a8bda1e3de21c9ab00c"
+      }
+    },
+    //Ep 4  
+    {
+      title: "The Séance",
+      thumbnail: "https://occ-0-2590-3647.1.nflxso.net/dnm/api/v6/9pS1daC2n6UGc3dUogvWIPMR_OU/AAAABYdsnvmTIIYLKP2JSlJQ3DrZU5kg9jDP9sMk-Gz3tin2Fzj6ZCkFFH-U2vpOGqYdG5HKLMgDJ6UsonVltfdbyPWWX9lTz2Cmxdg.webp?r=801",
+      links: {
+        "720p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/9359b67f836a17dea06f83d070e200f2",
+        "1080p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/015fc04ddee9adfa33d2b23033f57441"
+      }
+    },
+    //Ep 5  
+    {
+      title: "Split the Party",
+      thumbnail: "https://occ-0-2590-3647.1.nflxso.net/dnm/api/v6/9pS1daC2n6UGc3dUogvWIPMR_OU/AAAABRftmYRYQL3Z-ZLpk-p7S3ecvhvS7ZP_Qqh8KESFRIACHv5Bv6QG-OCw_WlJST-1lyLLRjELfJErMZU07z6HOpqJ4dAkcyNxgcQ.webp?r=430",
+      links: {
+        "720p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/04614779e2496c425951c506fce58ecd",
+        "1080p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/22e7fa5239a6c22efcecb261b6b13d67"
+      }
+    },
+    //Ep 6  
+    {
+      title: "The Lich",
+      thumbnail: "https://occ-0-2590-3647.1.nflxso.net/dnm/api/v6/9pS1daC2n6UGc3dUogvWIPMR_OU/AAAABS3eAQ25tZ44hkfaLc7S4f5J_Yp8G7WyVJFevNL62ZOSr2adiGJvCbK_YBnBqI0Rb8iRNPtLRSbuIW_Tkp-KNU5DV9motmtD9RY.webp?r=291",
+      links: {
+        "720p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/0bdcff7a757b103c54f9566e450873b5",
+        "1080p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/ef058e2e81807cad932c5aae729d5e70"
+      }
+    },
+    //Ep 7  
+    {
+      title: "The Golem",
+      thumbnail: "https://occ-0-2590-3647.1.nflxso.net/dnm/api/v6/9pS1daC2n6UGc3dUogvWIPMR_OU/AAAABZIPcd_PmIGog5HWgMIAxyW-3GJYlCGctv6kYWZfL9WKCXoG9jxhXv0MVeW8MFVGWcv973VlwX4PkieoIvVb_Or9B53VBHujgV0.webp?r=86d",
+      links: {
+        "720p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/18b1a18a66f85bcda9058b1dc977aa10",
+        "1080p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/8d8f8b4655e5cb6d025c6703b3390c1d"
+      }
+    },
+    //Ep 8  
+    {
+      title: "Count to Five",
+      thumbnail: "https://occ-0-2590-3647.1.nflxso.net/dnm/api/v6/9pS1daC2n6UGc3dUogvWIPMR_OU/AAAABZPVWj5aOP1OzXmE2kkA-3SflgAU1u3SAFZdm5wd4wEYV9BAo-peOZ-ixa1RIw9ZQEeKc07MlWtWKzmMmYvA2I9rVMTJO7HC4O0.webp?r=c98",
+      links: {
+        "720p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/31f5493326964576c6daee23e9c1cb7e",
+        "1080p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/839e2b2dbadcb8dda2fcb7bc0c9fd4e9"
+      }
+    },
+
+   ]
+
+  }
+
+
+ ]
+
+},
 
 {
   id: "The Scandal",
