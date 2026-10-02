@@ -12,7 +12,7 @@ const movies = [
 //   year: "",
 //   imdb: "",
 //   type: "show",
-//   updatedAt: "2026-09-22 13:05",
+//   updatedAt: "2026-10-02 13:05",
 //   duration: "Season ",
 //   category: ["tvShows", ],
 //   description: "",
@@ -67,7 +67,7 @@ const movies = [
 //   year: "",
 //   imdb: "",
 //   type: "movie",
-//   updatedAt: "2026-09-22 10:05",
+//   updatedAt: "2026-10-02 10:05",
 //   category: ["movies", ],
 //   duration: "",
 //   description: "",
@@ -103,6 +103,20 @@ const movies = [
 
 // =========================================This is creting ariya========>
 
+  
+
+ 
+
+ 
+
+  
+  
+
+  
+
+
+
+
 
 
 
@@ -122,6 +136,205 @@ const movies = [
 
 
 //================= letest Releases Movie =====================\\
+
+ {
+  id: "Ohh My Dog",
+  title: "Ohh My Dog",
+  year: "2026",
+  imdb: "7.9",
+  type: "movie",
+  updatedAt: "2026-10-02 16:07",
+  category: ["movies","drama","family","bollywood","latestReleases" ],
+  duration: "2h 26m",
+  description: " A young child forms an unexpected bond with a stray dog, embarking on an adventure tha...",
+  image: "https://image.tmdb.org/t/p/w500/3zVHaUphvyc3O5dDEkzJe9Faf3P.jpg",
+  banner: "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABUeVRyWp_Hm1n_SK8aEgLUF3QyKhfjX7hVQIIWcCccVh-zajUKFq6gMHYMthtIDeQmLYvv-MlhuNCZ9mKwd0eGSQ5Ih-Yz2XZTmrXC7VEPWmTHRxbfUJ0rY1OA.jpg?r=4de",
+
+  qualities: [
+
+    { name: "480p", size: "510MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/2873a225c8299cce46866dc3cc30f897" },
+    { name: "720p x264", size: "1.3GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/f326b5020265fba87c5adaebcce7b989" },
+    { name: "1080p x264", size: "3GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/af7cb2206c749bb8c875ba72847b5105" },    
+
+  ],
+
+
+
+  link: {
+
+    "480p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/2873a225c8299cce46866dc3cc30f897",
+    "720p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/f326b5020265fba87c5adaebcce7b989",
+    "1080p": ""
+
+  }
+
+},
+
+ {
+  id: "Romanchakam",
+  title: "Romanchakam",
+  year: "2026",
+  imdb: "6.7",
+  type: "movie",
+  updatedAt: "2026-10-02 15:57",
+  category: ["movies","comedy","drama","romance","southIndian","latestReleases" ],
+  duration: "2h 19m",
+  description: "An entrepreneur hoping to make money off romance ends up falling in love. But when she blo...",
+  image: "https://image.tmdb.org/t/p/w500/cGcikE0AMChNYvqySowAzZ0zc9v.jpg",
+  banner: "https://occ-0-2590-3647.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABdTuB3-VGEVRwUa4cjuRDP7Hoj7h_-_QZqQZemiE70b0rQbVIDM0gYm3SfF7tNwBkWcs_sWR93OqkTTxgJGF6SKV_eFDh32OicEp_OG95R4cnXkjW-PhwujIVg.webp?r=c08",
+
+  qualities: [
+
+    { name: "480p", size: "540MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/a67b291f5b8184947be04c617533b770" },
+    { name: "720p x264", size: "1.3GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/927c8fac781f3a331cf0dba0d0bc0abd" },
+    { name: "1080p x264", size: "3GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/b1a1094f827f4df8990ae40e997e3fde" },    
+
+  ],
+
+
+
+  link: {
+
+    "480p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/a67b291f5b8184947be04c617533b770",
+    "720p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/927c8fac781f3a331cf0dba0d0bc0abd",
+    "1080p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/b1a1094f827f4df8990ae40e997e3fde"
+
+  }
+
+},
+
+{
+  id: "Ip Man: Kung Fu Legend",
+  title: "Ip Man: Kung Fu Legend",
+  year: "2026",
+  imdb: "5.1",
+  type: "movie",
+  updatedAt: "2026-10-02 15:50",
+  category: ["movies","action","latestReleases" ],
+  duration: "1h 33m",
+  description: "Already a pillar of the martial arts community, wing chun icon Ip Ma...",
+  image: "https://image.tmdb.org/t/p/w500/m3Low6jJrKXHSYFpXNkmYsG1Q6I.jpg",
+  banner: "https://m.media-amazon.com/images/S/pv-target-images/ee976f8a771996656f80b9a2ec87813c791a2f6808525b2fab07b9f019e8a237._SX1920_FMavif_PQ65_.jpg",
+
+  qualities: [
+
+    { name: "480p", size: "370MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/7a0514a9cdaaa2233d9168704334b409" },
+    { name: "720p x264", size: "940MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/7a5bd4e2293dbd9c807c4cfe1de53276" },
+    { name: "1080p x264", size: "2GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/dec8ca83e04aa687018cb942342ba7ca" },    
+    { name: "1440p MULTi WEB-DL", size: "5.2GB", hubcloud: "https://hubcloud.ist/drive/4i8tl4mkbficwur", link: "" },
+
+  ],
+
+
+
+  link: {
+
+    "480p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/7a0514a9cdaaa2233d9168704334b409",
+    "720p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/7a5bd4e2293dbd9c807c4cfe1de53276",
+    "1080p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/dec8ca83e04aa687018cb942342ba7ca"
+
+  }
+
+},
+
+{
+  id: "Paro Pinaki Ki Kahani",
+  title: "Paro Pinaki Ki Kahani",
+  year: "2026",
+  imdb: "7.4",
+  type: "movie",
+  updatedAt: "2026-10-02 15:44",
+  category: ["movies","drama","romance","thriller","latestReleases" ],
+  duration: "1h 31m",
+  description: "A manhole cleaner and vegetable vendor fall in love during secr...",
+  image: "https://image.tmdb.org/t/p/w500/zOKfFLzQXBMRcrTvmXnSnKcs0h7.jpg",
+  banner: "https://cdn.district.in/movies-assets/images/cinema/Paro-Pinaki-Ki-Kahani_Hori-cb3928c0-f75f-11f0-9eca-599b2c76fa68.jpg",
+
+  qualities: [
+
+    { name: "480p", size: "330MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/70f79f6966fd7dc3d584bef2637227e1" },
+    { name: "720p x264", size: "870MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/edf4fede9c1b8f2280fa8171af886fda" },
+    { name: "1080p x264", size: "1.8GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/b4b2ca26ed3a21f807505c73e8941cd5" },    
+
+  ],
+
+
+
+  link: {
+
+    "480p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/70f79f6966fd7dc3d584bef2637227e1",
+    "720p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/edf4fede9c1b8f2280fa8171af886fda",
+    "1080p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/b4b2ca26ed3a21f807505c73e8941cd5"
+
+  }
+
+},
+
+{
+  id: "Main Ladega",
+  title: "Main Ladega",
+  year: "2024",
+  imdb: "9.2",
+  type: "movie",
+  updatedAt: "2026-10-02 15:38",
+  category: ["movies","action","drama","latestReleases" ],
+  duration: "2h 26m",
+  description: "A troubled teen finds strength through boxing after his family falls apart. With his me...",
+  image: "https://image.tmdb.org/t/p/w500/phsNjD3OhlChxxqYV00u3K976z7.jpg",
+  banner: "https://img10.hotstar.com/image/upload/f_auto,q_auto/sources/r1/cms/prod/9445/1790760779445-i",
+
+  qualities: [
+
+    { name: "480p", size: "510MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/2502a9c5066f3a1bc9dfe41ff6060a64" },
+    { name: "720p x264", size: "1.2GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/d1bfa1999c04e6a2dc8b41d46f225dec" },
+    { name: "1080p x264", size: "2.8GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/dd002022980e3443b3a07f954f1cf3d1" },    
+
+  ],
+
+
+
+  link: {
+
+    "480p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/2502a9c5066f3a1bc9dfe41ff6060a64",
+    "720p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/d1bfa1999c04e6a2dc8b41d46f225dec",
+    "1080p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/dd002022980e3443b3a07f954f1cf3d1"
+
+  }
+
+},
+
+{
+  id: "Shahid",
+  title: "Shahid",
+  year: "2013",
+  imdb: "7.3",
+  type: "movie",
+  updatedAt: "2026-10-02 15:32",
+  category: ["movies","drama","crime","bollywood","latestReleases" ],
+  duration: "1h 57m",
+  description: "Shahid Azmi becomes an unlikely champion of human rights, particularly for India's Musl...",
+  image: "https://image.tmdb.org/t/p/w400/9AO8ciYnqjg9YavpR01n9sobE0.jpg",
+  banner: "https://m.media-amazon.com/images/S/pv-target-images/0c75e09c26da8bcd9962063d3bc0d0b7dc2bb6ee6787d93e78527ac7d5339ceb._SX1920_FMavif_PQ65_.jpg",
+
+  qualities: [
+
+    { name: "480p", size: "410MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/1a46143d07409cdf5d7d8f6b7143e32e" },
+    { name: "720p x264", size: "1GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/85972cc2d1c33f1e3ab05e7c841d314e" },
+    { name: "1080p x264", size: "2.3GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/50dc2f8c00d6fbb812dda1872c59b6e0" },    
+
+  ],
+
+
+
+  link: {
+
+    "480p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/1a46143d07409cdf5d7d8f6b7143e32e",
+    "720p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/85972cc2d1c33f1e3ab05e7c841d314e",
+    "1080p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/50dc2f8c00d6fbb812dda1872c59b6e0"
+
+  }
+
+},
 
 {
   id: "Hokum",
@@ -5765,39 +5978,6 @@ const movies = [
   }
 
 },
-
-{
-  id: "Ohh My Dog",
-  title: "Ohh My Dog",
-  year: "2026",
-  imdb: "8",
-  type: "movie",
-  updatedAt: "2026-08-09 16:08",
-  category: ["movies", "drama", "family", "bollywood", "latestReleases"],
-  duration: "2h 22m",
-  description: "A young child forms an unexpected bond with a stray dog, embarking on an adventure that reveals...",
-  image: "https://image.tmdb.org/t/p/w400/zzHV3rmS07lrFkcHXFx2J9JhZwJ.jpg",
-  banner: "https://images.mid-day.com/images/images/2026/jul/pankaj-nine-july-1783554141186_d.png",
-
-  qualities: [
-
-  { name: "480p", size: "510MB", link: "https://pub-bf3f21c20add43478abc1b8b3159789d.r2.dev/eab75c6a5587e52d87966395f5e28ce1" },
-  { name: "720p x264", size: "1.2GB", link: "https://pub-bf3f21c20add43478abc1b8b3159789d.r2.dev/e919439818a1287b26c650839e62fce5" },
-  { name: "1080p x264", size: "2.8GB", link: "https://pub-bf3f21c20add43478abc1b8b3159789d.r2.dev/a8b47f2f899402fdc7d567568743f690" }],
-
-
-
-
-  link: {
-
-    "480p": "https://pub-bf3f21c20add43478abc1b8b3159789d.r2.dev/eab75c6a5587e52d87966395f5e28ce1",
-    "720p": "https://pub-bf3f21c20add43478abc1b8b3159789d.r2.dev/e919439818a1287b26c650839e62fce5",
-    "1080p": "https://pub-bf3f21c20add43478abc1b8b3159789d.r2.dev/a8b47f2f899402fdc7d567568743f690"
-
-  }
-
-},
-
 
 {
   id: "The Last House",
@@ -16358,7 +16538,7 @@ const movies = [
   year: "2026",
   imdb: "8.4",
   type: "show",
-  updatedAt: "2026-09-30 17:59",
+  updatedAt: "2026-10-02 16:34",
   duration: "Season 1",
   category: ["tvShows", "action", "crime", "drama", "thriller", "hollywood", "latestReleases"],
   description: "A former Marine out to punish the criminals responsible for his family's murder finds him...",
@@ -16415,7 +16595,25 @@ const movies = [
         "1080p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/0fbefe30f52c8f3f74682e7900dda9b2"
       }
     },
-    // 5
+    //Ep 5  
+    {
+      title: "Gunner",
+      thumbnail: "https://img10.hotstar.com/image/upload/f_auto,h_124/sources/r1/cms/prod/8717/1248717-h-77dd5645068e",
+      links: {
+        "720p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/d7d43d5ffee0eec38a9575817735b92d",
+        "1080p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/2099ef00c4fb02be0f3d3e70ba818045"
+      }
+    },
+    //Ep 6  
+    {
+      title: "The Judas Goat",
+      thumbnail: "https://img10.hotstar.com/image/upload/f_auto,h_124/sources/r1/cms/prod/8718/1248718-h-6fa552b8358a",
+      links: {
+        "720p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/1af08d90fd5d3d2e1639a5ccc835bc34",
+        "1080p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/f34dfd09bd63f54686ece71f5e8b88a9"
+      }
+    },
+    // 7
     {
       title: "! New Eps Every Day !",
       thumbnail: "https://img.freepik.com/premium-vector/coming-soon-banner-with-grunge-brush-stroke-vector-illustration_275806-2107.jpg",
@@ -16675,7 +16873,7 @@ const movies = [
   year: "2026",
   imdb: "x",
   type: "show",
-  updatedAt: "2026-09-30 17:52",
+  updatedAt: "2026-10-02 16:32",
   duration: "Season 20",
   category: ["tvShows", "drama", "bollywood", "latestReleases"],
   description: "Salman Khan brings season 20 of the greatest reality show, serving entertainment and drama—unfilte...",
@@ -16914,7 +17112,25 @@ const movies = [
         "1080p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/17c5bd73c9d708639520f5f50cde284b"
       }
     },
-    // 25
+    //Ep 25  
+    {
+      title: "Rate the Captain!",
+      thumbnail: "https://img10.hotstar.com/image/upload/f_auto,h_124/sources/r1/cms/prod/2348/1790778932348-h",
+      links: {
+        "720p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/e4b6328d3201abbab7cb28534110393f",
+        "1080p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/33a792a726e8f165ad170b451a105140"
+      }
+    },
+    //Ep 26  
+    {
+      title: "Darr Ka Mahaul",
+      thumbnail: "https://img10.hotstar.com/image/upload/f_auto,h_124/sources/r1/cms/prod/146/1790867140146-h",
+      links: {
+        "720p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/b12f9b4fb2ae53969dbb89af424b8390",
+        "1080p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/929e9d038aa289affcfcb277dca60d4a"
+      }
+    },
+    // 27
     {
       title: "! New Episodes Everyday !",
       thumbnail: "https://img.freepik.com/premium-vector/coming-soon-banner-with-grunge-brush-stroke-vector-illustration_275806-2107.jpg",
@@ -17645,6 +17861,114 @@ const movies = [
 
 
 // ====================TV Showes==============================//
+
+{
+  id: "Dupahiya",
+  title: "Dupahiya",
+  year: "2026",
+  imdb: "7.4",
+  type: "show",
+  updatedAt: "2026-10-02 16:14",
+  duration: "Season 2",
+  category: ["tvShows","comedy","drama","bollywood","latestReleases" ],
+  description: "Dhadakpur is back! Banwari's barren land is chosen for a mobile tower-but villagers lin...",
+  image: "https://image.tmdb.org/t/p/original/84H7n2ThSPqcSQlcryap3vGymyZ.jpg",
+  banner: "https://m.media-amazon.com/images/S/pv-target-images/2bf4268aadab30373436c6f0afdd205e7afca2b661546eeb758cdb885bbcf3db._SX1920_FMavif_PQ65_.jpg",
+
+  seasons: [
+  {
+    seasonNumber: 2,
+
+    qualities: [
+
+      { name: "480p", size: "1GB", hubcloud: "https://hubcloud.ist/drive/qfrafa1ifoi4yq4", link: "" },
+      { name: "720p x264", size: "2.6GB", hubcloud: "https://hubcloud.ist/drive/1y1qesyg1ssyn2f", link: "" },
+      { name: "1080p x264", size: "6.2GB", hubcloud: "https://hubcloud.ist/drive/azvhnfgbafxnwna", link: "" },
+
+    ],
+
+    episodes: [
+    //Ep 1  
+    {
+      title: "AG OG Lo Ji 5G",
+      thumbnail: "https://m.media-amazon.com/images/S/pv-target-images/165fe9617ab9f56c293a48b9ef7371fe4a7227a6a5948638effa70a2bc2b7055._BR-6_AC_SX360_FMavif_PQ65_.jpg",
+      links: {
+        "720p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/38a7f52757f085a0c959db6dbbf009cb",
+        "1080p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/42cfa3efb0e65966e6e29f85b13597e5"
+      }
+    },
+    //Ep 2  
+    {
+      title: "Gurudakshina",
+      thumbnail: "https://m.media-amazon.com/images/S/pv-target-images/2c8ab958912a0ad68950b3668f89baad877f0ee7b232a18b7ce784966158927c._BR-6_AC_SX360_FMavif_PQ65_.jpg",
+      links: {
+        "720p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/60cac2190beaf511baf66259d27d5e2c",
+        "1080p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/9b476863de13b9530974aaae3a885a82"
+      }
+    },
+    //Ep 3  
+    {
+      title: "Hastakshar",
+      thumbnail: "https://m.media-amazon.com/images/S/pv-target-images/490b457991e1f70a7cd657fde87864b6bb06971ba90f532aba1feb1c0214390b._BR-6_AC_SX360_FMavif_PQ65_.jpg",
+      links: {
+        "720p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/21eb032e4b0176e57faf8e2c7724d04b",
+        "1080p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/8b51372eb3378b01b0b393e1b35f0575"
+      }
+    },
+    //Ep 4  
+    {
+      title: "Khaki Wala Gunda",
+      thumbnail: "https://m.media-amazon.com/images/S/pv-target-images/3a78fb438ce8168cb565f3f604d99b93f2a4bf283396b324c9011fa27dd23516._BR-6_AC_SX360_FMavif_PQ65_.jpg",
+      links: {
+        "720p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/6364cbbc7d038cad6802bd41f11f5de2",
+        "1080p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/affe8c3a9701364cbda778cd00322a3f"
+      }
+    },
+    //Ep 5  
+    {
+      title: "Prem Tribhuj",
+      thumbnail: "https://m.media-amazon.com/images/S/pv-target-images/ba7c4d10b5689a63928b31f267dc280570dc1d20a54b23a6982515fa1d281b08._BR-6_AC_SX360_FMavif_PQ65_.jpg",
+      links: {
+        "720p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/6bf6d67d51a25768de61edc0c5e7bbe2",
+        "1080p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/f4c3b5cb215bc7b8887a245b0dbe1416"
+      }
+    },
+    //Ep 6  
+    {
+      title: "Double Engine",
+      thumbnail: "https://m.media-amazon.com/images/S/pv-target-images/79b2011351c5b2d13e9e079b52bec802865f26b2890105e47a7bd44aa452a2c9._BR-6_AC_SX360_FMavif_PQ65_.jpg",
+      links: {
+        "720p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/4f899d8f2f0ba54085b9948291e09dbc",
+        "1080p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/018ee49c327fd89f494fffdb9244aef7"
+      }
+    },
+    //Ep 7  
+    {
+      title: "Bloody Beauty",
+      thumbnail: "https://m.media-amazon.com/images/S/pv-target-images/f4a7f091c19fe0ed8c01def393ce67be38a3c1dee9c16cd9b065e0b568b2248a._BR-6_AC_SX360_FMavif_PQ65_.jpg",
+      links: {
+        "720p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/3dc3f02292a684e6352031dcc8b41690",
+        "1080p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/976c7ff4919b7d58ec145320e2b180bb"
+      }
+    },
+    //Ep 8  
+    {
+      title: "Pareeksha",
+      thumbnail: "https://m.media-amazon.com/images/S/pv-target-images/cdbdba7ec81be7a38ae935dddf4441e6b122dc5cf73ab4e30aec4f73ff1171a4._BR-6_AC_SX360_FMavif_PQ65_.jpg",
+      links: {
+        "720p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/b7911f6e29f7c80e49ad1a7d2f347c6d",
+        "1080p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/14ac9618076d7119748614fb268beb62"
+      }
+    },
+
+   ]
+
+  }
+
+
+ ]
+
+},
 
 {
   id: "Hunkkaar: The Roar",
