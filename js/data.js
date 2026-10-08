@@ -168,6 +168,14 @@ const movies = [
 
 
 
+
+
+
+
+
+
+
+
 // ========================================================\\
 
 
@@ -176,6 +184,73 @@ const movies = [
 
 
 //================= letest Releases Movie =====================\\
+
+{
+  id: "Chaali Din",
+  title: "Chaali Din",
+  year: "2026",
+  imdb: "8.2",
+  type: "movie",
+  updatedAt: "2026-10-08 15:55",
+  category: ["movies", "adventure", "drama", "latestReleases"],
+  duration: "2h 5m",
+  description: "Kesar's path intertwines with a mystical Fakir during a profound 40-day pilgrimage. Amid...",
+  image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuXe64EOGSfuDAcsC7wMcGrOGcnN3ym8afXsmXhib-lw&s=10",
+  banner: "https://cdn.district.in/movies-assets/images/cinema/Chaali-Din-cover-fae9a890-6877-11f1-a222-e99c3eadbc9a.jpg",
+
+  qualities: [
+
+  { name: "480p", size: "440MB", link: "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/18d83e20d2406f5a423b7e96002a0b91" },
+  { name: "720p x264", size: "1.1GB", link: "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/be323a93708a5cfadb07d6b7601c3d1d" },
+  { name: "1080p x264", size: "2.4GB", link: "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/f273cd740b35b4ba71208529c674d681" },
+  { name: "1440p MULTi WEB-DL", size: "2.7GB", hubcloud: "https://hubcloud.ist/drive/tdl1wjoooz8l7cw", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/bf52812c089d6f5a2851f2908b2c34b9?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T102504Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Chaali.Din.2026.1080p.KONE.WEB-DL.Punjabi.AAC2.0.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=f8c625d27c717362522ef8d71cbff70c5fbabc00c9beb95d024638f02851aca7" }],
+
+
+
+
+
+  link: {
+
+    "480p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/18d83e20d2406f5a423b7e96002a0b91",
+    "720p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/be323a93708a5cfadb07d6b7601c3d1d",
+    "1080p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/f273cd740b35b4ba71208529c674d681"
+
+  }
+
+},
+
+{
+  id: "Vadala",
+  title: "Vadala",
+  year: "2026",
+  imdb: "4",
+  type: "movie",
+  updatedAt: "2026-10-08 15:44",
+  category: ["movies", "drama", "thriller", "latestReleases", "southIndian"],
+  duration: "1h 43m",
+  description: "A seemingly perfect couple's life takes an unsettling turn when an unexpected person ent...",
+  image: "https://image.tmdb.org/t/p/w500/fK8TdIPdyJaaFMHlUV3JEZKFONJ.jpg",
+  banner: "https://m.media-amazon.com/images/S/pv-target-images/b807f9d808acb3a40e3e7c6f6dd379aa094de6572af62f86441c7c3a95340cbc._SX1920_FMavif_PQ65_.jpg",
+
+  qualities: [
+
+  { name: "480p", size: "400MB", link: "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/52679b2190c8c362c2bbc774763abb03" },
+  { name: "720p x264", size: "1GB", link: "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/39eb074aa4b656eb8c75572400715f4e" },
+  { name: "1080p x264", size: "2.2GB", link: "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/468fe9a5d8a75ba5d0aa9934e48bec27" }],
+
+
+
+
+
+  link: {
+
+    "480p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/52679b2190c8c362c2bbc774763abb03",
+    "720p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/39eb074aa4b656eb8c75572400715f4e",
+    "1080p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/468fe9a5d8a75ba5d0aa9934e48bec27"
+
+  }
+
+},
 
 {
   id: "Fall 2: Deadpoint",
@@ -258,9 +333,9 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "560MB", hubcloud: "https://hubcloud.ist/drive/nkjnnxnxnf0kgup", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/f318ae4808f63a36c28b68d2790ccfd6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124226Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spider-Man.Brand.New.Day.2026.480p.English.WEB-DL.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=96e13ffb75e7afa663a2f1c480dbcc68ea7d03c9c17e7245802ae77371780c93" },
-  { name: "720p x264", size: "1.4GB", hubcloud: "https://hubcloud.ist/drive/bpc1vlr0gwbrp8k", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/8bfceba13c77fcb06dd206dc4dd50946?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124228Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spider-Man.Brand.New.Day.2026.720p.DS4K.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=934b16cfcd7e46d7d1857891cd8502e2308b61e3b9887ef6d0647c3ffb2d2cf4" },
-  { name: "1080p x264", size: "3.2GB", hubcloud: "https://hubcloud.ist/drive/5g5elvmg5iv99lb", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/741a521b9f62f68cd011297430340225?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124227Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spider-Man.Brand.New.Day.2026.1080p.DS4K.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=e338fc1c14e98aea7dbe3eb6b0c33c147c296c127cfc03bc09aefef0cb9a41ca" }],
+  { name: "480p", size: "560MB", hubcloud: "https://hubcloud.ist/drive/nkjnnxnxnf0kgup", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/f318ae4808f63a36c28b68d2790ccfd6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120550Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spider-Man.Brand.New.Day.2026.480p.English.WEB-DL.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=3a5012dea962abbda23de0f01832171fe6fd9325193beb5c00ae86718fcc791d" },
+  { name: "720p x264", size: "1.4GB", hubcloud: "https://hubcloud.ist/drive/uch1s0zn0nop0uo", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/0b229a2a3f49289fa9768b76c9016d17?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T103529Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spider-Man.Brand.New.Day.2026.iMAX.720p.WEBRip.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=408f62dd8bf8f7460aa1840d8653a35aa6322f1c9bb073011a8b407586b13f72" },
+  { name: "1080p x264", size: "3.1GB", hubcloud: "https://hubcloud.ist/drive/o3borodrdd3y7zb", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/36e62672b2b2a63ef6d1df90dfa97b0f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T110907Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spider-Man.Brand.New.Day.2026.iMAX.1080p.WEBRip.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=761e8a0991b2ee7c69b41526ee9d0ac17808e86280338da42bcd286b23b70bbb" }],
 
 
 
@@ -268,8 +343,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/8bfceba13c77fcb06dd206dc4dd50946?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124228Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spider-Man.Brand.New.Day.2026.720p.DS4K.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=934b16cfcd7e46d7d1857891cd8502e2308b61e3b9887ef6d0647c3ffb2d2cf4",
-    "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/741a521b9f62f68cd011297430340225?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124227Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spider-Man.Brand.New.Day.2026.1080p.DS4K.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=e338fc1c14e98aea7dbe3eb6b0c33c147c296c127cfc03bc09aefef0cb9a41ca", "480p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/f318ae4808f63a36c28b68d2790ccfd6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124226Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spider-Man.Brand.New.Day.2026.480p.English.WEB-DL.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=96e13ffb75e7afa663a2f1c480dbcc68ea7d03c9c17e7245802ae77371780c93"
+    "720p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/0b229a2a3f49289fa9768b76c9016d17?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T103529Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spider-Man.Brand.New.Day.2026.iMAX.720p.WEBRip.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=408f62dd8bf8f7460aa1840d8653a35aa6322f1c9bb073011a8b407586b13f72",
+    "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/36e62672b2b2a63ef6d1df90dfa97b0f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T110907Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spider-Man.Brand.New.Day.2026.iMAX.1080p.WEBRip.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=761e8a0991b2ee7c69b41526ee9d0ac17808e86280338da42bcd286b23b70bbb", "480p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/f318ae4808f63a36c28b68d2790ccfd6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120550Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spider-Man.Brand.New.Day.2026.480p.English.WEB-DL.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=3a5012dea962abbda23de0f01832171fe6fd9325193beb5c00ae86718fcc791d"
 
   }
 
@@ -359,7 +434,7 @@ const movies = [
   { name: "480p", size: "500MB", link: "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/fdf2370b256d65c41747e8742df2ae8e" },
   { name: "720p x264", size: "1.3GB", link: "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/5fb527fbfcdebecaa39169ce36c0474d" },
   { name: "1080p x264", size: "2.9GB", link: "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/d590ef9d37bbe4c343e3f0522823a871" },
-  { name: "HQ 1080p", size: "10GB", hubcloud: "https://hubcloud.ist/drive/tcetzjctotzctj5", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/1ca9dfd167a84186aaf7e42a8c3ea4da?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124220Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Drishyam-The.Conclusion.2026.HQ-Rip.1080p.V2-HDTC.Hindi-LiNE.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=2cfd0260497b4c1710cc9a1a59fd213a7b12365c8649de610b354530b9664bff" }],
+  { name: "HQ 1080p", size: "10GB", hubcloud: "https://hubcloud.ist/drive/tcetzjctotzctj5", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/1ca9dfd167a84186aaf7e42a8c3ea4da?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T110847Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Drishyam-The.Conclusion.2026.HQ-Rip.1080p.V2-HDTC.Hindi-LiNE.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=b5d676b5e00c37173f25724031d2a5e3e23836c1679cdae1e589dc5c69aebe82" }],
 
 
 
@@ -855,7 +930,7 @@ const movies = [
   { name: "480p", size: "370MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/7a0514a9cdaaa2233d9168704334b409" },
   { name: "720p x264", size: "940MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/7a5bd4e2293dbd9c807c4cfe1de53276" },
   { name: "1080p x264", size: "2GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/dec8ca83e04aa687018cb942342ba7ca" },
-  { name: "1440p MULTi WEB-DL", size: "5.2GB", hubcloud: "https://hubcloud.ist/drive/4i8tl4mkbficwur", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/3fc9023080ac50ff25bb92d8495e298d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124256Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Ip.Man.Kung.Fu.Legend.2026.1080p.AMZN.WEB-DL.Multi.DDP2.0.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=56a91f5a7e147725b8227483610fe35b2152047684509847da50d59340a08747" }],
+  { name: "1440p MULTi WEB-DL", size: "5.2GB", hubcloud: "https://hubcloud.ist/drive/4i8tl4mkbficwur", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/3fc9023080ac50ff25bb92d8495e298d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T101519Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Ip.Man.Kung.Fu.Legend.2026.1080p.AMZN.WEB-DL.Multi.DDP2.0.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=456d9e5e32661e8abd0f030d8ac231bea35776582f7cc141156e5363bb26e6d5" }],
 
 
 
@@ -988,7 +1063,7 @@ const movies = [
   { name: "480p", size: "410MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/faee64df0a234cadb4899fb4265739cc" },
   { name: "720p x264", size: "1GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/e9c1114dc63a285663c6097c7254eebd" },
   { name: "1080p x264", size: "2.3GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/e3d2cdf3183feb040b62eb1917c0f4bf" },
-  { name: "1440p MULTi WEB-DL", size: "4.6GB", hubcloud: "https://hubcloud.ist/drive/xqynnecwl1hwqfp", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/dc1a7eb7b8caf15a953db01fa9b9295f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124316Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Hokum.2026.1080p.AMZN.WEB-DL.Multi.DDP2.0.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=93c9ba9518c91f07997eaea783f4127496e1e485048cbc6a93ffeafca120dbd7" }],
+  { name: "1440p MULTi WEB-DL", size: "4.6GB", hubcloud: "https://hubcloud.ist/drive/xqynnecwl1hwqfp", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/dc1a7eb7b8caf15a953db01fa9b9295f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T102533Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Hokum.2026.1080p.AMZN.WEB-DL.Multi.DDP2.0.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=3204116bece5f463c6c489c7d3cb8ba94ea137fd8c0436a93a612197246a9e88" }],
 
 
 
@@ -1022,7 +1097,7 @@ const movies = [
   { name: "480p", size: "470MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/e5b498e2579b08a848e604d974e5fda6" },
   { name: "720p x264", size: "1.1GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/6282ca8c42f1cfc85ef9890ab4583b57" },
   { name: "1080p x264", size: "2.6GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/4b44f08d5b05b5ac667f784b224484bc" },
-  { name: "1440p MULTi WEB-DL", size: "3.8GB", hubcloud: "https://hubcloud.ist/drive/8avfnpm8lbvagpa", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/1cc9da319663fc4e0a9589d70dcc4b8a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124331Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Bombay.Stories.2026.1080p.WEB-DL.Hindi.DDP5.1.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=aba06edc3edacd9cfd83a9d4b82ea35b969a803cb2ca2b5f9271025c33e79d59" }],
+  { name: "1440p MULTi WEB-DL", size: "3.8GB", hubcloud: "https://hubcloud.ist/drive/8avfnpm8lbvagpa", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/1cc9da319663fc4e0a9589d70dcc4b8a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T101609Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Bombay.Stories.2026.1080p.WEB-DL.Hindi.DDP5.1.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=a60eb4d323e182b50c29eacc9e42ddedb6f6e4de6b0cf586f2aeb23451028b2a" }],
 
 
 
@@ -1089,7 +1164,7 @@ const movies = [
   { name: "480p", size: "350MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/bdb02ce8f82cc2fa0dee8b1f751bce69" },
   { name: "720p x264", size: "860", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/d952788cb7f522ff764bcc2a01629b6d" },
   { name: "1080p x264", size: "1.8GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/875ed2ec8d61483c19195f8f0067a0db" },
-  { name: "HQ 1080p", size: "8.8GB", hubcloud: "https://hubcloud.ist/drive/mbjsujbwx9jjfv1", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/e797fe1ed465293d9adc2d6f5960c0ca?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124419Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The%20Woman%20in%20the%20Yard%20%282025%29%201080p%20BluRay%20x264%20%5BHindi%20NF%20DDP%205.1%20640kbps%20%2B%20English%20DDP%207.1%5D%20ESub-%28j3rico-4kHdHub%29.mkv%22&X-Amz-Signature=4987a77e80cee379d00b3369a192d05e9cd6137a68e992aadb0b12322a626ab9" }],
+  { name: "HQ 1080p", size: "8.8GB", hubcloud: "https://hubcloud.ist/drive/mbjsujbwx9jjfv1", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/e797fe1ed465293d9adc2d6f5960c0ca?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120608Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The%20Woman%20in%20the%20Yard%20%282025%29%201080p%20BluRay%20x264%20%5BHindi%20NF%20DDP%205.1%20640kbps%20%2B%20English%20DDP%207.1%5D%20ESub-%28j3rico-4kHdHub%29.mkv%22&X-Amz-Signature=36fdbf70d2c891cf2d4df5147c859bb7511eb1b05e6681348ff275861491adf7" }],
 
 
 
@@ -1123,7 +1198,7 @@ const movies = [
   { name: "480p", size: "490MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/f15ea00ca9179ff56fff699b8aba9b06" },
   { name: "720p x264", size: "1.1GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/28297efbffab88f095d51bd3f308b588" },
   { name: "1080p x264", size: "2.5GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/43bd9021c77b4522338dbba578945907" },
-  { name: "1440p MULTi WEB-DL", size: "5.7GB", hubcloud: "https://hubcloud.ist/drive/vawe1xmzk3vljxz", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/abf21bd4931d44479ed2a37b13aa8e89?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124513Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The%20Friend%20%282024%29%201080p%20AMZN%20WEB-DL%20x264%20%5BHindi%20NF%20DDP%205.1%20640kbps%20%2B%20English%20DDP%205.1%5D%20ESub-%28BYNDR-4kHdHub%29.mkv%22&X-Amz-Signature=aef01db63423417d41c552f9ad5292e4abba952bd213e75e8de6af5e886e913c" }],
+  { name: "1440p MULTi WEB-DL", size: "5.7GB", hubcloud: "https://hubcloud.ist/drive/vawe1xmzk3vljxz", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/abf21bd4931d44479ed2a37b13aa8e89?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120612Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The%20Friend%20%282024%29%201080p%20AMZN%20WEB-DL%20x264%20%5BHindi%20NF%20DDP%205.1%20640kbps%20%2B%20English%20DDP%205.1%5D%20ESub-%28BYNDR-4kHdHub%29.mkv%22&X-Amz-Signature=f1abe11e5e2242addc47ff9ddfc3c6b966bcb9b4e58fef845bc6eb7f72b494c2" }],
 
 
 
@@ -1157,7 +1232,7 @@ const movies = [
   { name: "480p", size: "590MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/d50b54db9e7ad5ec4709b84dd01d0339" },
   { name: "720p x264", size: "1.4GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/f144f598998678886cdf5eedfb19d2ec" },
   { name: "1080p x264", size: "3.2GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/942bc55cee11ddf42282a0ad6c9e685b" },
-  { name: "1440p MULTi WEB-DL", size: "4.1GB", hubcloud: "https://hubcloud.ist/drive/xas9weqsh1fqbe1", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/38ac3ea8b1f4a38776541006d9a7f088?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124604Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Nilakanta.2026.UNCUT.1080p.SNXT.WEB-DL.Hindi.DDP5.1-Telugu.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=457df9903c8cf2bc2ca8c6388efe04a4837d8d1961e45e04004218904567182b" }],
+  { name: "1440p MULTi WEB-DL", size: "4.1GB", hubcloud: "https://hubcloud.ist/drive/xas9weqsh1fqbe1", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/38ac3ea8b1f4a38776541006d9a7f088?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120616Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Nilakanta.2026.UNCUT.1080p.SNXT.WEB-DL.Hindi.DDP5.1-Telugu.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=5e0100c2e88cb92eaa62d20c8d502050378cbf39517c13a25def9889b1eb5bbf" }],
 
 
 
@@ -1191,7 +1266,7 @@ const movies = [
   { name: "480p", size: "450MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/326ffa2b042b6b714dcc1626f2f255be" },
   { name: "720p x264", size: "1.1GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/f499f306270bd9a1ab3bf8ca9e5a5752" },
   { name: "1080p x264", size: "2.4GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/889998e5638134def74c86953a0aec35" },
-  { name: "1440p MULTi WEB-DL", size: "2.8GB", hubcloud: "https://hubcloud.ist/drive/1segevm7m8v5e7v", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/dc6cb535ffb317c25944b756eaebdc13?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124613Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Bebe.Main.Badmash.Banuga.2026.1080p.KONE.WEB-DL.Punjabi.AAC2.0.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=90248f32d23409da1d43409cf5a9e397ab2a7286349795ffebaa8f4922ba205b" }],
+  { name: "1440p MULTi WEB-DL", size: "2.8GB", hubcloud: "https://hubcloud.ist/drive/1segevm7m8v5e7v", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/dc6cb535ffb317c25944b756eaebdc13?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120619Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Bebe.Main.Badmash.Banuga.2026.1080p.KONE.WEB-DL.Punjabi.AAC2.0.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=26e73207821e00538275841a92505573a8bb7b12af9d4ecf7b67ee8f1e11d862" }],
 
 
 
@@ -1225,7 +1300,7 @@ const movies = [
   { name: "480p", size: "610MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/984d1e98ab36a35c9254d014e6666971" },
   { name: "720p x264", size: "1.5GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/e282800c49f2ab5afbdd560093275ec9" },
   { name: "1080p x264", size: "3.3GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/1417e026c0078b7e3ede17f155fd8105" },
-  { name: "1440p MULTi WEB-DL", size: "7.5GB", hubcloud: "https://hubcloud.ist/drive/zxdzzoxokaic8eh", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/c2b7f2f198a7cad643075af9a2ae1ea0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124617Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mahakavya.Shri.Ramayan.Katha.2026.HQ.1080p.HDTC.Hindi.Clean.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=54e926c0f7e5a178fcfe3162fd1bf51365b3cc4cb03b2fe4aaf6c220c0c7b9e7" }],
+  { name: "1440p MULTi WEB-DL", size: "7.5GB", hubcloud: "https://hubcloud.ist/drive/zxdzzoxokaic8eh", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/c2b7f2f198a7cad643075af9a2ae1ea0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T103507Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mahakavya.Shri.Ramayan.Katha.2026.HQ.1080p.HDTC.Hindi.Clean.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=2ccbc73b47fb9c20f8b05778178e1545895565f83ebf440c22ebd92d3d5ca9bf" }],
 
 
 
@@ -1259,8 +1334,8 @@ const movies = [
   { name: "480p", size: "460MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/5661847a074ac46775873822cc65a0b1" },
   { name: "720p x264", size: "1.1GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/b0331ffa51e0e29baac9bc7162d8a6fd" },
   { name: "1080p x264", size: "2.6GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/8a771bd496e13956e914c897fdcf067f" },
-  { name: "HQ-Rip 1080p", size: "7GB", hubcloud: "https://hubcloud.ist/drive/sz7zbdisz7npnps", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/3409da97a36de13d11552ce744ecd555?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124301Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Vvaan.2026.HQ-Rip.1080p.V2-HDTC.Hindi-LiNE.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=5aa488c1ce547aabd64edcfaa1e0b4632b84531940e8c32c8be108ce1b3026ac" },
-  { name: "HQ 1080p", size: "13.7GB", hubcloud: "https://hubcloud.ist/drive/kepo7jkowv7bp6o", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/7581e1d457ca0aee1d3b06a4e1299e5b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124624Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Vvaan.2026.HQ.1080p.V2-HDTC.Hindi-LiNE.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=072dd018e4915be9c19445f8e091416b3bf802d8f2a6aac7650f05e07b1d12d9" }],
+  { name: "HQ-Rip 1080p", size: "7GB", hubcloud: "https://hubcloud.ist/drive/sz7zbdisz7npnps", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/3409da97a36de13d11552ce744ecd555?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T113922Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Vvaan.2026.HQ-Rip.1080p.V2-HDTC.Hindi-LiNE.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=ed080474eefa166b3209d258c72926fcfc5a7e43803e14ecf66446b5ba1057eb" },
+  { name: "HQ 1080p", size: "13.7GB", hubcloud: "https://hubcloud.ist/drive/kepo7jkowv7bp6o", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/7581e1d457ca0aee1d3b06a4e1299e5b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T103702Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Vvaan.2026.HQ.1080p.V2-HDTC.Hindi-LiNE.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=43d3b6710d47cd24f7c1777aca03421039a01d7186679a1796f74074d89cdbb0" }],
 
 
 
@@ -1294,8 +1369,8 @@ const movies = [
   { name: "480p", size: "640MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/3913125cf909f8db37689ada290e7842" },
   { name: "720p x264", size: "1.6GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/19574cdc433b39ff3b2cba0aab49b7c4" },
   { name: "1080p x264", size: "3.6GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/3e5002da3698a7aedbc07ba88053c042" },
-  { name: "HQ-Rip 1080p", size: "9.3GB", hubcloud: "https://hubcloud.ist/drive/ubfoppzpkgbzasg", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/8f444efce9d2aef08c2170d3160e7f6b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124626Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Paradise.2026.HQ-Rip.1080p.HDTC.Hindi-Telugu.LiNE.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=c2b895facf91a386ae8deb9edac98f17eac6821bc7ceb7f5e61aed2ff44322bd" },
-  { name: "HQ 1080p", size: "18.2GB", hubcloud: "https://hubcloud.ist/drive/iip4cllii4c1hp4", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/ebe1e1cafebb03664433dd4188b4ffce?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124239Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Paradise.2026.HQ.1080p.HDTC.Hindi-Telugu.LiNE.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=d8ff8b85ae0912e0155e2aff76420a2dd0ee0bea16c179ba1b333cb5ff0d4dee" }],
+  { name: "HQ-Rip 1080p", size: "9.3GB", hubcloud: "https://hubcloud.ist/drive/ubfoppzpkgbzasg", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/8f444efce9d2aef08c2170d3160e7f6b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T114516Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Paradise.2026.HQ-Rip.1080p.HDTC.Hindi-Telugu.LiNE.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=d24d52430af9510c982d89e0e6d3efa78450ee3e146d70194ebded6a7b70d4b3" },
+  { name: "HQ 1080p", size: "18.2GB", hubcloud: "https://hubcloud.ist/drive/iip4cllii4c1hp4", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/ebe1e1cafebb03664433dd4188b4ffce?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T115132Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Paradise.2026.HQ.1080p.HDTC.Hindi-Telugu.LiNE.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=adfb97caf3f0f3679b2ad737ae1b9574946a9a177e9e5781c6cd4c04c230d854" }],
 
 
 
@@ -1329,7 +1404,7 @@ const movies = [
   { name: "480p", size: "440MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/b2fca0bf317730a712cb694e1bfc3f0a" },
   { name: "720p x264", size: "1.1GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/67131fff0d4784eb2769c2e225ced74f" },
   { name: "1080p x264", size: "2.4GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/fba804e0326e281a38a712ea7ca970e3" },
-  { name: "HQ 1080p", size: "5.4GB", hubcloud: "https://hubcloud.ist/drive/0z3h0tmqztgw0wg", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/2b29f83b950a2b464d4234be97823b89?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124633Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Lutt.Mubarak.2026.HQ.1080p.HDTC.Punjabi.Clean.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=6ad3a047d2b6cd76fb245aa338ce3f77707ec1186a2be2248c49e3069836d046" }],
+  { name: "HQ 1080p", size: "5.4GB", hubcloud: "https://hubcloud.ist/drive/0z3h0tmqztgw0wg", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/2b29f83b950a2b464d4234be97823b89?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120633Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Lutt.Mubarak.2026.HQ.1080p.HDTC.Punjabi.Clean.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=cbae15803ee87deda42461f4b0fadd48fb10a91978922b934cc09bfdad0652df" }],
 
 
 
@@ -1363,7 +1438,7 @@ const movies = [
   { name: "480p", size: "400MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/d4a2c374027015943f1fd7effd96ee35" },
   { name: "720p x264", size: "1GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/ba0639d989ce6d3dd5957cf59bf3657e" },
   { name: "1080p x264", size: "2.1GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/f470ebf8845ba30b9295ddadb1b4ac04" },
-  { name: "1440p MULTi WEB-DL", size: "5.3GB", hubcloud: "https://hubcloud.ist/drive/ftutqt0fntfukwt", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/575c9437d08b1878516c93673444c1ff?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124636Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22UNABOMBER.2026.1080p.NF.WEB-DL.Multi.DDP5.1.Atmos.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=885703c4185b5549c381a66b7ac56a9bba6303ddabd1c423fc68ae97e1722884" }],
+  { name: "1440p MULTi WEB-DL", size: "5.3GB", hubcloud: "https://hubcloud.ist/drive/ftutqt0fntfukwt", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/575c9437d08b1878516c93673444c1ff?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120636Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22UNABOMBER.2026.1080p.NF.WEB-DL.Multi.DDP5.1.Atmos.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=b80b34d3ba08032b3aca23cab57a362e042ac561b307960de652eff433298428" }],
 
 
 
@@ -1397,7 +1472,7 @@ const movies = [
   { name: "480p", size: "350MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/e94db7ac98af5250036f1cbe924773af" },
   { name: "720p x264", size: "970MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/3754fe4be062ab64be52d9127a49e0e2" },
   { name: "1080p x264", size: "1.9GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/d7a4ec62437972441102c90b188ead5f" },
-  { name: "1440p MULTi WEB-DL", size: "2.6GB", hubcloud: "https://hubcloud.ist/drive/jcii7pqpajcjtoi", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/990f77f97ffb209ba3aa33f9c74e472a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124639Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mango.Pachcha.2026.1080p.JHS.WEB-DL.Hindi-Multi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=7a2303b2f7328889b60eb94889065933af60bb79d2c0f1e5655f9442a05276c3" }],
+  { name: "1440p MULTi WEB-DL", size: "2.6GB", hubcloud: "https://hubcloud.ist/drive/jcii7pqpajcjtoi", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/990f77f97ffb209ba3aa33f9c74e472a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T103328Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mango.Pachcha.2026.1080p.JHS.WEB-DL.Hindi-Multi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=da2534cb3927408370adaebd262868da062e2f04240cd5042177ce8a3f53afc2" }],
 
 
 
@@ -1431,7 +1506,7 @@ const movies = [
   { name: "480p", size: "520MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/221c9112a9d97b2d6fa8359bff31ba39" },
   { name: "720p x264", size: "1.3GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/5896de2299ff738d44799d73efa0cdb6" },
   { name: "1080p x264", size: "3GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/bfe662b2f471974c88602ad3942c6bd8" },
-  { name: "1440p MULTi WEB-DL", size: "10.4GB", hubcloud: "https://hubcloud.ist/drive/3ohorsblogqrg9l", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/c697bb9cab620e9465f9ccfe769bd3fb?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124645Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dont.Be.Shy.2026.1080p.AMZN.WEB-DL.Hindi.DDPA5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=2f6cc5ddb5366d66efc25f4650ba4a263faf369d363f0a9c1191494086f8920d" }],
+  { name: "1440p MULTi WEB-DL", size: "10.4GB", hubcloud: "https://hubcloud.ist/drive/3ohorsblogqrg9l", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/c697bb9cab620e9465f9ccfe769bd3fb?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120641Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dont.Be.Shy.2026.1080p.AMZN.WEB-DL.Hindi.DDPA5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=b55a1dad14cff85dc4b72692549bca6dd4d8e1cb688b4bd9513cfa090d8a84de" }],
 
 
 
@@ -1465,7 +1540,7 @@ const movies = [
   { name: "480p", size: "480MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/27faf5c7e3fb56a4fc8d64b870ad5293" },
   { name: "720p x264", size: "1.2GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/932038c45d737e43fb7610cab15ac244" },
   { name: "1080p x264", size: "2.8GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/5ddad40e339caf6b80e6fba51cd33b50" },
-  { name: "1440p MULTi WEB-DL", size: "6.5GB", hubcloud: "https://hubcloud.ist/drive/gzt2arg1fuuuu11", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/9da76ecd0ef5dc1d622430ee064870d9?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124648Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Awarapan-2.2026.1080p.AMZN.WEB-DL.Hindi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=6b7ac7d640c45b96bcddcdc2f8ad0a4434a9e96f9a47df762dab21dcc4a82807" }],
+  { name: "1440p MULTi WEB-DL", size: "6.5GB", hubcloud: "https://hubcloud.ist/drive/gzt2arg1fuuuu11", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/9da76ecd0ef5dc1d622430ee064870d9?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T102036Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Awarapan-2.2026.1080p.AMZN.WEB-DL.Hindi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=ca6d64402988d50d15f62dd21830a9794c305802371c41b448faf35d88ec1111" }],
 
 
 
@@ -1499,7 +1574,7 @@ const movies = [
   { name: "480p", size: "500MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/64a0913aeee738d86838512e273725b9" },
   { name: "720p x264", size: "1.3GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/a73fa7d321db506f8ec1765cf28f1485" },
   { name: "1080p x264", size: "2.8GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/08c65219aca35a8c38e6ec3dbbb70047" },
-  { name: "1440p MULTi WEB-DL", size: "4.6GB", hubcloud: "https://hubcloud.ist/drive/koccdsysxbdhlh1", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/003df84c8946571c7eb296d4bae7b7e0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124651Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Habeebi.2026.1080p.SLiV.WEB-DL.Hindi-Multi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=a760cfd973e227e19cdde5184b5470798af72d6091761b5a92f1482b96566ad6" }],
+  { name: "1440p MULTi WEB-DL", size: "4.6GB", hubcloud: "https://hubcloud.ist/drive/koccdsysxbdhlh1", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/003df84c8946571c7eb296d4bae7b7e0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120646Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Habeebi.2026.1080p.SLiV.WEB-DL.Hindi-Multi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=9f977428af4dbb54f202f653a3fa101436f4ce98bf84d0542e075e8e4a5470a0" }],
 
 
 
@@ -1533,7 +1608,7 @@ const movies = [
   { name: "480p", size: "470MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/d37f6cafce1f9e92205bbb29cecebc87" },
   { name: "720p x264", size: "1.2GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/2a4f10cfc6850618f5fdad6fdda99bfd" },
   { name: "1080p x264", size: "2.6GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/616de0210e07f71aec4b47b3bf4c039c" },
-  { name: "1440p MULTi WEB-DL", size: "8.4GB", hubcloud: "https://hubcloud.ist/drive/8wy890z8wfe8vef", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/5cda689d3098a440691eeccd65123239?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124654Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Karmakhya.2026.1080p.AMZN.WEB-DL.Hindi-Multi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=6155598d131834b8edb569637925d2e1fa3e0a6c94729dece7d0d405f8d01e84" }],
+  { name: "1440p MULTi WEB-DL", size: "8.4GB", hubcloud: "https://hubcloud.ist/drive/8wy890z8wfe8vef", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/5cda689d3098a440691eeccd65123239?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T110105Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Karmakhya.2026.1080p.AMZN.WEB-DL.Hindi-Multi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=ea9a057a609a8ee54493851fc2b3df0ba3157aaec34e96e38ae594750c9070e2" }],
 
 
 
@@ -1564,9 +1639,9 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "490MB", hubcloud: "https://hubcloud.ist/drive/g1h9ho44sohsvyn", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/9cc32adc355d6d6db1a364f8e1a3b1e9?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124657Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Battle.2026.480p.WEB-DL.Hindi-Tamil.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=20a2e0cde9b4adf4f9735e0ca1c5e5224c57b47c8c78577ee467b3aee8250463" },
-  { name: "720p x264", size: "1.2GB", hubcloud: "https://hubcloud.ist/drive/rvk85vj3qxo3xvf", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/4894e8afae03e5e9005baa6d0c861355?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124700Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Battle.2026.720p.WEB-DL.Hindi.2.0-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=91f6eb994bae5a13e6dff316c419bfa7dbd6870dd256092dfe77e5240cfd1576" },
-  { name: "1080p x264", size: "2.6GB", hubcloud: "https://hubcloud.ist/drive/9asfanymsyammma", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/187f1410c484ecc032a884bc390ef899?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124703Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Battle.2026.1080p.WEB-DL.Hindi.2.0-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=5ec2df16124876c1166b91895b41dc1c57bb13c7d7bec77f77900bc947b37eef" }],
+  { name: "480p", size: "490MB", hubcloud: "https://hubcloud.ist/drive/g1h9ho44sohsvyn", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/9cc32adc355d6d6db1a364f8e1a3b1e9?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120651Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Battle.2026.480p.WEB-DL.Hindi-Tamil.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=0ba8c2fa0c1c5ac26df515b244fc312a209d475a817203198dda3f40e6cf37ae" },
+  { name: "720p x264", size: "1.2GB", hubcloud: "https://hubcloud.ist/drive/rvk85vj3qxo3xvf", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/4894e8afae03e5e9005baa6d0c861355?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T114748Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Battle.2026.720p.WEB-DL.Hindi.2.0-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=b6c602ec4e3d7242772ab098e86fa7c52bcecfe6993d354a8778253314ea8381" },
+  { name: "1080p x264", size: "2.6GB", hubcloud: "https://hubcloud.ist/drive/9asfanymsyammma", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/187f1410c484ecc032a884bc390ef899?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120657Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Battle.2026.1080p.WEB-DL.Hindi.2.0-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=87b2d1e1cbc9259a981046e1c4fe91f14024dbc12de60199d85b9066788d6f1a" }],
 
 
 
@@ -1574,9 +1649,9 @@ const movies = [
 
   link: {
 
-    "480p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/9cc32adc355d6d6db1a364f8e1a3b1e9?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124657Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Battle.2026.480p.WEB-DL.Hindi-Tamil.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=20a2e0cde9b4adf4f9735e0ca1c5e5224c57b47c8c78577ee467b3aee8250463",
-    "720p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/4894e8afae03e5e9005baa6d0c861355?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124700Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Battle.2026.720p.WEB-DL.Hindi.2.0-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=91f6eb994bae5a13e6dff316c419bfa7dbd6870dd256092dfe77e5240cfd1576",
-    "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/187f1410c484ecc032a884bc390ef899?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124703Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Battle.2026.1080p.WEB-DL.Hindi.2.0-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=5ec2df16124876c1166b91895b41dc1c57bb13c7d7bec77f77900bc947b37eef"
+    "480p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/9cc32adc355d6d6db1a364f8e1a3b1e9?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120651Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Battle.2026.480p.WEB-DL.Hindi-Tamil.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=0ba8c2fa0c1c5ac26df515b244fc312a209d475a817203198dda3f40e6cf37ae",
+    "720p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/4894e8afae03e5e9005baa6d0c861355?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T114748Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Battle.2026.720p.WEB-DL.Hindi.2.0-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=b6c602ec4e3d7242772ab098e86fa7c52bcecfe6993d354a8778253314ea8381",
+    "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/187f1410c484ecc032a884bc390ef899?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120657Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Battle.2026.1080p.WEB-DL.Hindi.2.0-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=87b2d1e1cbc9259a981046e1c4fe91f14024dbc12de60199d85b9066788d6f1a"
 
   }
 
@@ -1600,7 +1675,7 @@ const movies = [
   { name: "480p", size: "450MB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/ce06a6afca048050dd9a499db3107cfb" },
   { name: "720p x264", size: "1.1GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/5f7ea8105382c9d3dcb2583ce03f45bc" },
   { name: "1080p x264", size: "2.5GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/e12649956514a671ca793fa7fbd36fe8" },
-  { name: "1440p MULTi WEB-DL", size: "6.8GB", hubcloud: "https://hubcloud.ist/drive/mrr1nnvn4nfm6va", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/68b51250b561084466d52c9c4247c4eb?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124706Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mension.House.Mallesh.2026.1080p.AMZN.WEB-DL.Hindi.DDP2.0-Telugu.DDP2.0.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=be1984e8cb771b8c6290d21cc9cc30ecb67e7803ce95098ede0f24784a85c840" }],
+  { name: "1440p MULTi WEB-DL", size: "6.8GB", hubcloud: "https://hubcloud.ist/drive/mrr1nnvn4nfm6va", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/68b51250b561084466d52c9c4247c4eb?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120700Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mension.House.Mallesh.2026.1080p.AMZN.WEB-DL.Hindi.DDP2.0-Telugu.DDP2.0.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=72744b6b67859d655f6a899794152310739220e87b936e79b684f46c1029ab33" }],
 
 
 
@@ -1664,9 +1739,9 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "420MB", hubcloud: "https://hubcloud.ist/drive/ipgnpql8j1e1tqc", link: "https://cdn.lenin.buzz/Lust.Stories-2.2023.480p.WEB-DL.Hindi.ESub.x264-HDHub4u.Tv.mkv?token=ea5b67739c29cd0f300c5c9d706af659_11791377221131" },
-  { name: "720p x264", size: "1.1GB", hubcloud: "https://hubcloud.ist/drive/la8s_zqnedeqozn", link: "https://cdn.valentine.guru/Lust.Stories-2.2023.720p.WEB-DL.Hindi.5.1.ESub.x264-HDHub4u.Tv.mkv?token=ea5b67739c29cd0f300c5c9d706af659_11791377224194" },
-  { name: "1080p x264", size: "2.7GB", hubcloud: "https://hubcloud.ist/drive/lc1bdcohl3mz1fr", link: "https://cdn.cocktail.beer/Lust.Stories-2.2023.1080p.WEB-DL.Hindi.5.1.ESub.x264-HDHub4u.Tv.mkv?token=ea5b67739c29cd0f300c5c9d706af659_11791377227758" }],
+  { name: "480p", size: "420MB", hubcloud: "https://hubcloud.ist/drive/ipgnpql8j1e1tqc", link: "https://e3e6566c13b3d740733c1c229e6b3683.r2.cloudflarestorage.com/hub2/Lust.Stories-2.2023.480p.WEB-DL.Hindi.ESub.x264-HDHub4u.Tv.mkv?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8e6953acf88942612355a4b4b6b6944f%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T102352Z&X-Amz-Expires=18000&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Lust.Stories-2.2023.480p.WEB-DL.Hindi.ESub.x264-HDHub4u.Tv.mkv%22&X-Amz-Signature=a605495261b2615deae0a5cf5419e1c523bd131a647fceb1d24d7c0d13e5534e" },
+  { name: "720p x264", size: "1.1GB", hubcloud: "https://hubcloud.ist/drive/la8s_zqnedeqozn", link: "https://e3e6566c13b3d740733c1c229e6b3683.r2.cloudflarestorage.com/hub2/Lust.Stories-2.2023.720p.WEB-DL.Hindi.5.1.ESub.x264-HDHub4u.Tv.mkv?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8e6953acf88942612355a4b4b6b6944f%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T113942Z&X-Amz-Expires=18000&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Lust.Stories-2.2023.720p.WEB-DL.Hindi.5.1.ESub.x264-HDHub4u.Tv.mkv%22&X-Amz-Signature=4762e843e6e6d0ecd53831c67bfe997356468cfde303f305023db1f08c24dd9b" },
+  { name: "1080p x264", size: "2.7GB", hubcloud: "https://hubcloud.ist/drive/lc1bdcohl3mz1fr", link: "https://cdn.cocktail.beer/Lust.Stories-2.2023.1080p.WEB-DL.Hindi.5.1.ESub.x264-HDHub4u.Tv.mkv?token=68ecc726ce3d2042a4b179e380d5db42_11791461224950" }],
 
 
 
@@ -1674,9 +1749,9 @@ const movies = [
 
   link: {
 
-    "480p": "https://cdn.lenin.buzz/Lust.Stories-2.2023.480p.WEB-DL.Hindi.ESub.x264-HDHub4u.Tv.mkv?token=ea5b67739c29cd0f300c5c9d706af659_11791377221131",
-    "720p": "https://cdn.valentine.guru/Lust.Stories-2.2023.720p.WEB-DL.Hindi.5.1.ESub.x264-HDHub4u.Tv.mkv?token=ea5b67739c29cd0f300c5c9d706af659_11791377224194",
-    "1080p": "https://cdn.cocktail.beer/Lust.Stories-2.2023.1080p.WEB-DL.Hindi.5.1.ESub.x264-HDHub4u.Tv.mkv?token=ea5b67739c29cd0f300c5c9d706af659_11791377227758"
+    "480p": "https://e3e6566c13b3d740733c1c229e6b3683.r2.cloudflarestorage.com/hub2/Lust.Stories-2.2023.480p.WEB-DL.Hindi.ESub.x264-HDHub4u.Tv.mkv?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8e6953acf88942612355a4b4b6b6944f%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T102352Z&X-Amz-Expires=18000&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Lust.Stories-2.2023.480p.WEB-DL.Hindi.ESub.x264-HDHub4u.Tv.mkv%22&X-Amz-Signature=a605495261b2615deae0a5cf5419e1c523bd131a647fceb1d24d7c0d13e5534e",
+    "720p": "https://e3e6566c13b3d740733c1c229e6b3683.r2.cloudflarestorage.com/hub2/Lust.Stories-2.2023.720p.WEB-DL.Hindi.5.1.ESub.x264-HDHub4u.Tv.mkv?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=8e6953acf88942612355a4b4b6b6944f%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T113942Z&X-Amz-Expires=18000&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Lust.Stories-2.2023.720p.WEB-DL.Hindi.5.1.ESub.x264-HDHub4u.Tv.mkv%22&X-Amz-Signature=4762e843e6e6d0ecd53831c67bfe997356468cfde303f305023db1f08c24dd9b",
+    "1080p": "https://cdn.cocktail.beer/Lust.Stories-2.2023.1080p.WEB-DL.Hindi.5.1.ESub.x264-HDHub4u.Tv.mkv?token=68ecc726ce3d2042a4b179e380d5db42_11791461224950"
 
   }
 
@@ -1700,7 +1775,7 @@ const movies = [
   { name: "480p", size: "400MB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/1744b1a4f9e90fea592abc5736e4fce2" },
   { name: "720p x264", size: "1GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/adabab3b93fd156ee7111202802df029" },
   { name: "1080p x264", size: "2.1GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/5574b20ddc2de4ee44b4bdd1e905d3f9" },
-  { name: "1440p MULTi WEB-DL", size: "6.2GB", hubcloud: "https://hubcloud.ist/drive/1q8zpwptb0gddt4", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/1d9fa8cd0991dc291b43479930c927ce?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124719Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Toy.Story.5.2026.1080p.MA.WEB-DL.Hindi.AAC2.0-English.DDPA5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=d6fb2e3b147ad67a687804f85765358865c5669ec5dcffd047b2744b30239a93" }],
+  { name: "1440p MULTi WEB-DL", size: "6.2GB", hubcloud: "https://hubcloud.ist/drive/1q8zpwptb0gddt4", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/1d9fa8cd0991dc291b43479930c927ce?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T102830Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Toy.Story.5.2026.1080p.MA.WEB-DL.Hindi.AAC2.0-English.DDPA5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=4cebb653c6664482e260761df201ea683b827d0b52bc2577cebe2f1ffa331a4d" }],
 
 
 
@@ -1768,7 +1843,7 @@ const movies = [
   { name: "480p", size: "430MB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/8137c55b6ca488997e6805c49db0ff61" },
   { name: "720p x264", size: "1.1GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/6c3e65c91494dff447a03250eec4d660" },
   { name: "1080p x264", size: "2.4GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/52ed6cb6bf25da885c678cf00414f8b0" },
-  { name: "1440p MULTi WEB-DL", size: "4.9GB", hubcloud: "https://hubcloud.ist/drive/bylbb8gsspsrnuc", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/4606b1d177ec1fba3bb2af2881c9f362?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124723Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Baby.Do.Die.Do.2026.1080p.NF.WEB-DL.Hindi.DDPA5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=edd3594ebeebbb02ee040c208fa028721d0226298067c292d5d74c221bcfb8dd" }],
+  { name: "1440p MULTi WEB-DL", size: "4.9GB", hubcloud: "https://hubcloud.ist/drive/bylbb8gsspsrnuc", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/4606b1d177ec1fba3bb2af2881c9f362?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T112700Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Baby.Do.Die.Do.2026.1080p.NF.WEB-DL.Hindi.DDPA5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=263fbe283508c91b82e77e8adf4bed5ea3b062b03efe20e3ddf67d5c104752b0" }],
 
 
 
@@ -1802,7 +1877,7 @@ const movies = [
   { name: "480p", size: "610MB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/8567032ef952f8ec8568f080c6b9293b" },
   { name: "720p x264", size: "1.5GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/d74141067048804f76e3a0fc8215a2bc" },
   { name: "1080p x264", size: "3.4GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/4fbee39dd0b2df67ce69603132b833fb" },
-  { name: "1440p MULTi WEB-DL", size: "9GB", hubcloud: "https://hubcloud.ist/drive/qmkmffcfdkcmlmm", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/da073fe02b8d35d7b473b43c56cc03ef?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124728Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mahaan.2022.UNCUT.1080p.AMZN.WEB-DL.Hindi.DDP5.1-Tamil.DDP5.1.ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=54f251bb535e2b865c38ef35e78ac19ffc6ea0351d2e154ba224925eb028e744" }],
+  { name: "1440p MULTi WEB-DL", size: "9GB", hubcloud: "https://hubcloud.ist/drive/qmkmffcfdkcmlmm", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/da073fe02b8d35d7b473b43c56cc03ef?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120715Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mahaan.2022.UNCUT.1080p.AMZN.WEB-DL.Hindi.DDP5.1-Tamil.DDP5.1.ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=bd9e1f464d45c7ab1f03028ced90366e5c57824887a31a3dc1ed0a33d605f749" }],
 
 
 
@@ -1836,7 +1911,7 @@ const movies = [
   { name: "480p", size: "450MB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/47fc42b61698724ebbebee664976bbde" },
   { name: "720p x264", size: "1.2GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/5aeaf17e155aa5c1c7db0bff5c402439" },
   { name: "1080p x264", size: "2.5GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/91608d95b77cb863e7456ada31844dff" },
-  { name: "1440p MULTi WEB-DL", size: "4.5GB", hubcloud: "https://hubcloud.ist/drive/6vmnmbth3d1t1dj", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/a75828335a2eb3809f7fa01cf303a45a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124730Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The%20Wish%20Of%20The%20Fairy%20Fish%20%282023%29%201080p%20WEB-DL%20%5BHindi%20DD%202.0%20%2B%20Russian%20DDP%205.1%5D%20x264%20%28ExKinoRay-4kHDHub.com%29.mkv%22&X-Amz-Signature=82ad6d3d31e0b60efc7e499d77db2181a5132c489ecc7906b45a0c85557e6d69" }],
+  { name: "1440p MULTi WEB-DL", size: "4.5GB", hubcloud: "https://hubcloud.ist/drive/6vmnmbth3d1t1dj", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/a75828335a2eb3809f7fa01cf303a45a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T114557Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The%20Wish%20Of%20The%20Fairy%20Fish%20%282023%29%201080p%20WEB-DL%20%5BHindi%20DD%202.0%20%2B%20Russian%20DDP%205.1%5D%20x264%20%28ExKinoRay-4kHDHub.com%29.mkv%22&X-Amz-Signature=18972e503e7853bf904071996c8349781ab6ac73578de133f7aa5b21d8eeef91" }],
 
 
 
@@ -1867,9 +1942,9 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "190MB", hubcloud: "https://hubcloud.ist/drive/sb0f17fw3dpwwfv", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/cfdabaf77f8f950b8be4791f71284804?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124733Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Beej.2026.480p.AMZN.WEB-DL.Punjabi.DDP2.0.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=d6bf0532ec5730d9fd823f0615a16321f1b040748bbaaa07f2f20d475ebb4862" },
-  { name: "720p x264", size: "570MB", hubcloud: "https://hubcloud.ist/drive/pf3hj1k3hmzuffm", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/76a93096fb3fb8efb926235fcae7d1fe?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124736Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Beej.2026.720p.AMZN.WEB-DL.Punjabi.DDP2.0.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=b638bb63b85b2f49c16a6373a885715be8dcc2c2a7ee681eb479e0384b51ebb0" },
-  { name: "1080p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/snmu1n5np2acvmh", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/c7fc50f6beb556d9430a3214285e23e9?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124739Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Beej.2026.1080p.AMZN.WEB-DL.Punjabi.DDP2.0.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=1362b2763489fc0f4ff8f70f81f2d6a68093e96fcdb8f085afe58f9636cb4f99" }],
+  { name: "480p", size: "190MB", hubcloud: "https://hubcloud.ist/drive/sb0f17fw3dpwwfv", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/cfdabaf77f8f950b8be4791f71284804?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120720Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Beej.2026.480p.AMZN.WEB-DL.Punjabi.DDP2.0.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=5db2accf21e42b634e8d8cf015164cd1ed7eb87277dd902bd037582a43eb0872" },
+  { name: "720p x264", size: "570MB", hubcloud: "https://hubcloud.ist/drive/pf3hj1k3hmzuffm", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/76a93096fb3fb8efb926235fcae7d1fe?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120723Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Beej.2026.720p.AMZN.WEB-DL.Punjabi.DDP2.0.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=293ac747b5ef63ca1db2fd68088b421c211723e3e5bc6ec6b952e1316c23f4f5" },
+  { name: "1080p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/snmu1n5np2acvmh", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/c7fc50f6beb556d9430a3214285e23e9?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120726Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Beej.2026.1080p.AMZN.WEB-DL.Punjabi.DDP2.0.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=364d262f438d7a2da9640f3ac3673c3eb7080c60a14de57dafe4f378cda1eb60" }],
 
 
 
@@ -1877,9 +1952,9 @@ const movies = [
 
   link: {
 
-    "480p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/cfdabaf77f8f950b8be4791f71284804?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124733Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Beej.2026.480p.AMZN.WEB-DL.Punjabi.DDP2.0.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=d6bf0532ec5730d9fd823f0615a16321f1b040748bbaaa07f2f20d475ebb4862",
-    "720p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/76a93096fb3fb8efb926235fcae7d1fe?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124736Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Beej.2026.720p.AMZN.WEB-DL.Punjabi.DDP2.0.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=b638bb63b85b2f49c16a6373a885715be8dcc2c2a7ee681eb479e0384b51ebb0",
-    "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/c7fc50f6beb556d9430a3214285e23e9?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124739Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Beej.2026.1080p.AMZN.WEB-DL.Punjabi.DDP2.0.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=1362b2763489fc0f4ff8f70f81f2d6a68093e96fcdb8f085afe58f9636cb4f99"
+    "480p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/cfdabaf77f8f950b8be4791f71284804?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120720Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Beej.2026.480p.AMZN.WEB-DL.Punjabi.DDP2.0.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=5db2accf21e42b634e8d8cf015164cd1ed7eb87277dd902bd037582a43eb0872",
+    "720p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/76a93096fb3fb8efb926235fcae7d1fe?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120723Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Beej.2026.720p.AMZN.WEB-DL.Punjabi.DDP2.0.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=293ac747b5ef63ca1db2fd68088b421c211723e3e5bc6ec6b952e1316c23f4f5",
+    "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/c7fc50f6beb556d9430a3214285e23e9?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120726Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Beej.2026.1080p.AMZN.WEB-DL.Punjabi.DDP2.0.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=364d262f438d7a2da9640f3ac3673c3eb7080c60a14de57dafe4f378cda1eb60"
 
   }
 
@@ -1903,7 +1978,7 @@ const movies = [
   { name: "480p", size: "430MB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/824ceb479f341373f65862872761ad3a" },
   { name: "720p x264", size: "1.1GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/ac73a7454a28920fb46e43d70ff2b551" },
   { name: "1080p x264", size: "2.4GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/d8b65fb4bde4dd1f4ace42ad0c4aadfe" },
-  { name: "1440p MULTi WEB-DL", size: "9.3GB", hubcloud: "https://hubcloud.ist/drive/b6b571ysy6i1v2h", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/779d600a489f43421ba1f9fdaca0ca8c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124741Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Love.Hypothesis.2026.1080p.AMZN.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=e601f9c12cc4de8a8a6963b8c1c69cbc0e68479096c856d917a6f873bebea72b" }],
+  { name: "1440p MULTi WEB-DL", size: "9.3GB", hubcloud: "https://hubcloud.ist/drive/b6b571ysy6i1v2h", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/779d600a489f43421ba1f9fdaca0ca8c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T104123Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Love.Hypothesis.2026.1080p.AMZN.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=528d0785996a626eafcf0a657fa325e4afce6ae211c3b7a666e1be1f35c10d7c" }],
 
 
 
@@ -1936,7 +2011,7 @@ const movies = [
   { name: "480p", size: "370MB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/ba5512a4c1ff8fb1c45a4ef008f25fa8" },
   { name: "720p x264", size: "1GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/773391c5d4963e28d06e1d0ccf2d67e5" },
   { name: "1080p x264", size: "2GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/e2d366b73f7deee50a656f0ac14d1982" },
-  { name: "1440p MULTi WEB-DL", size: "6.6GB", hubcloud: "https://hubcloud.ist/drive/tazqzxinsdxsqjn", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/9d5d494c5b212613490c9efdc6fe974e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124744Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Gail.Daughtry.and.the.Celebrity.Sex.Pass.2026.1080p.AMZN.WEB-DL.Hindi.DDP5.1.English.DDP5.1.Atmos.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=12c2b04b4454c2e78130cea55ca694b64fd9f4608d122b7b598fb33e9c69665e" }],
+  { name: "1440p MULTi WEB-DL", size: "6.6GB", hubcloud: "https://hubcloud.ist/drive/tazqzxinsdxsqjn", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/9d5d494c5b212613490c9efdc6fe974e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120733Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Gail.Daughtry.and.the.Celebrity.Sex.Pass.2026.1080p.AMZN.WEB-DL.Hindi.DDP5.1.English.DDP5.1.Atmos.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=cab3234aa5fe096284e43027f59b6a292f38c2a056b309dfc1d5671c3f435846" }],
 
 
 
@@ -1970,7 +2045,7 @@ const movies = [
   { name: "480p", size: "470MB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/84b790a00a03a040f864f7986ee70a6a" },
   { name: "720p x264", size: "1GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/9f29a5da9b77df1ecd575c2e6236315d" },
   { name: "1080p x264", size: "2.5GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/e1f1a42bd227e5f1f7c217a4604394aa" },
-  { name: "1440p MULTi WEB-DL", size: "4.4GB", hubcloud: "https://hubcloud.ist/drive/51wijgki8m08fkx", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/7f66c21d4df825481f85f136285edea1?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124747Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22One%20Night%20Only%20%282026%29%20REPACK%201080p%20MA%20WEB-DL%20x264%20%5BHindi%20AMZN%20DDP%205.1%20640kbps%20%2B%20English%20DDP%20Atmos%205.1%5D%20ESub-%28BYNDR-4kHdHub%29.mkv%22&X-Amz-Signature=d4d88c218a696f5fc5d4cf3c0964c67b302c55dbc228e5905740bab82450aabc" }],
+  { name: "1440p MULTi WEB-DL", size: "4.4GB", hubcloud: "https://hubcloud.ist/drive/51wijgki8m08fkx", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/7f66c21d4df825481f85f136285edea1?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120737Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22One%20Night%20Only%20%282026%29%20REPACK%201080p%20MA%20WEB-DL%20x264%20%5BHindi%20AMZN%20DDP%205.1%20640kbps%20%2B%20English%20DDP%20Atmos%205.1%5D%20ESub-%28BYNDR-4kHdHub%29.mkv%22&X-Amz-Signature=10646a556257ea7d50c457c6f608edd9ed3e59fc0e6eb3bca5b0e305fb09c251" }],
 
 
 
@@ -2037,8 +2112,8 @@ const movies = [
   { name: "480p", size: "370MB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/ce22e365d5a9f17029622bd1ca74acd4" },
   { name: "720p x264", size: "990MB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/dcff891b648c9fb7ba1b13ebb1f94f99" },
   { name: "1080p x264", size: "2GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/ab056b58c23d82d47694365c721e858e" },
-  { name: "HQ-Rip 1080p", size: "5.9GB", hubcloud: "https://hubcloud.ist/drive/pgzgghqopwg94jx", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/bd36da1dfb9a1fdb13ad40406c67083b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124750Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Resident.Evil.2026.HQ-Rip.1080p.HDTC.Hindi.Tamil.LiNEs-English.ORG.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=d967c80d29cd60af352c6f4db42002c1cd13f5d26a1d12e8d24b3645344fa06d" },
-  { name: "HQ 1080p", size: "9.4GB", hubcloud: "https://hubcloud.ist/drive/bszd60dwymzvawt", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/777899d208fe3b167cac2fe441d61c16?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124754Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Resident.Evil.2026.HQ.1080p.HDTC.Hindi.Tamil.LiNEs-English.ORG.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=d87c0e9cb3dd84adbfe8e6b0aa05567f1e2c33b350f8e8ddd1b1598ec381d779" }],
+  { name: "HQ-Rip 1080p", size: "5.9GB", hubcloud: "https://hubcloud.ist/drive/pgzgghqopwg94jx", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/bd36da1dfb9a1fdb13ad40406c67083b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T113653Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Resident.Evil.2026.HQ-Rip.1080p.HDTC.Hindi.Tamil.LiNEs-English.ORG.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=4caaff8cecbb2b93b64b56fb20ff15052da91c1c38217d0b1c4e1b7054fc82b2" },
+  { name: "HQ 1080p", size: "9.4GB", hubcloud: "https://hubcloud.ist/drive/bszd60dwymzvawt", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/777899d208fe3b167cac2fe441d61c16?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120742Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Resident.Evil.2026.HQ.1080p.HDTC.Hindi.Tamil.LiNEs-English.ORG.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=9402075f5594579bec9398c6c613253c2c7394b8b79c7148880e838abe8b26d0" }],
 
 
 
@@ -2072,7 +2147,7 @@ const movies = [
   { name: "480p", size: "410MB", link: "https://video-downloads.googleusercontent.com/ADGPM2mUyoG6ALdrVp8iSzJlnNcs9-a1AWvwwLJaiKArUjcqLSP_buJ4tg1xXIyOZBhfW6099_deEpyebGTSLejhg0InMzi4QkWNnOQXyqXq8Vugn4GDNZg6zb9lckUtf4aOBPCY8UMRnczmOGSYuQLq-x3vSENIAaJAl1fjKHK6A2xq-BpHZgkDN3yHzeqwMO4JzzA6ZEdrz1E-DMRPAyPRMHF_dCC2WV4Atl4eUh7T9fasQFiJ0pM" },
   { name: "720p x264", size: "1.1GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/ca2b758f0e1c6d07fbd055e7fdc2ea8b" },
   { name: "1080p x264", size: "2.2GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/c80e10f0ef9e89a5195d5f5bde6dc6e0" },
-  { name: "1440p MULTi WEB-DL", size: "6.3GB", hubcloud: "https://hubcloud.ist/drive/f12erelmsu4emfa", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/1f5f6ab7642746cf14a1cd76bdcfcaaf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124757Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Get.Out.2026.1080p.AMZN.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=afc8d71870fa7cfcf6149bb4a6a4a5026c32456bde42ba3ae62f2dd4782c69eb" }],
+  { name: "1440p MULTi WEB-DL", size: "6.3GB", hubcloud: "https://hubcloud.ist/drive/f12erelmsu4emfa", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/1f5f6ab7642746cf14a1cd76bdcfcaaf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120746Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Get.Out.2026.1080p.AMZN.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=a15e6991737c81034dffdb732ccba15d69c93b2750fb36363353da1283a25695" }],
 
 
 
@@ -2105,7 +2180,7 @@ const movies = [
   { name: "480p", size: "350MB", link: "https://video-downloads.googleusercontent.com/ADGPM2k_nUGC1njY4cDf5PVJazZ2m7zheL5GASq65KcZLXYQR81y84XHiCCaFNoP9KzPp_Mc7uQqVYeZEX0MVbspySXfYm7lk7OwRsgZAsrqbyUQel0JnNhaMDQez-v8-vKDFmGSnEMl9cNJy0z8Jp8lJKPcRZO4w-Jv-86JdkNOpN75gEdNaZXWX9Zgew1ifkDAQTkp5tmvMY2ExbEpGy3-UfdQfg9n64xZ74efRLi9J8d6FCnvRbY" },
   { name: "720p x264", size: "890MB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/3cbf20249d6e47fd8e11e44bcd033c76" },
   { name: "1080p x264", size: "2GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/c728b7c5b8f691fd45c05ac3b24b0e8e" },
-  { name: "1440p MULTi WEB-DL", size: "4.9GB", hubcloud: "https://hubcloud.ist/drive/tz7dojt87odos2y", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/2afc9005fe2535bc5a9abbd96d6a123a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124800Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heer.Sara.2026.1080p.AMZN.WEB-DL.Hindi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=569761a9ffb1e21b148584951e05857276754252d869d8661dcd813209d1903e" }],
+  { name: "1440p MULTi WEB-DL", size: "4.9GB", hubcloud: "https://hubcloud.ist/drive/tz7dojt87odos2y", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/2afc9005fe2535bc5a9abbd96d6a123a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120749Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heer.Sara.2026.1080p.AMZN.WEB-DL.Hindi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=7d523c6286983d40614d1aaedfcf7a84edb6739481e399cf3e1901ad26b98709" }],
 
 
 
@@ -2138,7 +2213,7 @@ const movies = [
   { name: "480p", size: "450MB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/9330d793b1cb139749a781a53d35f88f" },
   { name: "720p x264", size: "1.1GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/2b31f82af55ba3a3f5e1c1b086b34ac1" },
   { name: "1080p x264", size: "2.6GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/55fc4a26aff33bb57d1e4516254b6dae" },
-  { name: "1440p MULTi WEB-DL", size: "3.3GB", hubcloud: "https://hubcloud.ist/drive/lysp1szapn5tlak", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/64ce9eedb0a21e96fa4b8bb549a087ee?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124802Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.India.Story.2026.1080p.JHS.WEB-DL.Hindi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=49f755bd4ad1ee7a8c77fc54fa95eaa525f2c16f316d6bd26d6724757e2104f6" }],
+  { name: "1440p MULTi WEB-DL", size: "3.3GB", hubcloud: "https://hubcloud.ist/drive/lysp1szapn5tlak", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/64ce9eedb0a21e96fa4b8bb549a087ee?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120752Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.India.Story.2026.1080p.JHS.WEB-DL.Hindi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=d586cc8219ba201c85a09f09621877aa635580ae30f808b985d0ca009b3cb924" }],
 
 
 
@@ -2172,7 +2247,7 @@ const movies = [
   { name: "480p", size: "370MB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/6499cb7aae8020f2aa15829a08c26303" },
   { name: "720p x264", size: "920MB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/2cb455cc1f33b5d1e9038c4b4efd3d14" },
   { name: "1080p x264", size: "2.1GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/4d8c4b1ad345bd74a22900091b148dd5" },
-  { name: "HQ 1080p", size: "4.6GB", hubcloud: "https://hubcloud.ist/drive/qn1jh8tqkr78bkb", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/f768eef8a856eeea4a20aad396be2c35?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124805Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Om.Ka.Hari.2026.HQ.1080p.HDTC.Hindi.Clean.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=615205e520a7e30a57033f17196971f362e2507d0d27d73ba99599cfc2eb4666" }],
+  { name: "HQ 1080p", size: "4.6GB", hubcloud: "https://hubcloud.ist/drive/qn1jh8tqkr78bkb", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/f768eef8a856eeea4a20aad396be2c35?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120755Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Om.Ka.Hari.2026.HQ.1080p.HDTC.Hindi.Clean.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=045c998fd6b18d1d1ae9eb34f462c5bda19292dd1c97721654c825c720b381f2" }],
 
 
 
@@ -2206,7 +2281,7 @@ const movies = [
   { name: "480p", size: "500MB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/7237665fca808fed3644b32508c5ec72" },
   { name: "720p x264", size: "1.2GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/c9ca4abe3503766c46512a50603503eb" },
   { name: "1080p x264", size: "2.7GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/7c3d25c133ea2a9a177267f391166c97" },
-  { name: "1440p MULTi WEB-DL", size: "7.2GB", hubcloud: "https://hubcloud.ist/drive/xohrh1m84tqz4mi", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/5e8bec332c72df34b452676911106f89?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124807Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Daayra.2026.HQ-Rip.1080p.V2-HDTC.Hindi-Malayalam.LiNEs.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=593853d315bd6a3651846f2684c504fdd444b276971d9b0eb205bf4acf90bb6a" }],
+  { name: "1440p MULTi WEB-DL", size: "7.2GB", hubcloud: "https://hubcloud.ist/drive/xohrh1m84tqz4mi", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/5e8bec332c72df34b452676911106f89?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T103952Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Daayra.2026.HQ-Rip.1080p.V2-HDTC.Hindi-Malayalam.LiNEs.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=9b1da7240d2ee0051924f8cd24e20cc3f4441730beaa2ef510319c0dd0671a1b" }],
 
 
 
@@ -2240,8 +2315,8 @@ const movies = [
   { name: "480p", size: "530MB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/9336b1c234e795b12ae1e3b0ecb303de" },
   { name: "720p x264", size: "1GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/46329035fe2331d0e9ae14a653f17424" },
   { name: "1080p x264", size: "3GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/0621b23a2b4e55cb7dce73ba4cc405e4" },
-  { name: "1440p MULTi WEB-DL", size: "4.5GB", hubcloud: "https://hubcloud.ist/drive/otasqojk7ilqifo", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/f9b8b7fb5872644b6fc3ed060d1aab7f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124810Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Thudakkam.2026.1080p.JHS.WEB-DL.Hindi-Multi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=605484c0391081caa2fdc805237575c760f0c773d46e55db94a0dfbc0f505e15" },
-  { name: "4K[2160p]", size: "10.5GB", hubcloud: "https://hubcloud.ist/drive/boaboib1vvcvcsi", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/e67748ade7496b7dcb26c4062fb27f11?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124813Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Thudakkam.2026.4K-2160p.SDR.JHS.WEB-DL.Hindi-Multi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=3e7897cbabc421768f78d5da6d470bc04a36eeeac0ae7be187e1386be91c7415" }],
+  { name: "1440p MULTi WEB-DL", size: "4.5GB", hubcloud: "https://hubcloud.ist/drive/otasqojk7ilqifo", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/f9b8b7fb5872644b6fc3ed060d1aab7f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T105404Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Thudakkam.2026.1080p.JHS.WEB-DL.Hindi-Multi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=4abcc5722d4a7b03019adc06e0cd3ba0c2db96ddbace2591ebb8e0a65c115632" },
+  { name: "4K[2160p]", size: "10.5GB", hubcloud: "https://hubcloud.ist/drive/boaboib1vvcvcsi", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/e67748ade7496b7dcb26c4062fb27f11?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120805Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Thudakkam.2026.4K-2160p.SDR.JHS.WEB-DL.Hindi-Multi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=4c0b806b6ed5a36d3c27be0fb90dd7679e2127969787baf29760042f1b640447" }],
 
 
 
@@ -2275,7 +2350,7 @@ const movies = [
   { name: "480p", size: "430MB", link: "https://video-downloads.googleusercontent.com/ADGPM2mbfjSPa5OoIroFH8I4I71JcVJnUxt48G9lAXysP29kgaAVdI7__uEnj-avnhTSLgDBzjt4YjbAeTusO4oH9huPRNWJLsNk7cie4T-YVNcrikoqKC36TzIdLcKWhuN7wjbJV_Mr5534SSKL8kOblO7hsnyorfSNNc_VUgryXG1YMeNZhhVOhuT8R3-uOqhGgm2-S6qkk4WweEW6d2O3EnVvlan9U1vpgkKnNHNOOGSk1eJeoek" },
   { name: "720p x264", size: "1.1GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/bbf97714b57c6d2d43672ed32d1868e3" },
   { name: "1080p x264", size: "2.4GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/15b9fee0e074b3dbcd4ba883a738149c" },
-  { name: "1440p MULTi WEB-DL", size: "6GB", hubcloud: "https://hubcloud.ist/drive/pqeeq9myceogceq", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/afe5b79b8089cbd2aa885861c5a406d6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124815Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Best.of.the.Best.2026.1080p.NF.WEB-DL.Multi.DDP5.1.Atmos.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=c3edac1cfd3d9882d77af438ee8f5d6590f148aad7cd7e6ce4ae8797bd1e2638" }],
+  { name: "1440p MULTi WEB-DL", size: "6GB", hubcloud: "https://hubcloud.ist/drive/pqeeq9myceogceq", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/afe5b79b8089cbd2aa885861c5a406d6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120808Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Best.of.the.Best.2026.1080p.NF.WEB-DL.Multi.DDP5.1.Atmos.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=b84ce79fe707f4a8e44f410f89d630763c91626c8b3d2c934b1eb716000556a3" }],
 
 
 
@@ -2308,7 +2383,7 @@ const movies = [
   { name: "480p", size: "500MB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/94cae3b0f03e6b036a2bf444df4cd093" },
   { name: "720p x264", size: "1.2GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/e01b8da29029fb4967de0737a250d40d" },
   { name: "1080p x264", size: "2.8GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/404cfa5cf633999f523ff0438cf622ea" },
-  { name: "HQ-Rip 1080p", size: "7.6GB", hubcloud: "https://hubcloud.ist/drive/kdhvbnzmnrgefm4", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/984be6abae61c8622374c266b0ae59d0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124818Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22ViBE.2026.HQ-Rip.1080p.HDTC.Hindi-LiNE.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=09a3420f2a7168c73e793c4b6561c9c0585dcb70850c2528e8979ef7f5b0e3a3" }],
+  { name: "HQ-Rip 1080p", size: "7.6GB", hubcloud: "https://hubcloud.ist/drive/kdhvbnzmnrgefm4", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/984be6abae61c8622374c266b0ae59d0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T103832Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22ViBE.2026.HQ-Rip.1080p.HDTC.Hindi-LiNE.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=1f477edf6dc796d579e1fc4a94e33f50af6506c14d1b69bf82b79e8be8e3a109" }],
 
 
 
@@ -2342,7 +2417,7 @@ const movies = [
   { name: "480p", size: "280MB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/79a8d6bf52d4c05fe67a84627893aa3d" },
   { name: "720p x264", size: "710MB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/457b73fcb93cf2dc1b9ca9f4c349e31b" },
   { name: "1080p x264", size: "1.5GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/641c55c8a5dc59448ce73239157ff445" },
-  { name: "1440p MULTi WEB-DL", size: "3GB", hubcloud: "https://hubcloud.ist/drive/0uuzuua3f193jwz", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/0577611825f8cde1e682f70b82671422?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124821Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Papa.Yaar.by.Zakir.Khan.2026.1080p.NF.WEB-DL.Hindi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=e296e31ee8432b76612482554c1b44aeec41604a7dfad4cdbbf0e7d23dea39ba" }],
+  { name: "1440p MULTi WEB-DL", size: "3GB", hubcloud: "https://hubcloud.ist/drive/0uuzuua3f193jwz", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/0577611825f8cde1e682f70b82671422?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T103555Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Papa.Yaar.by.Zakir.Khan.2026.1080p.NF.WEB-DL.Hindi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=3e1176a35d1498062ff60e8e73639c2f41bfac15e719d6645557379de04a1f07" }],
 
 
 
@@ -2376,8 +2451,8 @@ const movies = [
   { name: "480p", size: "570MB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/47e42b4f9638d04f584ea982e0cc6d36" },
   { name: "720p x264", size: "1.4GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/f5b98e00218618507a49e950480b9424" },
   { name: "1080p x264", size: "3.3GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/1f16d0278a1df106d85ca8bb5a964b84" },
-  { name: "1440p MULTi WEB-DL", size: "8.7GB", hubcloud: "https://hubcloud.ist/drive/tpzpjpbop1w1pbw", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/04f6d8d50580e15965bd36ad3101c3cc?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124824Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Lust.Stories-3.2026.1080p.NF.WEB-DL.Hindi-Tamil-Telugu.DDPA5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=139bcdbf52e143e1fdc83ee4046f4afa8e5c2037917516fa5daab6bc9fcf0786" },
-  { name: "4K[2160p]", size: "29.6GB", hubcloud: "https://hubcloud.ist/drive/h8hgxkghkx2amfo", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/1d10aebeaa2e196d44d8f5822c748be1?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124827Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Lust.Stories-3.2026.4K-2160p.SDR.10Bit.NF.WEB-DL.Hindi-Tamil-Telugu.DDPA5.1.HEVC.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=6b96d6dd533bad82269bc9fd228a9d87ae38fa0a036ef8ad78e9d7b9e7998c26" }],
+  { name: "1440p MULTi WEB-DL", size: "8.7GB", hubcloud: "https://hubcloud.ist/drive/tpzpjpbop1w1pbw", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/04f6d8d50580e15965bd36ad3101c3cc?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T102733Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Lust.Stories-3.2026.1080p.NF.WEB-DL.Hindi-Tamil-Telugu.DDPA5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=121c133f33b6abbafdf8ed94a6e9e4f16ab06b9659d323648defda66734e1814" },
+  { name: "4K[2160p]", size: "29.6GB", hubcloud: "https://hubcloud.ist/drive/h8hgxkghkx2amfo", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/1d10aebeaa2e196d44d8f5822c748be1?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120818Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Lust.Stories-3.2026.4K-2160p.SDR.10Bit.NF.WEB-DL.Hindi-Tamil-Telugu.DDPA5.1.HEVC.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=b5de02f6830850934e0a150875b1702f0a25634871e9d45f69069c8a506b5f8c" }],
 
 
 
@@ -2412,7 +2487,7 @@ const movies = [
   { name: "480p", size: "370MB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/411e2e29454f66bc595ea4a5d30025f3" },
   { name: "720p x264", size: "990MB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/7dc747d6e9dbf8da2f95b59f613bb1a4" },
   { name: "1080p x264", size: "2GB", link: "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/9d0980407658d8485a363dfa4821295a" },
-  { name: "1440p MULTi WEB-DL", size: "7.4GB", hubcloud: "https://hubcloud.ist/drive/nfmkqtdzpffc66m", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/5d0f5ba5b61db2eff630249caa1b2c27?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124830Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22You%2BMe.-.Against.the.World.2026.1080p.AMZN.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=10531c830ed2cea690370ade09895261055e86222aeed09dccd7c65298a99ae1" }],
+  { name: "1440p MULTi WEB-DL", size: "7.4GB", hubcloud: "https://hubcloud.ist/drive/nfmkqtdzpffc66m", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/5d0f5ba5b61db2eff630249caa1b2c27?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120822Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22You%2BMe.-.Against.the.World.2026.1080p.AMZN.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=d14755a103874baefee6d6f3b7ab73f76def197be93e1bbb17da77cfb28a728c" }],
 
 
 
@@ -2479,8 +2554,8 @@ const movies = [
   { name: "480p", size: "550MB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/e2731bd7b3e1dc3b9164d6354df919d7" },
   { name: "720p x264", size: "1GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/75cacc4a01849ca7c9b8492e3e8fa812" },
   { name: "1080p x264", size: "3GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/b57604e3478db67d4d9274b20d831854" },
-  { name: "1440p MULTi WEB-DL", size: "8.1GB", hubcloud: "https://hubcloud.ist/drive/jxkvtqewfsuxtgy", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/5053071676c9478e2e41474c90aecc37?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124833Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Modha.Rathri.2026.1080p.NF.WEB-DL.Hindi-Multi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=e886f2393828ec6c127bf535370c4212a9aad84b607abf707978ba43fb483820" },
-  { name: "4K[2160p]", size: "15.5GB", hubcloud: "https://hubcloud.ist/drive/jldzc1hh7emm1jj", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/e42c620662a8239e1dadf23bb8e243d7?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124836Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Modha.Rathri.2026.4K-2160p.SDR.10Bit.NF.WEB-DL.Hindi-Multi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=db8b29b9581c0a7e36013791b1da1c4c0c28727ef383c5149a1952a156638904" }],
+  { name: "1440p MULTi WEB-DL", size: "8.1GB", hubcloud: "https://hubcloud.ist/drive/jxkvtqewfsuxtgy", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/5053071676c9478e2e41474c90aecc37?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T105915Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Modha.Rathri.2026.1080p.NF.WEB-DL.Hindi-Multi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=d1982cb0ec2c5327ed6a757bacaafb27fbdfb350321c7417d876c0885b2690f0" },
+  { name: "4K[2160p]", size: "15.5GB", hubcloud: "https://hubcloud.ist/drive/jldzc1hh7emm1jj", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/e42c620662a8239e1dadf23bb8e243d7?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120827Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Modha.Rathri.2026.4K-2160p.SDR.10Bit.NF.WEB-DL.Hindi-Multi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=4653c3cda0f1f8ebbd7535f1cbf3a5287216c19cf9daf7f876a58cd1f1f8a7a0" }],
 
 
 
@@ -2514,8 +2589,8 @@ const movies = [
   { name: "480p", size: "550MB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/319fa3c7c72d121d7bb1b76bd9878bef" },
   { name: "720p x264", size: "1.3GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/4a190750b8626576b98d3ac82e015b09" },
   { name: "1080p x264", size: "3GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/01202b4df48e76db4bc9d0a2877f0268" },
-  { name: "1440p MULTi WEB-DL", size: "8GB", hubcloud: "https://hubcloud.ist/drive/1am7uqkmg7bu4ja", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/ab4ffa2301d3506872cce078f2f4aa7c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124838Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Irumudi.2026.1080p.NF.WEB-DL.Hindi-Multi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=adecfaffd60a4b55df43043d69315c6e472148f85446e4df6afd1c17bc0cd788" },
-  { name: "4K[2160p]", size: "18.7GB", hubcloud: "https://hubcloud.ist/drive/yi71j7e11x1kv9i", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a79dc40d23c61e6c4fea4af193b9158d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124841Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Irumudi.2026.4K-2160p.SDR.10Bit.NF.WEB-DL.Hindi-Multi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=71bcd247d4ac1338c64b60a3afdd439dc8efad9823d57cb208e02bef434e6542" }],
+  { name: "1440p MULTi WEB-DL", size: "8GB", hubcloud: "https://hubcloud.ist/drive/1am7uqkmg7bu4ja", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/ab4ffa2301d3506872cce078f2f4aa7c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T101206Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Irumudi.2026.1080p.NF.WEB-DL.Hindi-Multi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=b58fc33b024bb1cf622a9b75069a5cf2e3d5ba912bf65553aa3a809acf71a2f4" },
+  { name: "4K[2160p]", size: "18.7GB", hubcloud: "https://hubcloud.ist/drive/yi71j7e11x1kv9i", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a79dc40d23c61e6c4fea4af193b9158d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T102755Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Irumudi.2026.4K-2160p.SDR.10Bit.NF.WEB-DL.Hindi-Multi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=0e18fae805a041d178b83c3c3b6e5985aeff78b1ca24b45543307c64da200b90" }],
 
 
 
@@ -2549,7 +2624,7 @@ const movies = [
   { name: "480p", size: "450MB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/899c06be6f8cd84d90d00f3699ce8d4d" },
   { name: "720p x264", size: "1.1GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/4d0155f3eca9217b664f2dcab995a3b4" },
   { name: "1080p x264", size: "2.5GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/00c2b4b5a2717fe44813ba6ac390838e" },
-  { name: "1440p MULTi WEB-DL", size: "6.3GB", hubcloud: "https://hubcloud.ist/drive/blindk8njhlplbt", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/fb6e3857813ab3f236346a593ac3bdd4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124843Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Kattalan.2026.1080p.AMZN.WEB-DL.Hindi.DDPA5.1-Multi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=9c257277e38bdc0685626c78d808b7f8b3af9c95615928fb6a790ed934566f33" }],
+  { name: "1440p MULTi WEB-DL", size: "6.3GB", hubcloud: "https://hubcloud.ist/drive/blindk8njhlplbt", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/fb6e3857813ab3f236346a593ac3bdd4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120835Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Kattalan.2026.1080p.AMZN.WEB-DL.Hindi.DDPA5.1-Multi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=62094213393e2204ced3f90aeb2bbabd44b4bf4397092c2f53a31bf0e0127f44" }],
 
 
 
@@ -2583,7 +2658,7 @@ const movies = [
   { name: "480p", size: "340MB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/426cf2605567787034a7319f872d049a" },
   { name: "720p x264", size: "1.1GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/426cf2605567787034a7319f872d049a" },
   { name: "1080p x264", size: "2.5GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/c980bd60dd568ab59ef49bda1e72814a" },
-  { name: "1440p MULTi WEB-DL", size: "8.1GB", hubcloud: "https://hubcloud.ist/drive/cqt1fo1qijcd5hc", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/541d56a62cb68c12b0270bf98d4f3f89?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124846Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22SULTANA.2026.1080p.AMZN.WEB-DL.Multi.DDP2.0.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=284f856ee0c32216253029a7306fc5aea42a384254405550ca0bbbf489b551dd" }],
+  { name: "1440p MULTi WEB-DL", size: "8.1GB", hubcloud: "https://hubcloud.ist/drive/cqt1fo1qijcd5hc", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/541d56a62cb68c12b0270bf98d4f3f89?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120838Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22SULTANA.2026.1080p.AMZN.WEB-DL.Multi.DDP2.0.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=0e174f21210ea1a11346b8ab0d226bf35114cd8ec4095d17935214a3fd6a127e" }],
 
 
 
@@ -2613,10 +2688,10 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "450MB", hubcloud: "https://hubcloud.ist/drive/xeckk3rxjxxujke", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/7c9d5fd87959899f89bad6b18f58a5e8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124849Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Carry.On.Jatta.4.2026.480p.AMZN.WEB-DL.Punjabi.DDP2.0.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=2c9a126f4349fe4950f6a310100dd477a5af1e4a3c48ea05e68102a1c8ea420a" },
-  { name: "720p x264", size: "1.3GB", hubcloud: "https://hubcloud.ist/drive/9krklxylkyolkvk", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/cd8ad17b15f1093bdbab82677b9adf3c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124852Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Carry.On.Jatta.4.2026.720p.AMZN.WEB-DL.Punjabi.DDP5.1.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=d055d55436ee029222bfea5e19650989cdc66205aadcd89cfaddd8b98105ec70" },
-  { name: "1080p x264", size: "2.3GB", hubcloud: "https://hubcloud.ist/drive/zzzz3wjkdapwtfq", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b92e3ce36908fb9878a62ec0be48ccd2?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124856Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Carry.On.Jatta.4.2026.1080p.AMZN.WEB-DL.Punjabi.DDP5.1.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=4f4762b5794877966621ba4aab93242e81c59d813afb95dcbfb12c8743fc43cd" },
-  { name: "1440p MULTi WEB-DL", size: "8GB", hubcloud: "https://hubcloud.ist/drive/xqlpe0gt5rrgojf", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/ac36653b43b451768f61ebb835822d1a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124859Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Carry.On.Jatta.4.2026.1080p.AMZN.WEB-DL.Punjabi.DDP5.1.H.264-HDHub4u.Ms..mkv%22&X-Amz-Signature=e6a8f20bb1126fed6f6eea0b665b9f82bf9e8ef0be36017eaa27079901bc750b" }],
+  { name: "480p", size: "450MB", hubcloud: "https://hubcloud.ist/drive/xeckk3rxjxxujke", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/7c9d5fd87959899f89bad6b18f58a5e8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120842Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Carry.On.Jatta.4.2026.480p.AMZN.WEB-DL.Punjabi.DDP2.0.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=6419f4bf90e88fd477813186435144892212bc764c3dd7134b222d59ff31e647" },
+  { name: "720p x264", size: "1.3GB", hubcloud: "https://hubcloud.ist/drive/9krklxylkyolkvk", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/cd8ad17b15f1093bdbab82677b9adf3c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T101255Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Carry.On.Jatta.4.2026.720p.AMZN.WEB-DL.Punjabi.DDP5.1.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=96744f8f1d7be056191d7a12338801668e1ffa5f4b52c987e50e6e799aa8e7a4" },
+  { name: "1080p x264", size: "2.3GB", hubcloud: "https://hubcloud.ist/drive/zzzz3wjkdapwtfq", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b92e3ce36908fb9878a62ec0be48ccd2?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T101135Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Carry.On.Jatta.4.2026.1080p.AMZN.WEB-DL.Punjabi.DDP5.1.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c1ec35921174030d8d452960c19ee070d87731ac3d1c2ef4bde8c6a41be7124b" },
+  { name: "1440p MULTi WEB-DL", size: "8GB", hubcloud: "https://hubcloud.ist/drive/xqlpe0gt5rrgojf", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/ac36653b43b451768f61ebb835822d1a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120849Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Carry.On.Jatta.4.2026.1080p.AMZN.WEB-DL.Punjabi.DDP5.1.H.264-HDHub4u.Ms..mkv%22&X-Amz-Signature=0983b83c17e10bec561504ee30b7b1883b52759a1197c7721ebdae88739f45ce" }],
 
 
 
@@ -2624,9 +2699,9 @@ const movies = [
 
   link: {
 
-    "480p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/7c9d5fd87959899f89bad6b18f58a5e8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124849Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Carry.On.Jatta.4.2026.480p.AMZN.WEB-DL.Punjabi.DDP2.0.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=2c9a126f4349fe4950f6a310100dd477a5af1e4a3c48ea05e68102a1c8ea420a",
-    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/cd8ad17b15f1093bdbab82677b9adf3c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124852Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Carry.On.Jatta.4.2026.720p.AMZN.WEB-DL.Punjabi.DDP5.1.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=d055d55436ee029222bfea5e19650989cdc66205aadcd89cfaddd8b98105ec70",
-    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b92e3ce36908fb9878a62ec0be48ccd2?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124856Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Carry.On.Jatta.4.2026.1080p.AMZN.WEB-DL.Punjabi.DDP5.1.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=4f4762b5794877966621ba4aab93242e81c59d813afb95dcbfb12c8743fc43cd"
+    "480p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/7c9d5fd87959899f89bad6b18f58a5e8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120842Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Carry.On.Jatta.4.2026.480p.AMZN.WEB-DL.Punjabi.DDP2.0.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=6419f4bf90e88fd477813186435144892212bc764c3dd7134b222d59ff31e647",
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/cd8ad17b15f1093bdbab82677b9adf3c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T101255Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Carry.On.Jatta.4.2026.720p.AMZN.WEB-DL.Punjabi.DDP5.1.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=96744f8f1d7be056191d7a12338801668e1ffa5f4b52c987e50e6e799aa8e7a4",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b92e3ce36908fb9878a62ec0be48ccd2?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T101135Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Carry.On.Jatta.4.2026.1080p.AMZN.WEB-DL.Punjabi.DDP5.1.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c1ec35921174030d8d452960c19ee070d87731ac3d1c2ef4bde8c6a41be7124b"
 
   }
 
@@ -2650,7 +2725,7 @@ const movies = [
   { name: "480p", size: "340MB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/324f34b801ca5758d6aa500bf78f1e80" },
   { name: "720p x264", size: "840MB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/324f34b801ca5758d6aa500bf78f1e80" },
   { name: "1080p x264", size: "1.7GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/8b240e9bea18d53227b7a0c494083681" },
-  { name: "1440p MULTi WEB-DL", size: "5.6GB", hubcloud: "https://hubcloud.ist/drive/khmkd4keggttx1a", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/3666bec382640bbe571317af497a70fd?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124902Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Fang.Shiyu.2019.1080p.AMZN.WEB-DL.Hindi.DDP2.0-Chinese.DDP2.0.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=0ee75d64a2945089f134e6102e527daa22b12b142b3c0fa2cdf5e11ea1b7cc17" }],
+  { name: "1440p MULTi WEB-DL", size: "5.6GB", hubcloud: "https://hubcloud.ist/drive/khmkd4keggttx1a", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/3666bec382640bbe571317af497a70fd?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T101641Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Fang.Shiyu.2019.1080p.AMZN.WEB-DL.Hindi.DDP2.0-Chinese.DDP2.0.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=bbdf990edb8958c725150682e98a1099ed73f1758f1059d04ad277bb89397381" }],
 
 
 
@@ -2683,7 +2758,7 @@ const movies = [
   { name: "480p", size: "340MB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/648e62a08d33e4feb266ddd859aef0c3" },
   { name: "720p x264", size: "900MB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/648e62a08d33e4feb266ddd859aef0c3" },
   { name: "1080p x264", size: "1.9GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/c66e06dbd1ecadcc8688fa3bfe7147a8" },
-  { name: "1440p MULTi WEB-DL", size: "5.8GB", hubcloud: "https://hubcloud.ist/drive/sjg9y1skdg1ksy1", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/4ae2d0b8189b578f1b9e29fd9733d37b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124905Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Untitled.Home.Invasion.Romance.2026.1080p.AMZN.WEB-DL.Hindi.DDP5.1.English.DDP5.1.H.264-KyoGo-4kHdHub.mkv%22&X-Amz-Signature=447d9fa1ff295a3fe2d9257c0e1d11874803dd8df3aefb22530df2d48384c4fe" }],
+  { name: "1440p MULTi WEB-DL", size: "5.8GB", hubcloud: "https://hubcloud.ist/drive/sjg9y1skdg1ksy1", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/4ae2d0b8189b578f1b9e29fd9733d37b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120854Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Untitled.Home.Invasion.Romance.2026.1080p.AMZN.WEB-DL.Hindi.DDP5.1.English.DDP5.1.H.264-KyoGo-4kHdHub.mkv%22&X-Amz-Signature=edfbe1421f4c1188d21c58c21a5822ac52207ea398c4cfdd67ad88efe655110f" }],
 
 
 
@@ -2716,7 +2791,7 @@ const movies = [
   { name: "480p", size: "470MB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/660352390c335ed4b1d7102b78f574d3" },
   { name: "720p x264", size: "1GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/37578eed1b2f9ad817d179e80f630ff6" },
   { name: "1080p x264", size: "2.5GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/74e2bf6dc5d3979f225d3f7afda87370" },
-  { name: "1440p MULTi WEB-DL", size: "4.4GB", hubcloud: "https://hubcloud.ist/drive/ii9jtpppyryipyi", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/27fe128c78211ac339ec8f48172c6e5e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124908Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dark.2026.1080p.AMZN.WEB-DL.Hindi-Tamil-Telugu.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=98dae82a5e5e0d46d305711259500b096064af67ce1485c62d9b03d0fc92c4c1" }],
+  { name: "1440p MULTi WEB-DL", size: "4.4GB", hubcloud: "https://hubcloud.ist/drive/ii9jtpppyryipyi", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/27fe128c78211ac339ec8f48172c6e5e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T112742Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dark.2026.1080p.AMZN.WEB-DL.Hindi-Tamil-Telugu.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=95b15f5b5b4dccf9fb4647d374d3231d533a46e9d51c720ddcb5ced30021407e" }],
 
 
 
@@ -2747,10 +2822,10 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "430MB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/ace5fe1cda2b4cd43d50776c24840c14" },
-  { name: "720p x264", size: "1.1GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/daee23816b146880a4a99778244a239b" },
-  { name: "1080p x264", size: "2.4GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/2b3bb1b78a399f73cf871e415acbf85c" },
-  { name: "1440p MULTi WEB-DL", size: "7.9GB", hubcloud: "https://hubcloud.ist/drive/5vijnmm1k1koqkj", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a7587668d73c49f8e72ea79ecf49033b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124932Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mile.End.Kicks.2026.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=9437026c6ed0b3da049f3d6e2364632f8b0c00d0923513831af39d06c8a36107" }],
+  { name: "480p", size: "430MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/ace5fe1cda2b4cd43d50776c24840c14" },
+  { name: "720p x264", size: "1.1GB", hubcloud: "https://hubcloud.ist/drive/yyrolk3i9akjkyl", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/daee23816b146880a4a99778244a239b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120859Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mile.End.Kicks.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=87bf0fba57944427292dcac19538fed1c3d68fb92f325463ef0482edf6656003" },
+  { name: "1080p x264", size: "2.4GB", hubcloud: "https://hubcloud.ist/drive/clguvwck1nrxnku", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/2b3bb1b78a399f73cf871e415acbf85c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120902Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mile.End.Kicks.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=aec1439a25c17f31f89fcdb2981d638eeec5127ddeec49edc630d1cd2f8bf4be" }],
+
 
 
 
@@ -2758,9 +2833,8 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/ace5fe1cda2b4cd43d50776c24840c14",
-    "720p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/daee23816b146880a4a99778244a239b",
-    "1080p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/2b3bb1b78a399f73cf871e415acbf85c"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/daee23816b146880a4a99778244a239b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120859Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mile.End.Kicks.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=87bf0fba57944427292dcac19538fed1c3d68fb92f325463ef0482edf6656003",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/2b3bb1b78a399f73cf871e415acbf85c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120902Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mile.End.Kicks.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=aec1439a25c17f31f89fcdb2981d638eeec5127ddeec49edc630d1cd2f8bf4be"
 
   }
 
@@ -2781,10 +2855,10 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "500MB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/7f669336f5b78f25009f7a075c27af53" },
-  { name: "720p x264", size: "1.3GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/92911592a0d5f0efae6423b2a7a0671f" },
-  { name: "1080p x264", size: "2.8GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/53f780d044d73844f278487c19f2f9a4" },
-  { name: "1440p MULTi WEB-DL", size: "9.9GB", hubcloud: "https://hubcloud.ist/drive/egfjmx0bm2empm2", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/184903b28bfbec9209419d64dfbd1f16?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124946Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22A.Great.Awakening.2026.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=f2f5dc9073535dea8120deb6026e9b4fcab57fe4cb7737a791a7b90550c7dbce" }],
+  { name: "480p", size: "500MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/7f669336f5b78f25009f7a075c27af53" },
+  { name: "720p x264", size: "1.3GB", hubcloud: "https://hubcloud.ist/drive/e2lw1x632zxe37g", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/92911592a0d5f0efae6423b2a7a0671f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120905Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22A.Great.Awakening.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c16b772e35a17eba46d0a4aa17b905db9b4526347823ec7a3a43dc0d0557a252" },
+  { name: "1080p x264", size: "2.8GB", hubcloud: "https://hubcloud.ist/drive/tla01r0c6b161kk", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/53f780d044d73844f278487c19f2f9a4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120908Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22A.Great.Awakening.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=ea1b192152bb79f8b8c5a124d4559fb2c3f339998dc24bf7c87a471101cd00b1" }],
+
 
 
 
@@ -2792,9 +2866,8 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/7f669336f5b78f25009f7a075c27af53",
-    "720p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/92911592a0d5f0efae6423b2a7a0671f",
-    "1080p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/53f780d044d73844f278487c19f2f9a4"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/92911592a0d5f0efae6423b2a7a0671f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120905Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22A.Great.Awakening.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c16b772e35a17eba46d0a4aa17b905db9b4526347823ec7a3a43dc0d0557a252",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/53f780d044d73844f278487c19f2f9a4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120908Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22A.Great.Awakening.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=ea1b192152bb79f8b8c5a124d4559fb2c3f339998dc24bf7c87a471101cd00b1"
 
   }
 
@@ -2815,10 +2888,10 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "220MB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/3893db08e97572388eea8ddce4b3179a" },
-  { name: "720p x264", size: "580MB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/6ce538037c2a163828e6cedeccf828fc" },
-  { name: "1080p x264", size: "1.2GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/9e525633cea456b4f2985f78ff76224b" },
-  { name: "1440p MULTi WEB-DL", size: "2.6GB", hubcloud: "https://hubcloud.ist/drive/3wmao1aajgaw1nh", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/cd13215b4f81a42d4edbeaf891cab709?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125009Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Lahukheda.2026.1080p.AMZN.WEB-DL.Punjabi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=1ca7186dddb9787fb58d23e1197c8eb64148d3bb23fa63b75a895402f75cd28e" }],
+  { name: "480p", size: "220MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/3893db08e97572388eea8ddce4b3179a" },
+  { name: "720p x264", size: "580MB", hubcloud: "https://hubcloud.ist/drive/x6b73jx88d7jwjt", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/6ce538037c2a163828e6cedeccf828fc?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120910Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Lahukheda.2026.720p.Punjabi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=ebee693b27a13c137242c88552643e3ab09a0530f61ba6caade375cf7781adfa" },
+  { name: "1080p x264", size: "1.2GB", hubcloud: "https://hubcloud.ist/drive/4680y484168qkte", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/9e525633cea456b4f2985f78ff76224b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120912Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Lahukheda.2026.1080p.Punjabi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=2d8608c5e5e9ebebb65c01599df208a6a6b8bfaec62cf4b2ada81074e75a70af" }],
+
 
 
 
@@ -2826,9 +2899,8 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/3893db08e97572388eea8ddce4b3179a",
-    "720p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/6ce538037c2a163828e6cedeccf828fc",
-    "1080p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/9e525633cea456b4f2985f78ff76224b"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/6ce538037c2a163828e6cedeccf828fc?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120910Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Lahukheda.2026.720p.Punjabi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=ebee693b27a13c137242c88552643e3ab09a0530f61ba6caade375cf7781adfa",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/9e525633cea456b4f2985f78ff76224b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120912Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Lahukheda.2026.1080p.Punjabi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=2d8608c5e5e9ebebb65c01599df208a6a6b8bfaec62cf4b2ada81074e75a70af"
 
   }
 
@@ -2849,10 +2921,10 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "420MB", hubcloud: "https://hubcloud.ist/drive/igqrktiqxbxjrvk", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a234c69dee23b92e26e23df24c4af2e8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125023Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Kankvanni.2026.480p.AMZN.WEB-DL.Punjabi.DDP2.0.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=412310c3d7ed27d2e51de66971e3bcb07d4f285a8544d2e88c4370f2df71a624" },
-  { name: "720p x264", size: "1.2GB", hubcloud: "https://hubcloud.ist/drive/8pzgzmm2ti6borm", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b249605607843b79787ecd728f8a2cd4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125053Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Kankvanni.2026.720p.AMZN.WEB-DL.Punjabi.DDP2.0.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=07a48dce76271b373fb003bfe5d1756d59956dc9e26a174f08e14ba2b49b1e98" },
-  { name: "1080p x264", size: "2.2GB", hubcloud: "https://hubcloud.ist/drive/fyjqdgfqfa8gmnz", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/d0ed6c1c8ddcdc9fcf46877079dc9c4d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125123Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Kankvanni.2026.1080p.AMZN.WEB-DL.Punjabi.DDP2.0.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=dea9d7ac7bb746a526b4f375006c29f41f49ed1d262000d0dbc75e2d0beb78c0" },
-  { name: "1440p MULTi WEB-DL", size: "6.2GB", hubcloud: "https://hubcloud.ist/drive/pevttkmtux1jxtx", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/86392ed5d9d45314defc2f03d9d59929?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125143Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Kankvanni.2026.1080p.AMZN.WEB-DL.Punjabi.DDP2.0.H.264-HDHub4u.Ms..mkv%22&X-Amz-Signature=5a5bacb3d0f2b67c279f7afd1e36c8200ad6a4c2f72774bf8c5e64d434746f47" }],
+  { name: "480p", size: "420MB", link: "" },
+  { name: "720p x264", size: "1.2GB", hubcloud: "https://hubcloud.ist/drive/8pzgzmm2ti6borm", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b249605607843b79787ecd728f8a2cd4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120915Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Kankvanni.2026.720p.AMZN.WEB-DL.Punjabi.DDP2.0.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=95067ef0eb4b57a9c65e918e0fd606d3b6ee820e174de13f24870cce27075c94" },
+  { name: "1080p x264", size: "2.2GB", hubcloud: "https://hubcloud.ist/drive/fyjqdgfqfa8gmnz", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/d0ed6c1c8ddcdc9fcf46877079dc9c4d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120918Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Kankvanni.2026.1080p.AMZN.WEB-DL.Punjabi.DDP2.0.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=1c8f76f7e77a83ca3ad72283e630cc8ecc87ccba45d6df08f9e39811af9ed45b" }],
+
 
 
 
@@ -2860,9 +2932,8 @@ const movies = [
 
   link: {
 
-    "480p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a234c69dee23b92e26e23df24c4af2e8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125023Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Kankvanni.2026.480p.AMZN.WEB-DL.Punjabi.DDP2.0.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=412310c3d7ed27d2e51de66971e3bcb07d4f285a8544d2e88c4370f2df71a624",
-    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b249605607843b79787ecd728f8a2cd4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125053Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Kankvanni.2026.720p.AMZN.WEB-DL.Punjabi.DDP2.0.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=07a48dce76271b373fb003bfe5d1756d59956dc9e26a174f08e14ba2b49b1e98",
-    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/d0ed6c1c8ddcdc9fcf46877079dc9c4d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125123Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Kankvanni.2026.1080p.AMZN.WEB-DL.Punjabi.DDP2.0.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=dea9d7ac7bb746a526b4f375006c29f41f49ed1d262000d0dbc75e2d0beb78c0"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b249605607843b79787ecd728f8a2cd4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120915Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Kankvanni.2026.720p.AMZN.WEB-DL.Punjabi.DDP2.0.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=95067ef0eb4b57a9c65e918e0fd606d3b6ee820e174de13f24870cce27075c94",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/d0ed6c1c8ddcdc9fcf46877079dc9c4d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120918Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Kankvanni.2026.1080p.AMZN.WEB-DL.Punjabi.DDP2.0.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=1c8f76f7e77a83ca3ad72283e630cc8ecc87ccba45d6df08f9e39811af9ed45b"
 
   }
 
@@ -2883,10 +2954,10 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "350MB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/dbe11d91cf366427e1be72fa23476529" },
-  { name: "720p x264", size: "930MB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/38b3744231273bd6787f853b8b432b0a" },
-  { name: "1080p x264", size: "1.9GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/10e75fc842b951ffb63638ce33be1e34" },
-  { name: "HQ 1080p", size: "4.1GB", hubcloud: "https://hubcloud.ist/drive/yxfoz47l1yqojns", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/5053bc4b860890575ade09294c264406?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125208Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Last.Man.in.Tower.2026.HQ.1080p.HDTC.Hindi-LiNE.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=39ce037700a1d6d9b6683b436b9317c103b09face3292806db241568d19625e3" }],
+  { name: "480p", size: "350MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/dbe11d91cf366427e1be72fa23476529" },
+  { name: "720p x264", size: "930MB", hubcloud: "https://hubcloud.ist/drive/bwabbe3bacaxtet", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/38b3744231273bd6787f853b8b432b0a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120921Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Last.Man.in.Tower.2026.720p.HDTC.Hindi-LiNE.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=26cccd8ffb9fc363e3b2b3aed78b1f72dcca4e0488d66c9fa2d43050fbdc361c" },
+  { name: "1080p x264", size: "1.9GB", hubcloud: "https://hubcloud.ist/drive/cyebbh11kcttgtd", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/10e75fc842b951ffb63638ce33be1e34?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120924Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Last.Man.in.Tower.2026.1080p.HDTC.Hindi-LiNE.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=0b7b124e4624e521739a6ef149218cdf3b23538ff9ae21d13db43fc1e09f5fa2" }],
+
 
 
 
@@ -2894,9 +2965,8 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/dbe11d91cf366427e1be72fa23476529",
-    "720p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/38b3744231273bd6787f853b8b432b0a",
-    "1080p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/10e75fc842b951ffb63638ce33be1e34"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/38b3744231273bd6787f853b8b432b0a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120921Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Last.Man.in.Tower.2026.720p.HDTC.Hindi-LiNE.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=26cccd8ffb9fc363e3b2b3aed78b1f72dcca4e0488d66c9fa2d43050fbdc361c",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/10e75fc842b951ffb63638ce33be1e34?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120924Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Last.Man.in.Tower.2026.1080p.HDTC.Hindi-LiNE.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=0b7b124e4624e521739a6ef149218cdf3b23538ff9ae21d13db43fc1e09f5fa2"
 
   }
 
@@ -2918,9 +2988,9 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "430MB", link: "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/d4989d3f9aadf31db1b96000c4e118f7" },
-  { name: "720p x264", size: "1GB", link: "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/79a372ab7f43bbdc98e766ebf7864ddb" },
-  { name: "1080p x264", size: "2.2GB", link: "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/03b97c8186aeb87bdf7ff505cc1da07a" },
-  { name: "4K[2160p]", size: "7.7GB", hubcloud: "https://hubcloud.ist/drive/b1uqadqbfrel6a1", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/a0b9ad5b5a3a555b299184a01fbecc97?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125228Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The%20End%20of%20Oak%20Street%20%282026%29%201080p%20AMZN%20WEB-DL%20x264%20%5BHindi-Tamil-Telugu%20ATV%20DD%205.1%20384kbps%20%2B%20English%20DDP%20Atmos%205.1%5D%20ESub-%28SCOPE-4kHdHub%29.mkv%22&X-Amz-Signature=af9b1b35245db6ec13df4e72f08ce47ac020851a34afa696149e5ecc576998ab" }],
+  { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/38b8y6bob3ubp81", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/79a372ab7f43bbdc98e766ebf7864ddb?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T103204Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.End.of.Oak.Street.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=352fc569eae9efb4164c8597193a69f125748a907179fa606d37f715e76c1568" },
+  { name: "1080p x264", size: "2.2GB", hubcloud: "https://hubcloud.ist/drive/qpetbezr2pugbuz", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/03b97c8186aeb87bdf7ff505cc1da07a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T113143Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.End.of.Oak.Street.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=6743d821f0b53aee0adb8a236bef4afb34b72db3a353dc099be3d2a7a7baa71a" }],
+
 
 
 
@@ -2928,9 +2998,8 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/d4989d3f9aadf31db1b96000c4e118f7",
-    "720p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/79a372ab7f43bbdc98e766ebf7864ddb",
-    "1080p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/03b97c8186aeb87bdf7ff505cc1da07a"
+    "720p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/79a372ab7f43bbdc98e766ebf7864ddb?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T103204Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.End.of.Oak.Street.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=352fc569eae9efb4164c8597193a69f125748a907179fa606d37f715e76c1568",
+    "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/03b97c8186aeb87bdf7ff505cc1da07a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T113143Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.End.of.Oak.Street.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=6743d821f0b53aee0adb8a236bef4afb34b72db3a353dc099be3d2a7a7baa71a"
 
   }
 
@@ -2951,10 +3020,10 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "510MB", hubcloud: "https://hubcloud.ist/drive/3skg38hz6heccsi", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/6a4aebaf4280ed3da99a35656ea9e354?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125246Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Oppam.2016.480p.WEB-DL.Hindi.Malayalam.2.0.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=f2dee6a980abe282a58a6637b865d26443cae48dcbe559fe4bf09262d71ee994" },
-  { name: "720p x264", size: "1.4GB", hubcloud: "https://hubcloud.ist/drive/dxyrhd11pqovl1o", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/e79238aa902cb828a3caca0c706d7927?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125251Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Oppam.2016.720p.WEB-DL.Hindi.Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=f748f8e8f81efe56d71663fc082cda32b811d1dd8f88c0d4b1dab4cc5059148f" },
-  { name: "1080p x264", size: "2.6GB", hubcloud: "https://hubcloud.ist/drive/qlpqxcxqmmvwqul", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/2b253b9c706503ee7f1e96ae60030897?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125257Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Oppam.2016.1080p.WEB-DL.Hindi.Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=b513c3cf9e5ded920469b961c52894cff6f8c9e443053f2207f22a0aa73ec3dd" },
-  { name: "1440p MULTi WEB-DL", size: "6.2GB", hubcloud: "https://hubcloud.ist/drive/xv1hghhwyw9btds", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/d94e143f01e68fca2942886ff738b334?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125303Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Oppam.2016.1080p.WEB-DL.Hindi.Malayalam.5.1.ESub.x264-HDHub4u.Ms..mkv%22&X-Amz-Signature=c62a25755a6e88c60b48212bedff49c659efb667ed5f3732aa2a2f9f1daef05b" }],
+  { name: "480p", size: "510MB", link: "" },
+  { name: "720p x264", size: "1.4GB", hubcloud: "https://hubcloud.ist/drive/dxyrhd11pqovl1o", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/e79238aa902cb828a3caca0c706d7927?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120105Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Oppam.2016.720p.WEB-DL.Hindi.Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=6ef266041731e12a9e3a643509d5840b948e9da4b3fb5341470b21237c917c02" },
+  { name: "1080p x264", size: "2.6GB", hubcloud: "https://hubcloud.ist/drive/qlpqxcxqmmvwqul", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/2b253b9c706503ee7f1e96ae60030897?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120934Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Oppam.2016.1080p.WEB-DL.Hindi.Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=ae1fbe2e32bc3c1fb3445c6f46d17ff8b2448e78c411e82413c39005c1d6f32d" }],
+
 
 
 
@@ -2963,9 +3032,8 @@ const movies = [
 
   link: {
 
-    "480p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/6a4aebaf4280ed3da99a35656ea9e354?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125246Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Oppam.2016.480p.WEB-DL.Hindi.Malayalam.2.0.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=f2dee6a980abe282a58a6637b865d26443cae48dcbe559fe4bf09262d71ee994",
-    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/e79238aa902cb828a3caca0c706d7927?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125251Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Oppam.2016.720p.WEB-DL.Hindi.Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=f748f8e8f81efe56d71663fc082cda32b811d1dd8f88c0d4b1dab4cc5059148f",
-    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/2b253b9c706503ee7f1e96ae60030897?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125257Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Oppam.2016.1080p.WEB-DL.Hindi.Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=b513c3cf9e5ded920469b961c52894cff6f8c9e443053f2207f22a0aa73ec3dd"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/e79238aa902cb828a3caca0c706d7927?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120105Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Oppam.2016.720p.WEB-DL.Hindi.Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=6ef266041731e12a9e3a643509d5840b948e9da4b3fb5341470b21237c917c02",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/2b253b9c706503ee7f1e96ae60030897?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120934Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Oppam.2016.1080p.WEB-DL.Hindi.Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=ae1fbe2e32bc3c1fb3445c6f46d17ff8b2448e78c411e82413c39005c1d6f32d"
 
   }
 
@@ -2986,10 +3054,10 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "510MB", link: "https://video-downloads.googleusercontent.com/ADGPM2nubMaIBnbnXCXMXmSYA8syNr1PV0Fs3ONRJxEw644c8NykLAU8kWzElnQ38hSnm3OrLSHU36iDew22gO3Fq7fro2LoDLyDACewp3cYS8E9X92W6PHKf2UOFAGK1fZvSJzo13WGgaBc8LgazNTFodWuouyBGrIjie1_fmh-Bt_Kk_bUcFvReSrGmZvZxlIuysKvha71eQWAjTBJvjdtxbjnDaSjOwk_IIl73Qfl5EL-GuMLD3s" },
-  { name: "720p x264", size: "1.2GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/d4c949f9d66cf4228402f91d1099ee91" },
-  { name: "1080p x264", size: "2.8GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/f9133094a1eb9a02adb5fa277c137aad" },
-  { name: "HQ 1080p", size: "17GB", hubcloud: "https://hubcloud.ist/drive/wesil69ll9j8whp", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a4761eb23dbcf4b5f8bb33b35f77ba9a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125312Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Singh.VS.Kaur-2.2026.HQ.1080p.V2-HDTC.Punjabi.LiNE.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=aba9520d474f2989ed0855a007332683f6146333ffb9fd9c4bec0b8ac34f4a71" }],
+  { name: "480p", size: "510MB", link: "" },
+  { name: "720p x264", size: "1.2GB", hubcloud: "https://hubcloud.ist/drive/lelz1ez3bbl1lbb", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/d4c949f9d66cf4228402f91d1099ee91?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120937Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Singh.VS.Kaur-2.2026.720p.V2-HDTC.Punjabi.LiNE.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=5f2f5820c62ecd678c87b48c6ca9f494161efc8d271720858917df8e77e79dc2" },
+  { name: "1080p x264", size: "2.8GB", hubcloud: "https://hubcloud.ist/drive/djmqamy9aaoof9j", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/f9133094a1eb9a02adb5fa277c137aad?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T114401Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Singh.VS.Kaur-2.2026.1080p.V2-HDTC.Punjabi.LiNE.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=eae5f529ebef8dbafcf7c718ae4a0d0c2fc52cef415167a8b0b16afc4bfdfb09" }],
+
 
 
 
@@ -2997,8 +3065,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/d4c949f9d66cf4228402f91d1099ee91",
-    "1080p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/f9133094a1eb9a02adb5fa277c137aad"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/d4c949f9d66cf4228402f91d1099ee91?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120937Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Singh.VS.Kaur-2.2026.720p.V2-HDTC.Punjabi.LiNE.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=5f2f5820c62ecd678c87b48c6ca9f494161efc8d271720858917df8e77e79dc2",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/f9133094a1eb9a02adb5fa277c137aad?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T114401Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Singh.VS.Kaur-2.2026.1080p.V2-HDTC.Punjabi.LiNE.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=eae5f529ebef8dbafcf7c718ae4a0d0c2fc52cef415167a8b0b16afc4bfdfb09"
 
   }
 
@@ -3010,22 +3078,19 @@ const movies = [
   year: "2026",
   imdb: "9.2",
   type: "movie",
-  updatedAt: "2026-09-12 14:37",
+  updatedAt: "2026-10-08 15:53",
   category: ["movies", "action", "drama", "southIndian", "latestReleases"],
-  duration: "2h 27m",
-  description: "A fishing captain applies his maritime knowledge in a traditional boat race along Tamil Nadu's...",
+  duration: "2h 32m",
+  description: "A fishing captain puts his maritime knowledge to work for a traditional boat race, guid...",
   image: "https://image.tmdb.org/t/p/w500/cDFW9BI1PSqrBWu8W0ZoeUQivEM.jpg",
-  banner: "https://cdn.district.in/movies-assets/images/cinema/manadaadi-ocver-72cec860-a09d-11f1-ab57-b537104854f6.png",
+  banner: "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABbeIb--H0AsNIcI7HgfYDYrrzy6nMeizkV2H3JqUfrR4AlcRhQajsdVfG4u8uxfbA1d9u9DwoYfQ0PXNvfUybSRfmY-nAtWumBoNjgSQVMH9FKJNHXIG4JCxlw.webp?r=1df",
 
   qualities: [
 
-  { name: "480p", size: "560MB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/b7828f46c47fad02feaf6d7054ef069d" },
-  { name: "720p HEVC", size: "970MB", hubcloud: "https://hubcloud.cx/drive/dj5mg4e5muduagg", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/888ac904db007d7c5127e75c3a12776a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125319Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mandaadi.2026.720p.HEVC.V2-HDTC.Tamil-Telugu.LiNE.Auds.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=35850d235a3c0e4faa1606961b1df2ebb32956dbb9552e7aef3eb59f6d65c87b" },
-  { name: "720p x264", size: "1.4GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/d76e08fc889ac636aa75e6021b3b1c59" },
-  { name: "1080p HEVC", size: "2.1GB", hubcloud: "https://hubcloud.cx/drive/mmcoc5wu2puloih", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/98e2a98f9658fa9c4fbd04449f10ea28?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125023Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mandaadi.2026.1080p.HEVC.V2-HDTC.Tamil-Telugu.LiNE.Auds.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=a140432049c51426075908fb0ce7fa9a348e5634b5536bce97a9920aa2d35d0b" },
-  { name: "1080p x264", size: "3.1GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/587536c65f6c21ee4c2835013ece3882" },
-  { name: "HQ-Rip 1080p", size: "8.1GB", hubcloud: "https://hubcloud.cx/drive/bffgrv2uffsob21", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/f56a90d2e7a990ab98c73117801ebeb0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125328Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mandaadi.2026.HQ-Rip.1080p.V2-HDTC.Tamil-Telugu.LiNE.Auds.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=7de0e36313169b4f8b43e4508e30bae7ac09103b2b2c77787e6db3612dde80fb" },
-  { name: "HQ 1080p", size: "15.7GB", hubcloud: "https://hubcloud.cx/drive/ekvye1bctbjso6p", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/3b369ee1ee4e3a2adbbc11c168b031b4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125332Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mandaadi.2026.HQ.1080p.V2-HDTC.Tamil-Telugu.LiNE.Auds.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=80d337a7d3c19c6122c03e66ccac584345303e0c702f83a23c837e370924ad55" }],
+  { name: "480p", size: "590MB", link: "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/c7f2c8efc6da834fef7527aa22d57bcd" },
+  { name: "720p x264", size: "1.4GB", hubcloud: "https://hubcloud.ist/drive/av5lvo1a5f9lehq", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/2089fde25742b87b1543f8b5692dadad?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T110242Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mandaadi.2026.720p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=f0bdcb699f89ca17b65c6eff46f30b00dd384c76ad8c8e776be79b38f1f27a1b" },
+  { name: "1080p x264", size: "3.3GB", hubcloud: "https://hubcloud.ist/drive/4oc06scs2kjedze", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/5cdeefb6fd753118c808ae98986b0073?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120934Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mandaadi.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=6f125f9a1249f9cb9c93707263d35317ac0dd5701fd1684974209460d989bbca" }],
+
 
 
 
@@ -3033,9 +3098,8 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/b7828f46c47fad02feaf6d7054ef069d",
-    "720p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/d76e08fc889ac636aa75e6021b3b1c59",
-    "1080p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/587536c65f6c21ee4c2835013ece3882"
+    "720p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/2089fde25742b87b1543f8b5692dadad?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T110242Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mandaadi.2026.720p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=f0bdcb699f89ca17b65c6eff46f30b00dd384c76ad8c8e776be79b38f1f27a1b",
+    "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/5cdeefb6fd753118c808ae98986b0073?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120934Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mandaadi.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=6f125f9a1249f9cb9c93707263d35317ac0dd5701fd1684974209460d989bbca"
 
   }
 
@@ -3057,9 +3121,9 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "690MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/c0a56da23bcc7bed51d8a72b5f3a7022" },
-  { name: "720p x264", size: "1.7GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/48b480ffcdddf33b5be0a8b6793910cb" },
-  { name: "1080p x264", size: "3.8GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/4d0de76dde3fba2d22804fa8a3f45e0d" },
-  { name: "1440p MULTi WEB-DL", size: "13.2GB", hubcloud: "https://hubcloud.ist/drive/3nsvx8km39t1981", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/70040242addde28cc0a2302f5e7a47fe?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124917Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Sardar-2.2026.1080p.AMZN.WEB-DL.Hindi-Multi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c2c947b8f2976c20944c96422928eebbc6b313369bc9a6d379ae6dd5f0bfe535" }],
+  { name: "720p x264", size: "1.7GB", hubcloud: "https://hubcloud.ist/drive/1fjs1rs2md1yfvh", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/48b480ffcdddf33b5be0a8b6793910cb?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T115045Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Sardar-2.2026.720p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=39f060cab996f724196aafc2e8e154ee0ab616675d60236f1eebfa4d4fe63220" },
+  { name: "1080p x264", size: "3.8GB", hubcloud: "https://hubcloud.ist/drive/szwudzwvskhzko1", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/4d0de76dde3fba2d22804fa8a3f45e0d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T115825Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Sardar-2.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=61688d564a74cf72393af606a124bc6c133e7117ecb31d7ff807e6a81c1f0720" }],
+
 
 
 
@@ -3067,9 +3131,8 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/c0a56da23bcc7bed51d8a72b5f3a7022",
-    "720p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/48b480ffcdddf33b5be0a8b6793910cb",
-    "1080p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/4d0de76dde3fba2d22804fa8a3f45e0d"
+    "720p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/48b480ffcdddf33b5be0a8b6793910cb?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T115045Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Sardar-2.2026.720p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=39f060cab996f724196aafc2e8e154ee0ab616675d60236f1eebfa4d4fe63220",
+    "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/4d0de76dde3fba2d22804fa8a3f45e0d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T115825Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Sardar-2.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=61688d564a74cf72393af606a124bc6c133e7117ecb31d7ff807e6a81c1f0720"
 
   }
 
@@ -3090,10 +3153,10 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "350MB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/b2f534a6808384837692c49c3f41d484" },
-  { name: "720p x264", size: "880MB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/dd92975b248d4cab4b2d7aa1e0333cdd" },
-  { name: "1080p x264", size: "1.8GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/0d0552fe4689c81617a2eaf9f293aaa2" },
-  { name: "1440p MULTi WEB-DL", size: "6.1GB", hubcloud: "https://hubcloud.cx/drive/i20pd8d1kjtx1zz", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/ee7c75818f61921fe716c47d9593c18f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125337Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Pinocchio.Unstrung.2026.1080p.AMZN.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=0b1e1f3ae5007cf72a02164df8ef79c8840441716581431c53fc26d627f3bee7" }],
+  { name: "480p", size: "350MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/b2f534a6808384837692c49c3f41d484" },
+  { name: "720p x264", size: "880MB", hubcloud: "https://hubcloud.ist/drive/nouvevxlfvnfet2", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/dd92975b248d4cab4b2d7aa1e0333cdd?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120951Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Pinocchio.Unstrung.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=83dd686fb2e6e5027cc669ae5eb87a30c3e6ac2c02059e4abb637159bf06f7b1" },
+  { name: "1080p x264", size: "1.8GB", hubcloud: "https://hubcloud.ist/drive/mdomx88kkrm557i", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/0d0552fe4689c81617a2eaf9f293aaa2?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T111206Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Pinocchio.Unstrung.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=3a91b31a017c700c5f1d6d1735aaceffcca943d7c5224ba45c9ccbb9a37fd110" }],
+
 
 
 
@@ -3101,9 +3164,8 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/b2f534a6808384837692c49c3f41d484",
-    "720p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/dd92975b248d4cab4b2d7aa1e0333cdd",
-    "1080p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/0d0552fe4689c81617a2eaf9f293aaa2"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/dd92975b248d4cab4b2d7aa1e0333cdd?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120951Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Pinocchio.Unstrung.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=83dd686fb2e6e5027cc669ae5eb87a30c3e6ac2c02059e4abb637159bf06f7b1",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/0d0552fe4689c81617a2eaf9f293aaa2?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T111206Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Pinocchio.Unstrung.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=3a91b31a017c700c5f1d6d1735aaceffcca943d7c5224ba45c9ccbb9a37fd110"
 
   }
 
@@ -3124,10 +3186,10 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "400MB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/a16f1246b1b8096187d3e0d143bc2500" },
-  { name: "720p x264", size: "1GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/d91d8fa282848ee8b2d3e2b098128265" },
-  { name: "1080p x264", size: "2GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/30fdc6697b6820754a64283e3bc8e51d" },
-  { name: "4K[2160p]", size: "8.6GB", hubcloud: "https://hubcloud.cx/drive/w7lou03q0hq19mq", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/7b0729b200144412a68d646e016a1045?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125340Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Hungry%20%282026%29%202160p%2010bit%20SDR%20iTunes%20WEB-DL%20HEVC%20x265%20%5BHindi-Tamil-Telugu%20AMZN%20DDP%202.0%20224kbps%20%2B%20English%20DDP%205.1%5D%20ESub-%28BroNeedsASnack-4kHdHub%29.mkv%22&X-Amz-Signature=bb02fd16979508158b151386ca2ef5222548890baa35cf107d0ddb2e520e4a27" }],
+  { name: "480p", size: "400MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/a16f1246b1b8096187d3e0d143bc2500" },
+  { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/v16qurrnro98yxd", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/d91d8fa282848ee8b2d3e2b098128265?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120956Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Hungry.2026.720p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=1561aa481346ca5bde24fb0c23236e95c7bc3bfd83c343a6608e2da852334dd9" },
+  { name: "1080p x264", size: "2GB", hubcloud: "https://hubcloud.ist/drive/10o0rdpvrv1domu", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/30fdc6697b6820754a64283e3bc8e51d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120958Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Hungry.2026.1080p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=5318bde11c254fe449fc1d8f3e4a642ac129bc7a9b3cf6cc330b26310a933e5a" }],
+
 
 
 
@@ -3135,9 +3197,8 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/a16f1246b1b8096187d3e0d143bc2500",
-    "720p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/d91d8fa282848ee8b2d3e2b098128265",
-    "1080p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/30fdc6697b6820754a64283e3bc8e51d"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/d91d8fa282848ee8b2d3e2b098128265?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120956Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Hungry.2026.720p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=1561aa481346ca5bde24fb0c23236e95c7bc3bfd83c343a6608e2da852334dd9",
+    "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/30fdc6697b6820754a64283e3bc8e51d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120958Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Hungry.2026.1080p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=5318bde11c254fe449fc1d8f3e4a642ac129bc7a9b3cf6cc330b26310a933e5a"
 
   }
 
@@ -3158,11 +3219,10 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "560MB", hubcloud: "https://hubcloud.cx/drive/zctc4xuij8bbc8c", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/10dcf46ed7008cd35987a4c891cb396b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125346Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Haiwaan.2026.480p.HDTC.Hindi-LiNE.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=a25ae8a25c15919baeafa4819be724909bf7a58233464a39ccaf9d0f1df149f1" },
-  { name: "720p x264", size: "1.3GB", hubcloud: "https://hubcloud.cx/drive/nebamr6p46ye6f6", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/88f5dec4be5004f9660b5b7027eec960?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125349Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Haiwaan.2026.720p.HDTC.Hindi-LiNE.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=22c0a911ed753fc4b34ddf4e15bb8a8d8de3a073ab07e1f7c9d12abbe8187571" },
-  { name: "1080p x264", size: "3.1GB", hubcloud: "https://hubcloud.cx/drive/tqzwpkxlbtw7slz", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/9784583f33f90b6e68a2d589d94291bf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125353Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Haiwaan.2026.1080p.HDTC.Hindi-LiNE.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=582bf5e1aaba294dc079f1f2ce36547e512b01516ae01c4da7d814e438d5c760" },
-  { name: "HQ-Rip 1080p", size: "8.5GB", hubcloud: "https://hubcloud.cx/drive/wpwk5hb1wphm3kf", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/5794f86e5102d8c3ffd6f93abcc3c9e8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125356Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Haiwaan.2026.HQ-Rip.1080p.HDTC.Hindi-LiNE.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=6714a410ca434df424d4594a0a974dde94fe26161a4fcfb6ee784cbe3b402d62" },
-  { name: "HQ 1080p", size: "16.7GB", hubcloud: "https://hubcloud.cx/drive/k9lu00io0j9afal", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/5e7f5d31f28656e2864251ebdb130c56?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125400Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Haiwaan.2026.HQ.1080p.HDTC.Hindi-LiNE.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=28f4ed3d3ed9b3943348d8bfa2c984345121b5843c3ee82c6bc7918173d8ca6c" }],
+  { name: "480p", size: "560MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/d48c8f3c47b2aeff5e70b4444409c280" },
+  { name: "720p x264", size: "1.3GB", hubcloud: "https://hubcloud.ist/drive/6kulxaivjwxdkkj", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/5ea946fb6140235228f7fb960dbc4bb3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T110521Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Haiwaan.2026.720p.V2-HDTC.Hindi-LiNE.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=4bb098e9fa734dd5d9c671c2d42f4a6f93212a439f271dc8627f16775dddbb7c" },
+  { name: "1080p x264", size: "3.1GB", hubcloud: "https://hubcloud.ist/drive/xsmmjjd9mcksmmu", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/0025e6508a82e7b262038ff84a2ecb95?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121003Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Haiwaan.2026.1080p.V2-HDTC.Hindi-LiNE.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=3c02d2daeb282b90fede376f673312999aa5d75a1001bd6940e760ca37f0e03a" }],
+
 
 
 
@@ -3170,9 +3230,8 @@ const movies = [
 
   link: {
 
-    "480p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/10dcf46ed7008cd35987a4c891cb396b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125346Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Haiwaan.2026.480p.HDTC.Hindi-LiNE.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=a25ae8a25c15919baeafa4819be724909bf7a58233464a39ccaf9d0f1df149f1",
-    "720p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/88f5dec4be5004f9660b5b7027eec960?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125349Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Haiwaan.2026.720p.HDTC.Hindi-LiNE.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=22c0a911ed753fc4b34ddf4e15bb8a8d8de3a073ab07e1f7c9d12abbe8187571",
-    "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/9784583f33f90b6e68a2d589d94291bf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125353Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Haiwaan.2026.1080p.HDTC.Hindi-LiNE.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=582bf5e1aaba294dc079f1f2ce36547e512b01516ae01c4da7d814e438d5c760"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/5ea946fb6140235228f7fb960dbc4bb3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T110521Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Haiwaan.2026.720p.V2-HDTC.Hindi-LiNE.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=4bb098e9fa734dd5d9c671c2d42f4a6f93212a439f271dc8627f16775dddbb7c",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/0025e6508a82e7b262038ff84a2ecb95?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121003Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Haiwaan.2026.1080p.V2-HDTC.Hindi-LiNE.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=3c02d2daeb282b90fede376f673312999aa5d75a1001bd6940e760ca37f0e03a"
 
   }
 
@@ -3193,10 +3252,10 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "370MB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/86dca4a387478d2e6d5df65398c724df" },
-  { name: "720p x264", size: "990MB", hubcloud: "https://hubcloud.cx/drive/5deaqt7yjytoo3o", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/4c2aff7a142af3933658010d2a6e49b4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125404Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Salmokji.Whispering.Water.2026.720p.WEB-DL.Hindi.5.1-Korean.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=5bff8d1ad684800f6480e1872656eef25f7699229c16fe44966b0bb3384efc8c" },
-  { name: "1080p x264", size: "2GB", hubcloud: "https://hubcloud.cx/drive/b8ta9gina8a8ca7", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/a3088e1cf3fcc49ad267759bb4d52798?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125408Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Salmokji.Whispering.Water.2026.1080p.WEB-DL.Hindi.5.1-Korean.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=2fcb52e36df350759ca75f7e59fcf5ae4a256f4d5d1e4d3f5222f9f52a3f4a8c" },
-  { name: "1440p MULTi WEB-DL", size: "7GB", hubcloud: "https://hubcloud.cx/drive/ctmwkgaatg00e4x", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/79d6d4238fe97704316001cfe71a21fb?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125411Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Salmokji.Whispering.Water.2026.1080p.AMZN.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=b9443a1cf0fc37facbbfcb7503f8f8a344451fb1de33a34dd62974a2c0e701dd" }],
+  { name: "480p", size: "370MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/86dca4a387478d2e6d5df65398c724df" },
+  { name: "720p x264", size: "990MB", hubcloud: "https://hubcloud.ist/drive/5deaqt7yjytoo3o", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/4c2aff7a142af3933658010d2a6e49b4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121006Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Salmokji.Whispering.Water.2026.720p.WEB-DL.Hindi.5.1-Korean.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=be1130d5942bb98fde9bd067afe3be41183cdc4e04b238109682aa4c8207507f" },
+  { name: "1080p x264", size: "2GB", hubcloud: "https://hubcloud.ist/drive/b8ta9gina8a8ca7", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/a3088e1cf3fcc49ad267759bb4d52798?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121009Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Salmokji.Whispering.Water.2026.1080p.WEB-DL.Hindi.5.1-Korean.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=956e12554a6d17bacb3fa167baff3d0ead97b5fea221869be886094e3774092b" }],
+
 
 
 
@@ -3204,9 +3263,8 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/86dca4a387478d2e6d5df65398c724df",
-    "720p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/4c2aff7a142af3933658010d2a6e49b4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125404Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Salmokji.Whispering.Water.2026.720p.WEB-DL.Hindi.5.1-Korean.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=5bff8d1ad684800f6480e1872656eef25f7699229c16fe44966b0bb3384efc8c",
-    "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/a3088e1cf3fcc49ad267759bb4d52798?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125408Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Salmokji.Whispering.Water.2026.1080p.WEB-DL.Hindi.5.1-Korean.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=2fcb52e36df350759ca75f7e59fcf5ae4a256f4d5d1e4d3f5222f9f52a3f4a8c"
+    "720p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/4c2aff7a142af3933658010d2a6e49b4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121006Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Salmokji.Whispering.Water.2026.720p.WEB-DL.Hindi.5.1-Korean.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=be1130d5942bb98fde9bd067afe3be41183cdc4e04b238109682aa4c8207507f",
+    "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/a3088e1cf3fcc49ad267759bb4d52798?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121009Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Salmokji.Whispering.Water.2026.1080p.WEB-DL.Hindi.5.1-Korean.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=956e12554a6d17bacb3fa167baff3d0ead97b5fea221869be886094e3774092b"
 
   }
 
@@ -3227,13 +3285,10 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "600MB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/f647c64077a9c81e441f59225efa93c7" },
-  { name: "720p 10Bit HEVC", size: "1.2GB", hubcloud: "https://hubcloud.cx/drive/11yhkn1j5brr4yh", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/e964575340850792d5af2cf8c4d02644?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125415Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Vishwanath.and.Sons.2026.720p.10Bit.HEVC.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=82a0631188f812c846ef550c2d656adb3991aa44590a5129df98460e58ff7ead" },
-  { name: "720p x264", size: "1.5GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/9d60ae37a080ec08470f41ae83e504b5" },
-  { name: "1080p 10Bit HEVC", size: "2.7GB", hubcloud: "https://hubcloud.cx/drive/azyagv2gglbe6go", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/6941a827d34db09a131eacd1e0f58dc6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125419Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Vishwanath.and.Sons.2026.1080p.10Bit.HEVC.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=177d7dc0b3be96feab66aad553e2a0d24c9291009d2821e77f2f76d40ea97832" },
-  { name: "1080p x264", size: "3.4GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/0e231ceec01a25b1c906b084fb0ef5c6" },
-  { name: "1440p MULTi WEB-DL", size: "9.1GB", hubcloud: "https://hubcloud.cx/drive/j2alqvrymcxy2xu", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/b8c4741f7d7cd81579e78d4c2b096f67?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125422Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Vishwanath.and.Sons.2026.1080p.NF.WEB-DL.Hindi-Multi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=1c81102c412a6bf8e315e860f912e7465c5efa0747acb7cb2086d57ad48e83f8" },
-  { name: "4K[2160p]", size: "18.7GB", hubcloud: "https://hubcloud.cx/drive/x04j5jbzcjbvqv0", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/5083a88ffdad86f40b128cd2a0ae24fc?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124957Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Vishwanath.and.Sons.2026.4K-2160p.SDR.10Bit.NF.WEB-DL.Hindi-Multi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=74b90212a393367dd420fa634dc5878c0b24cf90e33520e0ad64149244887e6e" }],
+  { name: "480p", size: "600MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/f647c64077a9c81e441f59225efa93c7" },
+  { name: "720p x264", size: "1.5GB", hubcloud: "https://hubcloud.ist/drive/62nlplqq21na8ww", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/9d60ae37a080ec08470f41ae83e504b5?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T115634Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Vishwanath.and.Sons.2026.720p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=8b1bfa3bc22e70c4256288410f75e0957f3fa6dafbe155134490f1f2948218a5" },
+  { name: "1080p x264", size: "3.4GB", hubcloud: "https://hubcloud.ist/drive/sakb7439dtat033", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/0e231ceec01a25b1c906b084fb0ef5c6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T114931Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Vishwanath.and.Sons.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=eed7b8db94928045e888c3dc131b6bfa9e912bfe27840ea8ba561e6a6e2b98fd" }],
+
 
 
 
@@ -3241,9 +3296,8 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/f647c64077a9c81e441f59225efa93c7",
-    "720p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/9d60ae37a080ec08470f41ae83e504b5",
-    "1080p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/0e231ceec01a25b1c906b084fb0ef5c6"
+    "720p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/9d60ae37a080ec08470f41ae83e504b5?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T115634Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Vishwanath.and.Sons.2026.720p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=8b1bfa3bc22e70c4256288410f75e0957f3fa6dafbe155134490f1f2948218a5",
+    "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/0e231ceec01a25b1c906b084fb0ef5c6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T114931Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Vishwanath.and.Sons.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=eed7b8db94928045e888c3dc131b6bfa9e912bfe27840ea8ba561e6a6e2b98fd"
 
   }
 
@@ -3264,10 +3318,10 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "500MB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/a4775fa064d8f70214e4a11f3afe3b97" },
-  { name: "720p x264", size: "1.2GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/c97345c45fb18da9efd6b7618d0989f9" },
-  { name: "1080p x264", size: "2.8GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/270b596f464b0c6d34325b5fecbc0c22" },
-  { name: "1440p MULTi WEB-DL", size: "6GB", hubcloud: "https://hubcloud.cx/drive/mg9x57ca7lnocgj", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/8019777f0e10bbf7dd573867806b1a08?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125430Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Ghamasaan.2026.4K-2160p.SDR.10Bit.ZEE5.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=8f30c1e1b40e5594af3dc3c09bf6a30ab15c06a7ee8cb3dff8d0163f82da4221" }],
+  { name: "480p", size: "500MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/a4775fa064d8f70214e4a11f3afe3b97" },
+  { name: "720p x264", size: "1.2GB", hubcloud: "https://hubcloud.ist/drive/15xk5u39sdzi1o2", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/c97345c45fb18da9efd6b7618d0989f9?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T110112Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Ghamasaan.2026.720p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=3f3b026ca90969af6ab3546120ec5a4aa06f7574895e21de59cdac99cc9bda85" },
+  { name: "1080p x264", size: "2.8GB", hubcloud: "https://hubcloud.ist/drive/g1tsssfsmsxyzos", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/270b596f464b0c6d34325b5fecbc0c22?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T101123Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Ghamasaan.2026.1080p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c51c416fe0e39b700f6fc4d3a98271d3d1fb707349262a77a79addbfe051de6e" }],
+
 
 
 
@@ -3275,9 +3329,8 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/a4775fa064d8f70214e4a11f3afe3b97",
-    "720p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/c97345c45fb18da9efd6b7618d0989f9",
-    "1080p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/270b596f464b0c6d34325b5fecbc0c22"
+    "720p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/c97345c45fb18da9efd6b7618d0989f9?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T110112Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Ghamasaan.2026.720p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=3f3b026ca90969af6ab3546120ec5a4aa06f7574895e21de59cdac99cc9bda85",
+    "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/270b596f464b0c6d34325b5fecbc0c22?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T101123Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Ghamasaan.2026.1080p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c51c416fe0e39b700f6fc4d3a98271d3d1fb707349262a77a79addbfe051de6e"
 
   }
 
@@ -3298,10 +3351,10 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "500MB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/e8d9c266c15123886cacc06bf7415aae" },
-  { name: "720p x264", size: "1.3GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/c6087c22d04becf18d42fa9a1cde56dd" },
-  { name: "1080p x264", size: "2.7GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/50a2c30dde0a3b500cfc8fa41f0e9a6d" },
-  { name: "1440p MULTi WEB-DL", size: "3GB", hubcloud: "https://hubcloud.cx/drive/9fw9w529pvhd5lv", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/95cedb2cab593f96d56f1bd82f23fa08?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125433Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Pitt.Siyapa.2026.1080p.KONE.WEB-DL.Hindi-Punjabi.AAC2.0.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=1ff694e87b01babb20dcba811064c9b6494f974387a3c0561bf0c095c81bd6a1" }],
+  { name: "480p", size: "500MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/e8d9c266c15123886cacc06bf7415aae" },
+  { name: "720p x264", size: "1.3GB", hubcloud: "https://hubcloud.ist/drive/k6r2gzvakwks22u", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/c6087c22d04becf18d42fa9a1cde56dd?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121021Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Pitt.Siyapa.2026.720p.WEB-DL.Hindi.2.0-Punjabi.2.0.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=088f3031dbeba840366beba8ecc5400842e800f9ec2db9192eaec77496eb0b14" },
+  { name: "1080p x264", size: "2.7GB", hubcloud: "https://hubcloud.ist/drive/mtam55plrbomz1p", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/50a2c30dde0a3b500cfc8fa41f0e9a6d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121024Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Pitt.Siyapa.2026.1080p.WEB-DL.Hindi.2.0-Punjabi.2.0.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c1d98d7f0894fa8bfa3326b217846bebf2e8a0978f6bdd9e43ed10b037a8a268" }],
+
 
 
 
@@ -3309,9 +3362,8 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/e8d9c266c15123886cacc06bf7415aae",
-    "720p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/c6087c22d04becf18d42fa9a1cde56dd",
-    "1080p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/50a2c30dde0a3b500cfc8fa41f0e9a6d"
+    "720p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/c6087c22d04becf18d42fa9a1cde56dd?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121021Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Pitt.Siyapa.2026.720p.WEB-DL.Hindi.2.0-Punjabi.2.0.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=088f3031dbeba840366beba8ecc5400842e800f9ec2db9192eaec77496eb0b14",
+    "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/50a2c30dde0a3b500cfc8fa41f0e9a6d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121024Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Pitt.Siyapa.2026.1080p.WEB-DL.Hindi.2.0-Punjabi.2.0.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c1d98d7f0894fa8bfa3326b217846bebf2e8a0978f6bdd9e43ed10b037a8a268"
 
   }
 
@@ -3333,12 +3385,10 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "490MB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/e20460527c1ff9ff3f896a9b6ca74722" },
-  { name: "720p HEVC", size: "870MB", hubcloud: "https://hubcloud.cx/drive/grmxjlw1ddxurjr", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/2b55cbf65befe0ee17d490defddea4d8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125437Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Maharaja.Hostel.2026.720p.HEVC.WEB-DL.Hindi.5.1-Malayalam.ESub.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=b188c1e2ba1949966c2d3cb482b4a482137a33ec0b2dd598f4dbf2048fbcf1c1" },
-  { name: "720p x264", size: "1.2GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/bdd3f719a4a6ba24be2c772579567600" },
-  { name: "1080p HEVC", size: "2GB", hubcloud: "https://hubcloud.cx/drive/h110jo1poppyr1r", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/b1a5d37ed36b47b4a3f238d362bb4c83?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125441Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Maharaja.Hostel.2026.1080p.HEVC.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=09e2e5164be91bc8931b478fa4cd56ec248070cb3d2edb8158f03eb42528c1aa" },
-  { name: "1080p x264", size: "2.7GB", link: "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/60daa1c88659630731e4147f734eb43b" },
-  { name: "1440p MULTi WEB-DL", size: "8.6GB", hubcloud: "https://hubcloud.cx/drive/f17czv76619qnn9", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/17188ee3b9643aebadbbc69fec46be21?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125446Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Maharaja.Hostel.2026.1080p.AMZN.WEB-DL.Hindi-Multi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c859605e238483eafd74e0b5943187737ec257c11bf1753c46fba06fd6b8753b" }],
+  { name: "480p", size: "490MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/e20460527c1ff9ff3f896a9b6ca74722" },
+  { name: "720p x264", size: "1.2GB", hubcloud: "https://hubcloud.ist/drive/qjnrcllqtl197rm", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/bdd3f719a4a6ba24be2c772579567600?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T105154Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Maharaja.Hostel.2026.720p.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=bebaac89d1d9d39de7660d6379bade55456eae6891c38771313f5e964d9282f5" },
+  { name: "1080p x264", size: "2.7GB", hubcloud: "https://hubcloud.ist/drive/ozulnlwqw22tmru", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/60daa1c88659630731e4147f734eb43b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121029Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Maharaja.Hostel.2026.1080p.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=3dd8dad729507841e2c717232e291877b48d72fae2b37131ee8c3cf7dd7bfccb" }],
+
 
 
 
@@ -3346,9 +3396,8 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/e20460527c1ff9ff3f896a9b6ca74722",
-    "720p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/bdd3f719a4a6ba24be2c772579567600",
-    "1080p": "https://pub-9d13d26014a74575b8b7ffa7bbf53a77.r2.dev/60daa1c88659630731e4147f734eb43b"
+    "720p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/bdd3f719a4a6ba24be2c772579567600?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T105154Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Maharaja.Hostel.2026.720p.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=bebaac89d1d9d39de7660d6379bade55456eae6891c38771313f5e964d9282f5",
+    "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/60daa1c88659630731e4147f734eb43b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121029Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Maharaja.Hostel.2026.1080p.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=3dd8dad729507841e2c717232e291877b48d72fae2b37131ee8c3cf7dd7bfccb"
 
   }
 
@@ -3369,12 +3418,10 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "500MB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/6fcc52f2b5a736e673367c44458d9d29" },
-  { name: "720p HEVC", size: "920MB", hubcloud: "https://hubcloud.cx/drive/fqys1ueyyeysxqc", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/3b5f586833f583521f36f2fd203ebf26?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125450Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Sarpanch.2026.720p.HEVC.Punjabi.WEB-DL.5.1.ESub.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=ed2e929ac4685389951a9b12c8d8e5e7c82ae6db563d1aef67e4fda0d7b2bb90" },
-  { name: "720p x264", size: "1.2GB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/ca5f41b0102a369ded2ea4781131398b" },
-  { name: "1080p HEVC", size: "2GB", hubcloud: "https://hubcloud.cx/drive/bkre2uf2off1zrz", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/4c17396a8db09b96b33a3bb821dc11ea?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125452Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Sarpanch.2026.1080p.HEVC.Punjabi.WEB-DL.5.1.ESub.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=0f8b276b9ce3e56479cde8c771d33d8e78839bf7a61ef90528b4c7f9c191c340" },
-  { name: "1080p x264", size: "2.9GB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/0156e57803dffd061a3ebeccda337f70" },
-  { name: "1440p MULTi WEB-DL", size: "9.1GB", hubcloud: "https://hubcloud.cx/drive/m7daq7eheg6exdx", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/14346e685a120fdeacba5a139eab9b3a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125455Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Sarpanch.2026.1080p.AMZN.WEB-DL.Punjabi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=b5a8713e93435b5fad95decf8562e82b7f8fbb2b03a8ce1382a686cd5f4985d4" }],
+  { name: "480p", size: "500MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/6fcc52f2b5a736e673367c44458d9d29" },
+  { name: "720p x264", size: "1.2GB", hubcloud: "https://hubcloud.ist/drive/tobnj86z7mocohd", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/ca5f41b0102a369ded2ea4781131398b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121032Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Sarpanch.2026.720p.Punjabi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=86b13517d98260d09085cabf8ac2b413926e41abd70205d30462e26e1da3ae1b" },
+  { name: "1080p x264", size: "2.9GB", hubcloud: "https://hubcloud.ist/drive/dvxhhxqay3ryyhx", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/0156e57803dffd061a3ebeccda337f70?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121034Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Sarpanch.2026.1080p.Punjabi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=53bc37ecc2f41920fbeb4e8d7cda179906a773beef08942c6b23ab0c482fbae8" }],
+
 
 
 
@@ -3382,9 +3429,8 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/6fcc52f2b5a736e673367c44458d9d29",
-    "720p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/ca5f41b0102a369ded2ea4781131398b",
-    "1080p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/0156e57803dffd061a3ebeccda337f70"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/ca5f41b0102a369ded2ea4781131398b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121032Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Sarpanch.2026.720p.Punjabi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=86b13517d98260d09085cabf8ac2b413926e41abd70205d30462e26e1da3ae1b",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/0156e57803dffd061a3ebeccda337f70?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121034Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Sarpanch.2026.1080p.Punjabi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=53bc37ecc2f41920fbeb4e8d7cda179906a773beef08942c6b23ab0c482fbae8"
 
   }
 
@@ -3405,12 +3451,10 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "490MB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/c2e21333ff96219f35ba7aee6ff53fb1" },
-  { name: "720p HEVC", size: "880MB", hubcloud: "https://hubcloud.cx/drive/v5dmbzxh0a565om", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/9751b5600773d69335ca909a37b68611?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125458Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Cocaine.2026.720p.HEVC.Hindi.WEB-DL.5.1.ESub.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=a34ab64436abd9ea31b23b1a132a45d705f5031e6d1729d003577252337142f5" },
-  { name: "720p x264", size: "1.3GB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/f2b7a95de789f01b8323f4e1fea1a20c" },
-  { name: "1080p HEVC", size: "2GB", hubcloud: "https://hubcloud.cx/drive/rvsg1xbnmgrm0md", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/70b72436b01d45d8d329f5ec8ddfd6e5?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125502Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Cocaine.2026.1080p.HEVC.Hindi.WEB-DL.5.1.ESub.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=b92760d698132c45af3176ca4a15c54d2a4ec6358e8bda788cb92fdc4e7c2e6c" },
-  { name: "1080p x264", size: "2.8GB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/0b29680f40b6db74c8f3d6bb368c69f1" },
-  { name: "1440p MULTi WEB-DL", size: "3.4GB", hubcloud: "https://hubcloud.cx/drive/zzcz5wrjz5qz1fd", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b763d0a7537a09071567dd434d04002b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125505Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Cocaine.2026.1080p.JHS.WEB-DL.Hindi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=fe2b9d0d6ba32f4a353656791f33443eebeaeaf4e1f379b357d053712f68c180" }],
+  { name: "480p", size: "490MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/c2e21333ff96219f35ba7aee6ff53fb1" },
+  { name: "720p x264", size: "1.3GB", hubcloud: "https://hubcloud.ist/drive/lxfsxi1121lqqst", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/f2b7a95de789f01b8323f4e1fea1a20c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121037Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Cocaine.2026.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c5ff11fc5e3915a55b30ab2299de3f8dfe3e7f6036074318f0942ad5d4bf2408" },
+  { name: "1080p x264", size: "2.8GB", hubcloud: "https://hubcloud.ist/drive/nc85f1nbwwf5ulw", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/0b29680f40b6db74c8f3d6bb368c69f1?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121041Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Cocaine.2026.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=6e39170a2bdea310010bad3264f066c4b4ddbf103a36491fb82c23c923b11038" }],
+
 
 
 
@@ -3418,9 +3462,8 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/c2e21333ff96219f35ba7aee6ff53fb1",
-    "720p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/f2b7a95de789f01b8323f4e1fea1a20c",
-    "1080p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/0b29680f40b6db74c8f3d6bb368c69f1"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/f2b7a95de789f01b8323f4e1fea1a20c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121037Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Cocaine.2026.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c5ff11fc5e3915a55b30ab2299de3f8dfe3e7f6036074318f0942ad5d4bf2408",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/0b29680f40b6db74c8f3d6bb368c69f1?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121041Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Cocaine.2026.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=6e39170a2bdea310010bad3264f066c4b4ddbf103a36491fb82c23c923b11038"
 
   }
 
@@ -3441,13 +3484,10 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "410MB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/7795e3f8f5e10a3eebd0c038b059419e" },
-  { name: "720p 10Bit HEVC", size: "750MB", hubcloud: "https://hubcloud.cx/drive/0igxt30ffz1ssoi", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b3bf03e66dbbcb2b98b4f2e41006bc38?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125508Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22PAW.Patrol-The.Dino.Movie.2026.720p.10Bit.WEB-DL.Hindi.5.1-English.5.1.HEVC.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=fb408379e7037081f7f3b9a26334361fa059de714ee5d5f89103533b495dd98a" },
-  { name: "720p x264", size: "1GB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/dcb47e515002e2040279f9926a07c57d" },
-  { name: "1080p 10Bit HEVC", size: "1.6GB", hubcloud: "https://hubcloud.cx/drive/pv1zuz1cd6wtd8g", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/5431dc2ecbe6434e4d7c0596a6db51b0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125511Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22PAW.Patrol-The.Dino.Movie.2026.1080p.10Bit.WEB-DL.Hindi.5.1-English.5.1.HEVC.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=669a0c2b7b713ae0c5b15c8470b71d9d2f147a5df83d1dabe179ea0da77c56b9" },
-  { name: "1080p x264", size: "2.1GB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/b8e0538c35664bafa899ba258584fa08" },
-  { name: "1440p MULTi WEB-DL", size: "5.6GB", hubcloud: "https://hubcloud.cx/drive/qr1etqsssbmiake", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/34aa2bb33848ba8d6e1c8a30b18aa20c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125513Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22PAW.Patrol-The.Dino.Movie.2026.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=65523861c4a58c244a758e5061f7728b30f36a2b58ca0cf4c42bdcd22f493c35" },
-  { name: "4K[2160p]", size: "10.1GB", hubcloud: "https://hubcloud.cx/drive/glffmpbkb3g7pdk", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/2180913910a46018d6ef251d5b30c382?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125517Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22PAW.Patrol-The.Dino.Movie.2026.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=dd0104c9909d00e58288656ccb3130ab2e94e8318b285dfc237fa1126a6ec724" }],
+  { name: "480p", size: "410MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/7795e3f8f5e10a3eebd0c038b059419e" },
+  { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/c2fwwacqhb77hlu", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/dcb47e515002e2040279f9926a07c57d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121045Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22PAW.Patrol-The.Dino.Movie.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=daaed4d4c532e08a86c5dfd0e7c61480a0380c4d7fdb37ac2450d25409596195" },
+  { name: "1080p x264", size: "2.1GB", hubcloud: "https://hubcloud.ist/drive/acex1eodocyzegx", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b8e0538c35664bafa899ba258584fa08?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T104936Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22PAW.Patrol-The.Dino.Movie.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=52d91d0cadd104a5c8224391a8ed9bd3ac6008b6e20f4b491d11e30cd36e61a8" }],
+
 
 
 
@@ -3455,9 +3495,8 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/7795e3f8f5e10a3eebd0c038b059419e",
-    "720p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/dcb47e515002e2040279f9926a07c57d",
-    "1080p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/b8e0538c35664bafa899ba258584fa08"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/dcb47e515002e2040279f9926a07c57d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121045Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22PAW.Patrol-The.Dino.Movie.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=daaed4d4c532e08a86c5dfd0e7c61480a0380c4d7fdb37ac2450d25409596195",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b8e0538c35664bafa899ba258584fa08?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T104936Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22PAW.Patrol-The.Dino.Movie.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=52d91d0cadd104a5c8224391a8ed9bd3ac6008b6e20f4b491d11e30cd36e61a8"
 
   }
 
@@ -3478,22 +3517,18 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "470MB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/964aadc930bdb8b13c6118ef04f7f00b" },
-  { name: "720p 10Bit HEVC", size: "850MB", hubcloud: "https://hubcloud.cx/drive/ir4n1bcfttkwtb9", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/1d5f449e64f7a70111c99ad9a6c4df24?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125521Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Last.Days.2025.720p.10Bit.WEB-DL.Hindi.5.1-English.HEVC.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=ac3ae30cc63f4d95675d20adabe352219ccb7553422e57bd1bf1006a4b729de4" },
-  { name: "720p x264", size: "1.1GB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/6b0ec6bba6df0efac5a599375429c74f" },
-  { name: "1080p 10Bit HEVC", size: "1.6GB", hubcloud: "https://hubcloud.cx/drive/mk7e3lltr7sa2an", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/6f2c3df5e795a852659961d37c9e897c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125525Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Last.Days.2025.1080p.10Bit.WEB-DL.Hindi.5.1-English.5.1.HEVC.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=069ac88de6bedeeecdfc576a72f9049fed0da1a2fc110e3e56abe18a4c75bd9e" },
-  { name: "1080p x264", size: "2.4GB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/aa1bfcf16431b5f2acdd8f177f97ef57" },
-  { name: "1440p MULTi WEB-DL", size: "7GB", hubcloud: "https://hubcloud.cx/drive/i17qkk87gsnq1hn", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/2ae43595b0117c44476d6150cfbc208a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125528Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Last.Days.2025.1080p.AMZN.WEB-DL.Hindi.DDP5.1.English.DDP5.1.H.264-4kHdHub.mkv%22&X-Amz-Signature=fc14d5509855174756de5aeb06b0a86d9989f39ffb65104de4623941864e7c1d" },
-  { name: "4K[2160p]", size: "13.3GB", hubcloud: "https://hubcloud.cx/drive/tq4np1xq1tabtmt", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/da158572e11399323f5a94b4e34e0e88?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125530Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Last.Days.2025.2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.English.DDP5.1.H.265-4kHdHub.mkv%22&X-Amz-Signature=e6c570869c1f50214ea90de81c78b71945e4f5ba6ae1415a8f5b326f74fd4365" }],
+  { name: "480p", size: "470MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/964aadc930bdb8b13c6118ef04f7f00b" },
+  { name: "720p x264", size: "1.1GB", hubcloud: "https://hubcloud.ist/drive/5ginixxsdqxpggx", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/6b0ec6bba6df0efac5a599375429c74f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121050Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Last.Days.2025.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=8f772500f6c8f4c2b6ae24728e071f7c2a4f0fcb90be9c44632c4b2efc37e612" },
+  { name: "1080p x264", size: "2.4GB", hubcloud: "https://hubcloud.ist/drive/arzgc6gkgjwgw1u", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/aa1bfcf16431b5f2acdd8f177f97ef57?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121053Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Last.Days.2025.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=bba2fb47ff1a3f712448fbd974e510588a010058a83a990cbf0bc1a93d76fdc8" }],
+
 
 
 
 
   link: {
 
-    "480p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/964aadc930bdb8b13c6118ef04f7f00b",
-    "720p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/6b0ec6bba6df0efac5a599375429c74f",
-    "1080p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/aa1bfcf16431b5f2acdd8f177f97ef57"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/6b0ec6bba6df0efac5a599375429c74f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121050Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Last.Days.2025.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=8f772500f6c8f4c2b6ae24728e071f7c2a4f0fcb90be9c44632c4b2efc37e612",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/aa1bfcf16431b5f2acdd8f177f97ef57?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121053Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Last.Days.2025.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=bba2fb47ff1a3f712448fbd974e510588a010058a83a990cbf0bc1a93d76fdc8"
 
   }
 
@@ -3515,12 +3550,10 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "420MB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/4b7b9d4a53d38a473fae9971278db536" },
-  { name: "720p HEVC", size: "770MB", hubcloud: "https://hubcloud.cx/drive/sk71m5sk5m2rhja", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/1a1e33b5b1719405fdca8b028f741c98?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125534Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Main.Actor.Nahin.Hoon.2026.720p.HEVC.Hindi.WEB-DL.5.1.ESub.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=b275685573854cf56096d94a7d3606700c2ee551c2ab99c0eee588bbd5a3f5a8" },
-  { name: "720p x264", size: "1GB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/478096432dad79b95994654a76cafcf1" },
-  { name: "1080p HEVC", size: "1.7GB", hubcloud: "https://hubcloud.cx/drive/8jxypojbaf7ocbw", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/e8c2107bb8f88918088c752a58afb7ba?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125538Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Main.Actor.Nahin.Hoon.2026.1080p.HEVC.Hindi.WEB-DL.5.1.ESub.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=4fa3c76edb93dc848345b0e92ccac615ed0e4c7390c5324297f8302aa744cf8e" },
-  { name: "1080p x264", size: "2.4GB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/63dcc275ffd2e78782b78c00236249b3" },
-  { name: "1440p MULTi WEB-DL", size: "6.1GB", hubcloud: "https://hubcloud.cx/drive/lc3carlfzekkpfk", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/19dee06f04e427cef646c1931154ed52?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125541Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Main.Actor.Nahin.Hoon.2026.1080p.AMZN.WEB-DL.Hindi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=830fc68489c509b193a7dbe475868aca73e2aea9d00da5cbd5e19f8d7f0c3f19" }],
+  { name: "480p", size: "420MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/4b7b9d4a53d38a473fae9971278db536" },
+  { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/xud3dn4xjgig3bl", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/478096432dad79b95994654a76cafcf1?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121055Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Main.Actor.Nahin.Hoon.2026.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=8030c9407e59b0dabc09a0c5b088d9694926c54921285bbc900f2692e4493f6a" },
+  { name: "1080p x264", size: "2.4GB", hubcloud: "https://hubcloud.ist/drive/po0bpd4qbpl65dm", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/63dcc275ffd2e78782b78c00236249b3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121059Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Main.Actor.Nahin.Hoon.2026.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=db0690a3ebd0e022de505a62a76d712359983111d36b460a058ca4c957073491" }],
+
 
 
 
@@ -3528,9 +3561,8 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/4b7b9d4a53d38a473fae9971278db536",
-    "720p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/478096432dad79b95994654a76cafcf1",
-    "1080p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/63dcc275ffd2e78782b78c00236249b3"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/478096432dad79b95994654a76cafcf1?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121055Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Main.Actor.Nahin.Hoon.2026.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=8030c9407e59b0dabc09a0c5b088d9694926c54921285bbc900f2692e4493f6a",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/63dcc275ffd2e78782b78c00236249b3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121059Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Main.Actor.Nahin.Hoon.2026.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=db0690a3ebd0e022de505a62a76d712359983111d36b460a058ca4c957073491"
 
   }
 
@@ -3551,13 +3583,10 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "400MB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/fb7f40a6e074b4eadef04862d65a1391" },
-  { name: "720p 10Bit HEVC", size: "800MB", hubcloud: "https://hubcloud.cx/drive/hzagohefgs9b3af", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/1971e20c32bddd53ce14088ac61f1bbe?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125544Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Drawn.Together.2026.720p.10Bit.WEB-DL.Hindi.5.1-English.HEVC.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=40956ac900fcd82201f7be56e7329e83f2eb8f5e6f582d5816bf147554ee41aa" },
-  { name: "720p x264", size: "1GB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/b3bec186a5bac3114cf8555d82ce768d" },
-  { name: "1080p 10Bit HEVC", size: "1.7GB", hubcloud: "https://hubcloud.cx/drive/n4xoh1xllnpd10x", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/caf2e5fdaf5d724cacb308e7b715d37c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125548Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Drawn.Together.2026.1080p.10Bit.WEB-DL.Hindi.5.1-English.5.1.HEVC.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=344e9ffe31d32d762521a8b48fde9ed21742f0318c36998d611b61cd0337889e" },
-  { name: "1080p x264", size: "2.2GB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/78f11b6cf29d8059ffc5d11f7f319db3" },
-  { name: "1440p MULTi WEB-DL", size: "6.3GB", hubcloud: "https://hubcloud.cx/drive/f5doa01bpraxana", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/2c29ee06dd7968f5a143c39ac66bd637?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125551Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Drawn.Together.2026.1080p.AMZN.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=dadd4ae90347963a35f520679b21dc5389bd16abf5dcea1f84f580d442179fb4" },
-  { name: "4K[2160p]", size: "13GB", hubcloud: "https://hubcloud.cx/drive/9nsgcg2rsddh1uj", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/f20fd9c94227ff448bcd73969b7d2a2a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125554Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Drawn.Together.2026.2160p.AMZN.WEB-DL.Multi.DDP5.1.H.265-4kHdHub.Com.mkv%22&X-Amz-Signature=0bd461459bacdc9691c998d3723714477b0f720e76d8309c19ac937d8527f852" }],
+  { name: "480p", size: "400MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/fb7f40a6e074b4eadef04862d65a1391" },
+  { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/ud5nwqfay95aahn", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b3bec186a5bac3114cf8555d82ce768d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121101Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Drawn.Together.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c2fafa0dd6317a8ed0d6ffb81a63673a892d5851d57c8719dca001578edf3f38" },
+  { name: "1080p x264", size: "2.2GB", hubcloud: "https://hubcloud.ist/drive/8ajmaesso12hbna", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/78f11b6cf29d8059ffc5d11f7f319db3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T110520Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Drawn.Together.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=e4e66e81aae96522e7e6a8683fc6a972af85217ff023361fb5ec8ef255471392" }],
+
 
 
 
@@ -3565,9 +3594,8 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/fb7f40a6e074b4eadef04862d65a1391",
-    "720p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/b3bec186a5bac3114cf8555d82ce768d",
-    "1080p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/78f11b6cf29d8059ffc5d11f7f319db3"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b3bec186a5bac3114cf8555d82ce768d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121101Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Drawn.Together.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c2fafa0dd6317a8ed0d6ffb81a63673a892d5851d57c8719dca001578edf3f38",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/78f11b6cf29d8059ffc5d11f7f319db3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T110520Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Drawn.Together.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=e4e66e81aae96522e7e6a8683fc6a972af85217ff023361fb5ec8ef255471392"
 
   }
 
@@ -3588,12 +3616,10 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "450MB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/1d265e670ee08c1559eeeb221181de8e" },
-  { name: "720p HEVC", size: "810MB", hubcloud: "https://hubcloud.cx/drive/edavvat995ted9d", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/23bd48ab338a5a79be2432697fb2ece1?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125559Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Love.in.Vietnam.2025.720p.HEVC.Hindi.WEB-DL.5.1.ESub.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=c1680ea1811be849295bc746acc5b49d0e4edb9beba1bbdb03ee4d2475c4ef7a" },
-  { name: "720p x264", size: "1.1GB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/50d752a06f64aa1359c708c782426b21" },
-  { name: "1080p HEVC", size: "1.8GB", hubcloud: "https://hubcloud.cx/drive/1e691ujp9191emg", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/1fb879a4c2ea8df03d5ebdebd6d0c58f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125603Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Love.in.Vietnam.2025.1080p.HEVC.Hindi.WEB-DL.5.1.ESub.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=d1b2b02c6d37de4e3fc6d17388362934b8c20885eae52abbcca4f969fd396dd1" },
-  { name: "1080p x264", size: "2.6GB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/9f40c1f3bfba8dd0bd9a0b1d3ab27b3a" },
-  { name: "1440p MULTi WEB-DL", size: "3.1GB", hubcloud: "https://hubcloud.cx/drive/9r9kxdxkskd6kce", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a3e9fbedf4f868a9510087bbfcfc93de?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125606Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Love.in.Vietnam.2025.1080p.JHS.WEB-DL.Hindi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=26709d3f8d8fb9d447d6f1ab6a7671d14fe5b91ff9997bfc1365fb4c33e2a9cd" }],
+  { name: "480p", size: "450MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/1d265e670ee08c1559eeeb221181de8e" },
+  { name: "720p x264", size: "1.1GB", hubcloud: "https://hubcloud.ist/drive/zgish4o1lwhwhl9", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/50d752a06f64aa1359c708c782426b21?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T114145Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Love.in.Vietnam.2025.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=86d2d7ece741ae9213cf17cb7e357d805dd061984fdb0d20e5bb4218f3e35028" },
+  { name: "1080p x264", size: "2.6GB", hubcloud: "https://hubcloud.ist/drive/hh0e1rejj5lllej", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/9f40c1f3bfba8dd0bd9a0b1d3ab27b3a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121108Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Love.in.Vietnam.2025.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=10d7e05a80db84dd8ff37a0afc751690e0c6d0a531baa11922831f7e07a0dd38" }],
+
 
 
 
@@ -3601,9 +3627,8 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/1d265e670ee08c1559eeeb221181de8e",
-    "720p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/50d752a06f64aa1359c708c782426b21",
-    "1080p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/9f40c1f3bfba8dd0bd9a0b1d3ab27b3a"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/50d752a06f64aa1359c708c782426b21?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T114145Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Love.in.Vietnam.2025.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=86d2d7ece741ae9213cf17cb7e357d805dd061984fdb0d20e5bb4218f3e35028",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/9f40c1f3bfba8dd0bd9a0b1d3ab27b3a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121108Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Love.in.Vietnam.2025.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=10d7e05a80db84dd8ff37a0afc751690e0c6d0a531baa11922831f7e07a0dd38"
 
   }
 
@@ -3624,9 +3649,9 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "410MB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/6c824057289237536c5ca0adb1026243" },
-  { name: "720p x264", size: "1GB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/44f5091f068a1602e2d54e8c31fd2852" },
-  { name: "1080p x264", size: "1.9GB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/b5dfdddc7ac801c20985b86672f66e4d" }],
+  { name: "480p", size: "410MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/6c824057289237536c5ca0adb1026243" },
+  { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/dzjozkh759yb9jn", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/44f5091f068a1602e2d54e8c31fd2852?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T104902Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Moana.2026.720p.WEBRIP.Hindi.LiNE.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c618791c033e21a193f8eec6e4379b8b5490396d609b16632f3c30d5be50dd7a" },
+  { name: "1080p x264", size: "1.9GB", hubcloud: "https://hubcloud.ist/drive/i5919yepkskipc3", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b5dfdddc7ac801c20985b86672f66e4d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121025Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Moana.2026.1080p.WEBRIP.Hindi.LiNE.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=4db545e11c952c02f90721db33a49f32a5b8194b3b95df10f7118f68c11b50e3" }],
 
 
 
@@ -3635,9 +3660,8 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/6c824057289237536c5ca0adb1026243",
-    "720p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/44f5091f068a1602e2d54e8c31fd2852",
-    "1080p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/b5dfdddc7ac801c20985b86672f66e4d"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/44f5091f068a1602e2d54e8c31fd2852?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T104902Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Moana.2026.720p.WEBRIP.Hindi.LiNE.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c618791c033e21a193f8eec6e4379b8b5490396d609b16632f3c30d5be50dd7a",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b5dfdddc7ac801c20985b86672f66e4d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121025Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Moana.2026.1080p.WEBRIP.Hindi.LiNE.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=4db545e11c952c02f90721db33a49f32a5b8194b3b95df10f7118f68c11b50e3"
 
   }
 
@@ -3658,13 +3682,10 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "600MB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/4c7aa323e095e23fcab0b0511ceabddc" },
-  { name: "720p 10Bit HEVC", size: "1.1GB", hubcloud: "https://hubcloud.cx/drive/2lexfl933fo5hrt", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/4247b61eaf3e354ad0b0de7f82abb82a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125609Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Ananthan.Kaadu.2026.720p.10Bit.DS4K.WEB-DL.Hindi-Malayalam.HEVC.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=eef456baf4d9a081264da1b954fc17fccd72c11ffab21bb7e589c0b5db7a00ac" },
-  { name: "720p x264", size: "1.5GB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/ad2554baca2f4fe45957a580ce5d0061" },
-  { name: "1080p 10Bit HEVC", size: "2.6GB", hubcloud: "https://hubcloud.cx/drive/ezvguabqnf3ukbu", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/d84e09bc53abb2bd627d02181dc721e3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125612Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Ananthan.Kaadu.2026.1080p.10Bit.DS4K.WEB-DL.Hindi.2.0-Malayalam.5.1.HEVC.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=91f69999c582613be79f92a3d5eedd6a8eebec4a1078a6b1bc1c3fd244e3d4d5" },
-  { name: "1080p x264", size: "3.3GB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/93b4a406f3b24f651a39fec30ca0c66f" },
-  { name: "1440p MULTi WEB-DL", size: "9.6GB", hubcloud: "https://hubcloud.cx/drive/arhum1st1ssc1wc", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/2022d889fa0cdaffa26240095e89bd10?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125616Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Ananthan.Kaadu.2026.1080p.AMZN.WEB-DL.Hindi.Telugu.DDP2.0-Malayalam.Tamil.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=463c8cc45cd6d82fae2bbee0d30a16b4a8387e7ffd639cca20e79c1ad868528d" },
-  { name: "4K[2160p]", size: "18.1GB", hubcloud: "https://hubcloud.cx/drive/jhanxazihwp1aih", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/29a4057263ac3a2ce1545c2698036fe7?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125619Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Ananthan.Kaadu.2026.4K-2160p.SDR.AMZN.WEB-DL.Hindi.Telugu.DDP2.0-Malayalam.Tamil.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=1f1bdc6fb035222dd4d2f4d792b34a17b51686fc3888a00f46f8d30028285b0d" }],
+  { name: "480p", size: "600MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/4c7aa323e095e23fcab0b0511ceabddc" },
+  { name: "720p x264", size: "1.5GB", hubcloud: "https://hubcloud.ist/drive/kw202dof22oodwp", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/ad2554baca2f4fe45957a580ce5d0061?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T113220Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Ananthan.Kaadu.2026.720p.DS4K.WEB-DL.Hindi.2.0-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=adf9ef130c56084839619e04ae451e429b897dba44d945e7580a5c62b1b41a63" },
+  { name: "1080p x264", size: "3.3GB", hubcloud: "https://hubcloud.ist/drive/8doad8hakui5lyf", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/93b4a406f3b24f651a39fec30ca0c66f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T114253Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Ananthan.Kaadu.2026.1080p.DS4K.WEB-DL.Hindi.2.0-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=eb9beed4caad70750413b251e7409e6c6663bf2eb37e86a1b0f67a6282317e83" }],
+
 
 
 
@@ -3672,9 +3693,8 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/4c7aa323e095e23fcab0b0511ceabddc",
-    "720p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/ad2554baca2f4fe45957a580ce5d0061",
-    "1080p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/93b4a406f3b24f651a39fec30ca0c66f"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/ad2554baca2f4fe45957a580ce5d0061?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T113220Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Ananthan.Kaadu.2026.720p.DS4K.WEB-DL.Hindi.2.0-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=adf9ef130c56084839619e04ae451e429b897dba44d945e7580a5c62b1b41a63",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/93b4a406f3b24f651a39fec30ca0c66f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T114253Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Ananthan.Kaadu.2026.1080p.DS4K.WEB-DL.Hindi.2.0-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=eb9beed4caad70750413b251e7409e6c6663bf2eb37e86a1b0f67a6282317e83"
 
   }
 
@@ -3696,9 +3716,9 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "470MB", link: "" },
-  { name: "720p x264", size: "930MB", hubcloud: "https://hubcloud.cx/drive/bpttpdtlbs9rxtx", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/c14bf76954f32692a14b94e98fc73d86?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125622Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Jeevan.Ya.Bheema.Con.2026.720p.HDTC.Hindi.Clean.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=65f923dd1ae3d8ddcc6cdb24ff9190e6c59721f54aeadac25cf9e8b0fc498045" },
-  { name: "1080p x264", size: "2GB", hubcloud: "https://hubcloud.cx/drive/r5u40o8k2u71fc4", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/57e22542e4e49ea2071f266f202b2ab0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125625Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Jeevan.Ya.Bheema.Con.2026.1080p.HDTC.Hindi.Clean.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=78d4342951eb894d42838f8f92b9c9975d5ea8a9307b46c2f2a7c81c165409de" },
-  { name: "HQ 1080p", size: "4.6GB", hubcloud: "https://hubcloud.cx/drive/jib12qefefkakkq", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/21e744cec070e7ada368cf25f0d1fabf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125630Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Jeevan.Ya.Bheema.Con.2026.HQ.1080p.HDTC.Hindi.Clean.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=002ba9c5e0cd92cc7807c8e999fbd31a66d475551174a18223a41fbde4d93ea5" }],
+  { name: "720p x264", size: "930MB", hubcloud: "https://hubcloud.ist/drive/bpttpdtlbs9rxtx", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/c14bf76954f32692a14b94e98fc73d86?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121119Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Jeevan.Ya.Bheema.Con.2026.720p.HDTC.Hindi.Clean.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=3830e58ee4ea8baf8773b9d363e749e3279f06c99cc04c0f36a0b2058d411724" },
+  { name: "1080p x264", size: "2GB", hubcloud: "https://hubcloud.ist/drive/r5u40o8k2u71fc4", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/57e22542e4e49ea2071f266f202b2ab0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121122Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Jeevan.Ya.Bheema.Con.2026.1080p.HDTC.Hindi.Clean.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=ba773c85234c8cc919886eddc9461654d65932460fc97095cad39e162c6d2925" }],
+
 
 
 
@@ -3706,8 +3726,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/c14bf76954f32692a14b94e98fc73d86?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125622Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Jeevan.Ya.Bheema.Con.2026.720p.HDTC.Hindi.Clean.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=65f923dd1ae3d8ddcc6cdb24ff9190e6c59721f54aeadac25cf9e8b0fc498045",
-    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/57e22542e4e49ea2071f266f202b2ab0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125625Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Jeevan.Ya.Bheema.Con.2026.1080p.HDTC.Hindi.Clean.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=78d4342951eb894d42838f8f92b9c9975d5ea8a9307b46c2f2a7c81c165409de"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/c14bf76954f32692a14b94e98fc73d86?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121119Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Jeevan.Ya.Bheema.Con.2026.720p.HDTC.Hindi.Clean.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=3830e58ee4ea8baf8773b9d363e749e3279f06c99cc04c0f36a0b2058d411724",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/57e22542e4e49ea2071f266f202b2ab0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121122Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Jeevan.Ya.Bheema.Con.2026.1080p.HDTC.Hindi.Clean.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=ba773c85234c8cc919886eddc9461654d65932460fc97095cad39e162c6d2925"
 
   }
 
@@ -3728,13 +3748,10 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "540MB", link: "https://video-downloads.googleusercontent.com/ADGPM2mF0D7nbXX5Me1fqMLHPbjn8mQMlUDyB8faeCTPLwTEjOZSMiwREYf7NSu9Y0OTJmKDhVbwqopaCmTz7kNyMI_sWNwq2fgIVQ8z-ua-agRXd-_92dFVqvHJS4sejCVvwiF6eVR1T55sW2wecdM-0fFpG4zf9LoqgjcwCkbX73zXLL8AmHpIkfUkbT9GIR-qKSIc29c3FsEfWYokSEigKDo0jGezg116ET25RYxilh9LQTeYsJk" },
-  { name: "720p HEVC", size: "890MB", hubcloud: "https://hubcloud.cx/drive/qaevzcaf533r5ig", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/cd3e0a70dfa7b580f806a7bbd368bf7d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125633Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Sinners.2025.720p.HEVC.DS4K.WEB-DL.Hindi.Studio-Dub-English.ESub.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=5af7ae6cd8c9f33a0b983f6510fb373d4085677f9d8d16c6280765032a1dfead" },
-  { name: "720p x264", size: "1.3GB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/208b2ffea552bc6d5a43c3a713e852b6" },
-  { name: "1080p HEVC", size: "1.9GB", hubcloud: "https://hubcloud.cx/drive/nx5uymnch71chlc", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/6730d3814df26078dd56ec2048f8a694?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125636Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Sinners.2025.1080p.HEVC.DS4K.WEB-DL.Hindi.Studio-Dub.5.1-English.5.1.ESub.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=6f497b804a4b9c0b698e968698d69a49d73344b24a8c3270137c6e76525a2acf" },
-  { name: "1080p x264", size: "3GB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/ca5a31446e0ed77db9fb7144702a9d2f" },
-  { name: "1440p MULTi WEB-DL", size: "8.9GB", hubcloud: "https://hubcloud.cx/drive/1oq1pvovvl66bo6", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/d15e1c1bef3bb37fa0c5dc443740eaa8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125640Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Sinners.2025.1080p.MA.WEB-DL.Hindi.Studio-Dub.DDP5.1-English.DDPA5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=8382409111d56696eacc36f2d43f8a3ae082fc45c410fd281369df4acd650d84" },
-  { name: "4K[2160p]", size: "25GB", hubcloud: "https://hubcloud.cx/drive/ragxxirlgya0wgv", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/f587ee8ef4c38b99c44a8fcd006e597f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125643Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Sinners.2025.4K-2160p.SDR.10Bit.MA.WEB-DL.Hindi.Studio-Dub.DDP5.1-English.DDPA5.1.HEVC.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=77a9669cc95018b686319a8f7b633bbe5db42044880bc522279eb383549c8b0d" }],
+  { name: "480p", size: "540MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/c3d75ad3820227591858b8ac7ca5b6b6" },
+  { name: "720p x264", size: "1.3GB", hubcloud: "https://hubcloud.ist/drive/52vapgvopi1wmol", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/208b2ffea552bc6d5a43c3a713e852b6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T110703Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Sinners.2025.720p.DS4K.WEB-DL.Hindi.Studio-Dub.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=1241b973d31ee7cf5be07768c5287953b3a5431812fd7f51e1a006bc7a100a67" },
+  { name: "1080p x264", size: "3GB", hubcloud: "https://hubcloud.ist/drive/lanema0ncu00lts", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/ca5a31446e0ed77db9fb7144702a9d2f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T104419Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Sinners.2025.1080p.DS4K.WEB-DL.Hindi.Studio-Dub.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=feb3dbd335ffe2ff38194dae0f4f95a989cb5515d77d870809f136610cb020a7" }],
+
 
 
 
@@ -3742,8 +3759,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/208b2ffea552bc6d5a43c3a713e852b6",
-    "1080p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/ca5a31446e0ed77db9fb7144702a9d2f"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/208b2ffea552bc6d5a43c3a713e852b6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T110703Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Sinners.2025.720p.DS4K.WEB-DL.Hindi.Studio-Dub.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=1241b973d31ee7cf5be07768c5287953b3a5431812fd7f51e1a006bc7a100a67",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/ca5a31446e0ed77db9fb7144702a9d2f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T104419Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Sinners.2025.1080p.DS4K.WEB-DL.Hindi.Studio-Dub.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=feb3dbd335ffe2ff38194dae0f4f95a989cb5515d77d870809f136610cb020a7"
 
   }
 
@@ -3766,13 +3783,10 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "530MB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/7b5ac85abca24e14157f027f08f8c189" },
-  { name: "720p HEVC", size: "900MB", hubcloud: "https://hubcloud.cx/drive/uhxh3fx5afdx5ha", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/cdfd7d757b7e491dd2ffde39023eabb2?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125646Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22DC.2026.720p.HEVC.DS4K.WEB-DL.Hindi.LiNE-Tamil.ESub.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=68108ebd6b38972f4e3be774735622daa50822b50ee6bf41895d3d1a0f4f8c63" },
-  { name: "720p x264", size: "1.3GB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/655c360b88ec62b7c94eae301b0eb0ea" },
-  { name: "1080p HEVC", size: "2GB", hubcloud: "https://hubcloud.cx/drive/nlyy6pospdjj0ls", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/9ab8e947f46f0d8f69f9a22f1fd5bc50?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125649Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22DC.2026.1080p.HEVC.DS4K.WEB-DL.Hindi.LiNE-Tamil.5.1.ESub.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=f63e21ef881410914584f2afcfc769db280e6cdef8676ce5304d248e41c9e44e" },
-  { name: "1080p x264", size: "3GB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/3dbfb68a1176ea9ad4ef72e4b1ae68be" },
-  { name: "1440p MULTi WEB-DL", size: "6.6GB", hubcloud: "https://hubcloud.cx/drive/v6hmewzxwcj6t89", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/cf2c9040596f751b43ab2f6fefc41769?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125652Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22DC.2026.1080p.SNXT.WEB-DL.Hindi.LiNE-Multi.DDPA5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=71f2adc9a670f99ddc948d939838fcdee3f12a670cf85a355375de0dc8e49007" },
-  { name: "4K[2160p]", size: "16.5GB", hubcloud: "https://hubcloud.cx/drive/14mdmphk3zap031", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/53ffb07f544f69360d356ccbcdb51a79?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125656Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22DC.2026.4K-2160p.SDR.SNXT.WEB-DL.Hindi.LiNE-Multi.DDPA5.1.HEVC.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=4e191b20727450bf0757f3ef9bf4bae0ab177d5b2c8f79acbdcb9fc4174d924e" }],
+  { name: "480p", size: "530MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/7b5ac85abca24e14157f027f08f8c189" },
+  { name: "720p x264", size: "1.3GB", hubcloud: "https://hubcloud.ist/drive/b0yamj4wd7la3aw", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/655c360b88ec62b7c94eae301b0eb0ea?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T110042Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22DC.2026.720p.DS4K.WEB-DL.Hindi.LiNE-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c0ab5c8c3bd0c0667390c7c36f4e93f735d75bb19c61ee895f10163e74ad06af" },
+  { name: "1080p x264", size: "3GB", hubcloud: "https://hubcloud.ist/drive/zgvmsuduuiuugjf", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/3dbfb68a1176ea9ad4ef72e4b1ae68be?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T101339Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22DC.2026.1080p.DS4K.WEB-DL.Hindi.LiNE-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=a59f9881f5196a96477dbfe54e6ab2d5730c581342fdd474c80b5a31d6fb7198" }],
+
 
 
 
@@ -3780,9 +3794,8 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/7b5ac85abca24e14157f027f08f8c189",
-    "720p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/655c360b88ec62b7c94eae301b0eb0ea",
-    "1080p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/3dbfb68a1176ea9ad4ef72e4b1ae68be"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/655c360b88ec62b7c94eae301b0eb0ea?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T110042Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22DC.2026.720p.DS4K.WEB-DL.Hindi.LiNE-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c0ab5c8c3bd0c0667390c7c36f4e93f735d75bb19c61ee895f10163e74ad06af",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/3dbfb68a1176ea9ad4ef72e4b1ae68be?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T101339Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22DC.2026.1080p.DS4K.WEB-DL.Hindi.LiNE-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=a59f9881f5196a96477dbfe54e6ab2d5730c581342fdd474c80b5a31d6fb7198"
 
   }
 
@@ -3803,13 +3816,10 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "400MB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/c55542acdca548c0ee21ade5b8bc15be" },
-  { name: "720p 10Bit HEVC", size: "760MB", hubcloud: "https://hubcloud.cx/drive/ffodfnnnclfhzfd", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/cb028abe662d4beb22af48664c7fc996?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125700Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mayday.2026.720p.10Bit.English.WEB-DL.5.1.HEVC.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=53e5e1915dac55719f1f33ba12f075a77d18d483ce6ac8999966d8039de07a48" },
-  { name: "720p x264", size: "1GB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/0e45e90db96dbf0f776f986f976229f8" },
-  { name: "1080p 10Bit HEVC", size: "1.7GB", hubcloud: "https://hubcloud.cx/drive/cneftkb1jhjmcfj", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/9cc15b7129a82f2d61a792f835b34689?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125703Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mayday.2026.1080p.10Bit.English.WEB-DL.5.1.HEVC.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=c0ace940c76379bc638f285120569febbe725f68e4aea4e8180dd50e9617d825" },
-  { name: "1080p x264", size: "2.2GB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/37dacf1d20129255efe28b5253e7d87d" },
-  { name: "1440p MULTi WEB-DL", size: "8.3GB", hubcloud: "https://hubcloud.cx/drive/ppaas7nmslvs0sb", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/131d9427aecd0bc11cbb14a3184f67a4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125706Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mayday.2026.1080p.ATV.WEB-DL.DDP5.1.Atmos.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=225e1ed40bbe4970ec21635232f0112a4e6e91e20c1d4cb65eb1890d9c6c098b" },
-  { name: "4K[2160p", size: "16.3GB", hubcloud: "https://hubcloud.cx/drive/xojldwwxlttj1ld", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/782fdd77c76736182a52770aec71808b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125711Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mayday.2026.2160p.ATV.WEB-DL.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv%22&X-Amz-Signature=7ba72e0f0204395853d932ebdb39e5649081667715ed74adc0e87d50a24be686" }],
+  { name: "480p", size: "400MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/c55542acdca548c0ee21ade5b8bc15be" },
+  { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/s3nmqe33esvui3f", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/0e45e90db96dbf0f776f986f976229f8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121133Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mayday.2026.720p.English.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=48ed1b3cf402205a12f5aa42b9e467a3bcb988510d14e20eb8fe693ef955dcf2" },
+  { name: "1080p x264", size: "2.2GB", hubcloud: "https://hubcloud.ist/drive/2ntcndcbjad2njg", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/37dacf1d20129255efe28b5253e7d87d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T102650Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mayday.2026.1080p.English.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=6d5c9b1d7802bc53ea9e6dd05c56d488887ff20782e2ed0087603ee1f7fe0fdf" }],
+
 
 
 
@@ -3817,9 +3827,8 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/c55542acdca548c0ee21ade5b8bc15be",
-    "720p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/0e45e90db96dbf0f776f986f976229f8",
-    "1080p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/37dacf1d20129255efe28b5253e7d87d"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/0e45e90db96dbf0f776f986f976229f8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121133Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mayday.2026.720p.English.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=48ed1b3cf402205a12f5aa42b9e467a3bcb988510d14e20eb8fe693ef955dcf2",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/37dacf1d20129255efe28b5253e7d87d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T102650Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mayday.2026.1080p.English.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=6d5c9b1d7802bc53ea9e6dd05c56d488887ff20782e2ed0087603ee1f7fe0fdf"
 
   }
 
@@ -3840,13 +3849,10 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "550MB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/1b205c92c479d8499ec2b1f249a8ca33" },
-  { name: "720p HEVC", size: "930MB", hubcloud: "https://hubcloud.cx/drive/2jjjmqv91u92r1q", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/5c4292a68399fe559443b11e2ae27ff6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125715Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22GDN.2026.720p.HEVC.DS4K.WEB-DL.Hindi-Tamil.ESub.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=3ae4d120a0b727d4baa5892055a6caa8a33e98426428bb20fb828e299e4deb12" },
-  { name: "720p x264", size: "1.4GB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/91e5c506a10432b104f5d1211c0fb0e6" },
-  { name: "1080p HEVC", size: "2GB", hubcloud: "https://hubcloud.cx/drive/6dbuplz1q66u8sr", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/38d3858ec68a0580967312a8fb6a6e1e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125718Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22GDN.2026.1080p.HEVC.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=74217124b8df0f27d2b7de566e2e974de93140e59683f5ef102bc3a69fddbc4c" },
-  { name: "1080p x264", size: "3.1GB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/c28ee47548d231340f60630c2ac482dc" },
-  { name: "1440p MULTi WEB-DL", size: "8.3GB", hubcloud: "https://hubcloud.cx/drive/ahcjk8mo4eiywwm", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/66d24b9cb95f9c76134b970c763ce80b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125721Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22GDN.2026.1080p.NF.WEB-DL.Hindi-Multi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=cc0b4ffe5c7c14143a1a34b671e43176cc65037759303291469d6be2464df0ad" },
-  { name: "4K[2160p]", size: "22.3GB", hubcloud: "https://hubcloud.cx/drive/ne8mkg8edl9ndri", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/f49da57afe27717fda0500fe7f1a0ce3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125725Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22GDN.2026.4K-2160p.SDR.10Bit.NF.WEB-DL.Hindi-Multi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=f2bfebef79a71a579ae3cdd3059701567c069e20d7000f6deb712ccd3a00c5e7" }],
+  { name: "480p", size: "550MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/1b205c92c479d8499ec2b1f249a8ca33" },
+  { name: "720p x264", size: "1.4GB", hubcloud: "https://hubcloud.ist/drive/rjytkmt9my8imoq", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/91e5c506a10432b104f5d1211c0fb0e6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121137Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22GDN.2026.720p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=2b2849a97ee0bbc7001ecd8491743a8ba338bb00a77f7502ed118129a62103e4" },
+  { name: "1080p x264", size: "3.1GB", hubcloud: "https://hubcloud.ist/drive/qwt2whk8y3hvkt3", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/c28ee47548d231340f60630c2ac482dc?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121140Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22GDN.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=e8104b663318d345a5a2f646a2909831c362150b7f7441d38bdba6b2032a23b9" }],
+
 
 
 
@@ -3854,9 +3860,8 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/1b205c92c479d8499ec2b1f249a8ca33",
-    "720p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/91e5c506a10432b104f5d1211c0fb0e6",
-    "1080p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/c28ee47548d231340f60630c2ac482dc"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/91e5c506a10432b104f5d1211c0fb0e6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121137Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22GDN.2026.720p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=2b2849a97ee0bbc7001ecd8491743a8ba338bb00a77f7502ed118129a62103e4",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/c28ee47548d231340f60630c2ac482dc?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121140Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22GDN.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=e8104b663318d345a5a2f646a2909831c362150b7f7441d38bdba6b2032a23b9"
 
   }
 
@@ -3878,13 +3883,10 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "500MB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/f39e7014966d84ddde2a22654f0f4ecb" },
-  { name: "720p HEVC", size: "900MB", hubcloud: "https://hubcloud.cx/drive/x55xgkdkfx5i8dc", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/24b08e97fd04db70ea90c8864869adb6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125729Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dhamaal-4.2026.720p.HEVC.Hindi.DS4K.WEB-DL.5.1.ESub.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=179f8b6eb7fc2b3763cbd53605fbc407ddb2dbf5488466ef6a95da4ea6ec1bf9" },
-  { name: "720p x264", size: "1.2GB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/d14fef701f65779f06fcdf27844a91d9" },
-  { name: "1080p HEVC", size: "2GB", hubcloud: "https://hubcloud.cx/drive/cba1xl5ooqvf5zi", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/d62eb19450c0a8e0f6172c252efd44dc?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125733Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dhamaal-4.2026.1080p.HEVC.Hindi.DS4K.WEB-DL.5.1.ESub.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=e173879f8d9638bff1dbdc9247e94ae916338ba5dc6fdcde6fae3594f160508c" },
-  { name: "1080p x264", size: "2.8GB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/b373dc907b494fc4d5397fc3eba449ff" },
-  { name: "1440p MULTi WEB-DL", size: "5.5GB", hubcloud: "https://hubcloud.cx/drive/u4de4shl6eseil4", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/e1dff403299435ae1dd1679b26d0fabf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124915Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dhamaal-4.2026.1080p.NF.WEB-DL.Hindi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=44ddbc50ce475c378628e89c7b52565e2b26ac36ec5054d5dab1395232282681" },
-  { name: "4K[2160p]", size: "16.6GB", hubcloud: "https://hubcloud.cx/drive/3qtfesq5gkck7zk", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/8a9bf0606c91e53ccc7e9e7b4e4f4059?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125739Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dhamaal-4.2026.4K-2160p.SDR.10Bit.NF.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=26a1ef93d399f352fcd26dcbb4fce7916d26c7adaad55f5971c5c63f7accf489" }],
+  { name: "480p", size: "500MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/f39e7014966d84ddde2a22654f0f4ecb" },
+  { name: "720p x264", size: "1.2GB", hubcloud: "https://hubcloud.ist/drive/vmnu52hun28h9cq", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/d14fef701f65779f06fcdf27844a91d9?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120852Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dhamaal-4.2026.720p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=eb7f8a1dab576447045a226fb981dae28074bf1f3a4657e6139ae38c54f799d6" },
+  { name: "1080p x264", size: "2.8GB", hubcloud: "https://hubcloud.ist/drive/hhoma7a7anlf0kv", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b373dc907b494fc4d5397fc3eba449ff?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120914Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dhamaal-4.2026.1080p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=81d475e39b87e5da9a2c8de088efa7f3ff0c4de74ed850d5ea18c9f7a41ae388" }],
+
 
 
 
@@ -3892,9 +3894,8 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/f39e7014966d84ddde2a22654f0f4ecb",
-    "720p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/d14fef701f65779f06fcdf27844a91d9",
-    "1080p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/b373dc907b494fc4d5397fc3eba449ff"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/d14fef701f65779f06fcdf27844a91d9?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120852Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dhamaal-4.2026.720p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=eb7f8a1dab576447045a226fb981dae28074bf1f3a4657e6139ae38c54f799d6",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b373dc907b494fc4d5397fc3eba449ff?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120914Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dhamaal-4.2026.1080p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=81d475e39b87e5da9a2c8de088efa7f3ff0c4de74ed850d5ea18c9f7a41ae388"
 
   }
 
@@ -3917,11 +3918,9 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "470MB", link: "" },
-  { name: "720p HEVC", size: "760MB", hubcloud: "https://hubcloud.cx/drive/77lwp7wplc1gwis", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/6808d6cad01f302f93dd734ef24b2738?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125741Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Shanmukha.2025.UNCUT.720p.HEVC.DS4K.Hindi-Telugu.ESub.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=6b275e596f3d19a99d5b596f38aa57f929f27cd787dce2171069eaf509b93b8a" },
-  { name: "720p x264", size: "1.1GB", link: "https://pub-895bb3890c9a4dbb86ac8e02d0b6d925.r2.dev/fed6c6de478497ab282a18e37ff0c6f2" },
-  { name: "1080p HEVC", size: "1.7GB", hubcloud: "https://hubcloud.cx/drive/62le28fbvsipzbe", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/7b31327389ae308f73696fb5a65f05ef?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125744Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Shanmukha.2025.UNCUT.1080p.HEVC.DS4K.Hindi.5.1-Telugu.5.1.ESub.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=747321cff4b8ee66bc5734f742b33def7dad4729fef190a7f376984f678f6b8b" },
-  { name: "1080p x264", size: "2.5GB", link: "https://pub-895bb3890c9a4dbb86ac8e02d0b6d925.r2.dev/fb0501b1fa6ed4881a1d597b923452c7" },
-  { name: "4K[2160p]", size: "3.1GB", hubcloud: "https://hubcloud.cx/drive/w9iozzhz1l4uhgo", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/357f107e52ba71258f2b5c1e06e0a690?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125747Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Shanmukha.2025.UNCUT.4K-2160p.SDR.AHA.WEB-DL.Hindi.DDP5.1-Telugu.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv%22&X-Amz-Signature=1e2b2cbebc8ef4c838ff3a1d062fb31f780bb10b53ddd85bc369f5bf366519cb" }],
+  { name: "720p x264", size: "1.1GB", hubcloud: "https://hubcloud.ist/drive/amnznzmfltryxm1", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/fed6c6de478497ab282a18e37ff0c6f2?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121147Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Shanmukha.2025.UNCUT.720p.DS4K.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=a1c162c639092a04a55f6b0b64979ababa7666b09f066318092fd25e8c42e1d8" },
+  { name: "1080p x264", size: "2.5GB", hubcloud: "https://hubcloud.ist/drive/f6vdphpfpvpmvmp", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/fb0501b1fa6ed4881a1d597b923452c7?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121150Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Shanmukha.2025.UNCUT.1080p.DS4K.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=043f93e925675c395a33a16e3124c71cd7f0511f968d855a45eaf76c882837c0" }],
+
 
 
 
@@ -3929,8 +3928,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://pub-895bb3890c9a4dbb86ac8e02d0b6d925.r2.dev/fed6c6de478497ab282a18e37ff0c6f2",
-    "1080p": "https://pub-895bb3890c9a4dbb86ac8e02d0b6d925.r2.dev/fb0501b1fa6ed4881a1d597b923452c7"
+    "720p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/fed6c6de478497ab282a18e37ff0c6f2?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121147Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Shanmukha.2025.UNCUT.720p.DS4K.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=a1c162c639092a04a55f6b0b64979ababa7666b09f066318092fd25e8c42e1d8",
+    "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/fb0501b1fa6ed4881a1d597b923452c7?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121150Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Shanmukha.2025.UNCUT.1080p.DS4K.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=043f93e925675c395a33a16e3124c71cd7f0511f968d855a45eaf76c882837c0"
 
   }
 
@@ -3951,9 +3950,9 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "380MB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/59787e013561651783205d4940ab8568" },
-  { name: "720p x264", size: "910MB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/918029e7d5090a269588ee1d37a8e032" },
-  { name: "1080p x264", size: "1.9GB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/efdb1ea29e6b6e6df0fa1753bb61e992" }],
+  { name: "480p", size: "380MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/59787e013561651783205d4940ab8568" },
+  { name: "720p x264", size: "910MB", hubcloud: "https://hubcloud.ist/drive/i6rr0prfr016arv", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/918029e7d5090a269588ee1d37a8e032?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121152Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Normal.2025.720p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=a35e7e9be90efff2eabdaccc93147df69a34afc95fe817cd431c40aa0c1f2f18" },
+  { name: "1080p x264", size: "1.9GB", hubcloud: "https://hubcloud.ist/drive/vv30f200wusesvf", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/efdb1ea29e6b6e6df0fa1753bb61e992?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121155Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Normal.2025.1080p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=a5629e649aa0e8be92febd7e35abba506703f3ba78373bc458a70b3ceb90f1e4" }],
 
 
 
@@ -3961,9 +3960,8 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/59787e013561651783205d4940ab8568",
-    "720p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/918029e7d5090a269588ee1d37a8e032",
-    "1080p": "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/efdb1ea29e6b6e6df0fa1753bb61e992"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/918029e7d5090a269588ee1d37a8e032?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121152Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Normal.2025.720p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=a35e7e9be90efff2eabdaccc93147df69a34afc95fe817cd431c40aa0c1f2f18",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/efdb1ea29e6b6e6df0fa1753bb61e992?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121155Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Normal.2025.1080p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=a5629e649aa0e8be92febd7e35abba506703f3ba78373bc458a70b3ceb90f1e4"
 
   }
 
@@ -3984,9 +3982,9 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "640MB", hubcloud: "https://hubcloud.ist/drive/ft66xv1jwf0jgyk", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/be378e2b139187ea12ea8574fa60e5f3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125750Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Bridge.on.the.River.Kwai.1957.480p.BluRay.Hindi-English.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=2c302e073455c6009e6912c63a444a50a35f6329549500c29574ed26e520bedf" },
-  { name: "720p x264", size: "1.5GB", hubcloud: "https://hubcloud.ist/drive/zzmfr7emz2pn2ey", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/aea6ec44fb895dcff1cbb41a344a6b71?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125753Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Bridge.on.the.River.Kwai.1957.720p.BluRay.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=30b4cf176b2c1cd0a252ebec365a12c50cdbf5d4430ba531dcda3f68d2ff27c6" },
-  { name: "1080p x264", size: "3.4GB", hubcloud: "https://hubcloud.ist/drive/1bdwxlfrlw10xm5", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/480e1761113140c0d7d7def94568b60a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125755Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Bridge.on.the.River.Kwai.1957.1080p.BluRay.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=29a392f53a94614586b5b825073832ee90aac45eb9d474a4c8875377d8782ec4" }],
+  { name: "480p", size: "640MB", hubcloud: "https://hubcloud.ist/drive/ft66xv1jwf0jgyk", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/be378e2b139187ea12ea8574fa60e5f3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121158Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Bridge.on.the.River.Kwai.1957.480p.BluRay.Hindi-English.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=29a95ae2bed50b286e778b8c8ba2a389a27d84e04d10659cfb70e53ff9d03d2e" },
+  { name: "720p x264", size: "1.5GB", hubcloud: "https://hubcloud.ist/drive/zzmfr7emz2pn2ey", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/aea6ec44fb895dcff1cbb41a344a6b71?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121201Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Bridge.on.the.River.Kwai.1957.720p.BluRay.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=73a110fca5e04bd4d469cd405d6d8cdcd677121fca8f34df7bbb347c3610ae6d" },
+  { name: "1080p x264", size: "3.4GB", hubcloud: "https://hubcloud.ist/drive/1bdwxlfrlw10xm5", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/480e1761113140c0d7d7def94568b60a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121204Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Bridge.on.the.River.Kwai.1957.1080p.BluRay.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=7d90c8f35f86e64c64de06b2344658eb6b50ca5959c738082e8f63fcf0c51f88" }],
 
 
 
@@ -3995,9 +3993,9 @@ const movies = [
 
   link: {
 
-    "480p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/be378e2b139187ea12ea8574fa60e5f3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125750Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Bridge.on.the.River.Kwai.1957.480p.BluRay.Hindi-English.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=2c302e073455c6009e6912c63a444a50a35f6329549500c29574ed26e520bedf",
-    "720p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/aea6ec44fb895dcff1cbb41a344a6b71?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125753Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Bridge.on.the.River.Kwai.1957.720p.BluRay.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=30b4cf176b2c1cd0a252ebec365a12c50cdbf5d4430ba531dcda3f68d2ff27c6",
-    "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/480e1761113140c0d7d7def94568b60a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125755Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Bridge.on.the.River.Kwai.1957.1080p.BluRay.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=29a392f53a94614586b5b825073832ee90aac45eb9d474a4c8875377d8782ec4"
+    "480p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/be378e2b139187ea12ea8574fa60e5f3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121158Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Bridge.on.the.River.Kwai.1957.480p.BluRay.Hindi-English.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=29a95ae2bed50b286e778b8c8ba2a389a27d84e04d10659cfb70e53ff9d03d2e",
+    "720p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/aea6ec44fb895dcff1cbb41a344a6b71?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121201Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Bridge.on.the.River.Kwai.1957.720p.BluRay.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=73a110fca5e04bd4d469cd405d6d8cdcd677121fca8f34df7bbb347c3610ae6d",
+    "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/480e1761113140c0d7d7def94568b60a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121204Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Bridge.on.the.River.Kwai.1957.1080p.BluRay.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=7d90c8f35f86e64c64de06b2344658eb6b50ca5959c738082e8f63fcf0c51f88"
 
   }
 
@@ -4019,9 +4017,9 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "440MB", hubcloud: "https://hubcloud.ist/drive/5cz8kmwoe5ckmok", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/228c4dd882d66197dbe3912aeff24093?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125758Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Margin.Call.2011.480p.BluRay.Hindi-English.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=eefa2edaac7354d48321c3464aa73aeeae808d50229aae64f718ddbc6df52560" },
-  { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/uwbw8btt831ql13", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/ead7a02d19e70d711fff1c6962f8860d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125800Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Margin.Call.2011.720p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=d65b8504a788a63aeb79d5af417c2cbdc705663782bf566d58aa611dfb404bf2" },
-  { name: "1080p x264", size: "2.2GB", hubcloud: "https://hubcloud.ist/drive/tjnyjqus76j6eny", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/efe70536359b386e5b0e21ec3b8d8bd0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125803Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Margin.Call.2011.1080p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c66fe4061e994a8d56fb3c67c8eda1fc81473ccd24bdd4ac270dcabe3e9fcd17" }],
+  { name: "480p", size: "440MB", hubcloud: "https://hubcloud.ist/drive/5cz8kmwoe5ckmok", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/228c4dd882d66197dbe3912aeff24093?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121207Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Margin.Call.2011.480p.BluRay.Hindi-English.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=4b0cfba503543e8b2c1838e0836126049b6f747f95470a40740231ec540fbd60" },
+  { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/uwbw8btt831ql13", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/ead7a02d19e70d711fff1c6962f8860d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121209Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Margin.Call.2011.720p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=63f4f052536ce09df17f4093e9700b3276ef5a1dbc54833a2757e5df5cce8a35" },
+  { name: "1080p x264", size: "2.2GB", hubcloud: "https://hubcloud.ist/drive/tjnyjqus76j6eny", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/efe70536359b386e5b0e21ec3b8d8bd0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121213Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Margin.Call.2011.1080p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=6ea11b3679d992e77848dcb4385134724a5f0cf84657fb128df91208a53de3de" }],
 
 
 
@@ -4030,9 +4028,9 @@ const movies = [
 
   link: {
 
-    "480p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/228c4dd882d66197dbe3912aeff24093?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125758Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Margin.Call.2011.480p.BluRay.Hindi-English.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=eefa2edaac7354d48321c3464aa73aeeae808d50229aae64f718ddbc6df52560",
-    "720p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/ead7a02d19e70d711fff1c6962f8860d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125800Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Margin.Call.2011.720p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=d65b8504a788a63aeb79d5af417c2cbdc705663782bf566d58aa611dfb404bf2",
-    "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/efe70536359b386e5b0e21ec3b8d8bd0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125803Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Margin.Call.2011.1080p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c66fe4061e994a8d56fb3c67c8eda1fc81473ccd24bdd4ac270dcabe3e9fcd17"
+    "480p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/228c4dd882d66197dbe3912aeff24093?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121207Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Margin.Call.2011.480p.BluRay.Hindi-English.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=4b0cfba503543e8b2c1838e0836126049b6f747f95470a40740231ec540fbd60",
+    "720p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/ead7a02d19e70d711fff1c6962f8860d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121209Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Margin.Call.2011.720p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=63f4f052536ce09df17f4093e9700b3276ef5a1dbc54833a2757e5df5cce8a35",
+    "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/efe70536359b386e5b0e21ec3b8d8bd0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121213Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Margin.Call.2011.1080p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=6ea11b3679d992e77848dcb4385134724a5f0cf84657fb128df91208a53de3de"
 
   }
 
@@ -4054,8 +4052,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "720MB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/71211cb503408cb67260fb8878f35938" },
-  { name: "720p x264", size: "1.8GB", hubcloud: "https://hubcloud.ist/drive/a9c9k1wjbtvkcwc", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/6bc52d9045838a3246119ca22d522ee0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125806Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Im.Game.2026.720p.HDTC.Hindi-Malayalam-Telugu.LiNE.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=a50d96da6ff57fd67b79b8acba92b98d8571b88da79b632a55080a6dc480a9ab" },
-  { name: "1080p x264", size: "3.9GB", hubcloud: "https://hubcloud.ist/drive/9yzyzzzzyzo2tzu", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/f99714778b1ccd209f9c1678d488f4c3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125809Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Im.Game.2026.1080p.HDTC.Hindi-Malayalam-Telugu.LiNE.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=51e2b167c62eacb32b4654b9f1b3f8a72a6b84afd911052bd46a3c1bcc4b46c3" }],
+  { name: "720p x264", size: "1.8GB", hubcloud: "https://hubcloud.ist/drive/a9c9k1wjbtvkcwc", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/6bc52d9045838a3246119ca22d522ee0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T101401Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Im.Game.2026.720p.HDTC.Hindi-Malayalam-Telugu.LiNE.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=54c9076425763cfa201a7ce703d5c736d0e52e6a423f94dfb6563d9a872ae5ec" },
+  { name: "1080p x264", size: "3.9GB", hubcloud: "https://hubcloud.ist/drive/9yzyzzzzyzo2tzu", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/f99714778b1ccd209f9c1678d488f4c3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121218Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Im.Game.2026.1080p.HDTC.Hindi-Malayalam-Telugu.LiNE.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=32584ddcc06c0f12dd44e56f9694e57dd195e5276825c5d781abd02ed9a02508" }],
 
 
 
@@ -4064,8 +4062,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/6bc52d9045838a3246119ca22d522ee0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125806Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Im.Game.2026.720p.HDTC.Hindi-Malayalam-Telugu.LiNE.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=a50d96da6ff57fd67b79b8acba92b98d8571b88da79b632a55080a6dc480a9ab",
-    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/f99714778b1ccd209f9c1678d488f4c3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125809Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Im.Game.2026.1080p.HDTC.Hindi-Malayalam-Telugu.LiNE.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=51e2b167c62eacb32b4654b9f1b3f8a72a6b84afd911052bd46a3c1bcc4b46c3"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/6bc52d9045838a3246119ca22d522ee0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T101401Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Im.Game.2026.720p.HDTC.Hindi-Malayalam-Telugu.LiNE.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=54c9076425763cfa201a7ce703d5c736d0e52e6a423f94dfb6563d9a872ae5ec",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/f99714778b1ccd209f9c1678d488f4c3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121218Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Im.Game.2026.1080p.HDTC.Hindi-Malayalam-Telugu.LiNE.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=32584ddcc06c0f12dd44e56f9694e57dd195e5276825c5d781abd02ed9a02508"
 
   }
 
@@ -4087,8 +4085,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "720MB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/e566e16ee9c44e77f84bce2c20126c7c" },
-  { name: "720p x264", size: "1.8GB", hubcloud: "https://hubcloud.ist/drive/znnxcgtgev1e92g", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/bcb0e6d4400ceca8c1a7bbbc29367e7c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125813Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mirzapur-The.Movie.2026.720p.V2-HDTC.Hindi-Telugu.ORGs.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=9fe8a26fb7b5ba648b083a1ef5bcb0a01d95b6da23ed0f005716ab5048808da7" },
-  { name: "1080p x264", size: "4GB", hubcloud: "https://hubcloud.ist/drive/dt1g0j0glpkggad", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/706982bbe274571a887e5a2857c4bc3d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124953Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mirzapur-The.Movie.2026.1080p.V2-HDTC.Hindi-Telugu.ORGs.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=7af42bb9a73784119a5267530e3cc12f9d1f70c44f8966eb17ed72c4a2eacd54" }],
+  { name: "720p x264", size: "1.8GB", hubcloud: "https://hubcloud.ist/drive/znnxcgtgev1e92g", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/bcb0e6d4400ceca8c1a7bbbc29367e7c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T115642Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mirzapur-The.Movie.2026.720p.V2-HDTC.Hindi-Telugu.ORGs.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=f8f367a7a670448cf10f42ea5c0ee9c37e9077b9072401e124d1a7768de58538" },
+  { name: "1080p x264", size: "4GB", hubcloud: "https://hubcloud.ist/drive/dt1g0j0glpkggad", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/706982bbe274571a887e5a2857c4bc3d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T112441Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mirzapur-The.Movie.2026.1080p.V2-HDTC.Hindi-Telugu.ORGs.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=d987304b773c1e0b39dbc7d9a85bea20c3f7b77747457ab982120629ea295a74" }],
 
 
 
@@ -4097,8 +4095,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/bcb0e6d4400ceca8c1a7bbbc29367e7c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125813Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mirzapur-The.Movie.2026.720p.V2-HDTC.Hindi-Telugu.ORGs.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=9fe8a26fb7b5ba648b083a1ef5bcb0a01d95b6da23ed0f005716ab5048808da7",
-    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/706982bbe274571a887e5a2857c4bc3d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124953Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mirzapur-The.Movie.2026.1080p.V2-HDTC.Hindi-Telugu.ORGs.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=7af42bb9a73784119a5267530e3cc12f9d1f70c44f8966eb17ed72c4a2eacd54"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/bcb0e6d4400ceca8c1a7bbbc29367e7c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T115642Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mirzapur-The.Movie.2026.720p.V2-HDTC.Hindi-Telugu.ORGs.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=f8f367a7a670448cf10f42ea5c0ee9c37e9077b9072401e124d1a7768de58538",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/706982bbe274571a887e5a2857c4bc3d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T112441Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mirzapur-The.Movie.2026.1080p.V2-HDTC.Hindi-Telugu.ORGs.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=d987304b773c1e0b39dbc7d9a85bea20c3f7b77747457ab982120629ea295a74"
 
   }
 
@@ -4120,8 +4118,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "540MB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/da85eaae9337b35c42b48b46cdd8a600" },
-  { name: "720p x264", size: "1.4GB", hubcloud: "https://hubcloud.ist/drive/2okyktuqxff6gff", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/ea904bb4835a3889d318ecd404d44c49?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125818Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Unmadham.2026.720p.DS4K.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=f528e9012ab5b459ff3c53781579786410a0fe5815343934bfb5cb657d2f814c" },
-  { name: "1080p x264", size: "3GB", hubcloud: "https://hubcloud.ist/drive/k1yzpuuppxkndr5", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/89c6f9d68ff04e2ffcaa97d01270e575?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125821Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Unmadham.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=7186282b43f639980941813202184fe63b83c0aba94877f9a37dd380640af5b1" }],
+  { name: "720p x264", size: "1.4GB", hubcloud: "https://hubcloud.ist/drive/2okyktuqxff6gff", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/ea904bb4835a3889d318ecd404d44c49?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121224Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Unmadham.2026.720p.DS4K.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=d0c0af2dadf00114927a86f38f7893de614609a62691e2f96236bb312ed27c6d" },
+  { name: "1080p x264", size: "3GB", hubcloud: "https://hubcloud.ist/drive/k1yzpuuppxkndr5", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/89c6f9d68ff04e2ffcaa97d01270e575?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T115253Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Unmadham.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=54168cbc8e3fa81dda071f10f62ec56780966f8db7cb17b7497b87d1ddcc7163" }],
 
 
 
@@ -4130,8 +4128,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/ea904bb4835a3889d318ecd404d44c49?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125818Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Unmadham.2026.720p.DS4K.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=f528e9012ab5b459ff3c53781579786410a0fe5815343934bfb5cb657d2f814c",
-    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/89c6f9d68ff04e2ffcaa97d01270e575?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125821Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Unmadham.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=7186282b43f639980941813202184fe63b83c0aba94877f9a37dd380640af5b1"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/ea904bb4835a3889d318ecd404d44c49?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121224Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Unmadham.2026.720p.DS4K.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=d0c0af2dadf00114927a86f38f7893de614609a62691e2f96236bb312ed27c6d",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/89c6f9d68ff04e2ffcaa97d01270e575?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T115253Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Unmadham.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=54168cbc8e3fa81dda071f10f62ec56780966f8db7cb17b7497b87d1ddcc7163"
 
   }
 
@@ -4153,8 +4151,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "420MB", link: "https://pub-895bb3890c9a4dbb86ac8e02d0b6d925.r2.dev/55b0be8ba380f5c1f82ccb13e8ab9763" },
-  { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/vzydlwrcpcl1mvd", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/51e44053b75ed313fc150b9f7f4e7f92?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125823Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Gandhari.2026.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=6aa816462d8eeb3b5ca9bed515f89d4c594b320f2f918ac97482316b6767a9e4" },
-  { name: "1080p x264", size: "2.3GB", hubcloud: "https://hubcloud.ist/drive/wf1wtegfmeficmm", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/047ffa5a79077b2091ad13abcd0ba439?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125830Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Gandhari.2026.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=bbf3f5af30666684e5afb82f487eb2fe42076fc34da09c40448d497cca499a2d" }],
+  { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/vzydlwrcpcl1mvd", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/51e44053b75ed313fc150b9f7f4e7f92?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121229Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Gandhari.2026.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=8274d51b41946d0d7ecd6c24da7bc0955f4d5835e750cc72af59a20f2b807038" },
+  { name: "1080p x264", size: "2.3GB", hubcloud: "https://hubcloud.ist/drive/wf1wtegfmeficmm", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/047ffa5a79077b2091ad13abcd0ba439?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121232Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Gandhari.2026.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=2c18b72ceca69a29290cc1dd1e5bd0275bdf9c96ad27eab7a898d59958e53f00" }],
 
 
 
@@ -4163,8 +4161,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/51e44053b75ed313fc150b9f7f4e7f92?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125823Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Gandhari.2026.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=6aa816462d8eeb3b5ca9bed515f89d4c594b320f2f918ac97482316b6767a9e4",
-    "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/047ffa5a79077b2091ad13abcd0ba439?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125830Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Gandhari.2026.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=bbf3f5af30666684e5afb82f487eb2fe42076fc34da09c40448d497cca499a2d"
+    "720p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/51e44053b75ed313fc150b9f7f4e7f92?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121229Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Gandhari.2026.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=8274d51b41946d0d7ecd6c24da7bc0955f4d5835e750cc72af59a20f2b807038",
+    "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/047ffa5a79077b2091ad13abcd0ba439?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121232Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Gandhari.2026.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=2c18b72ceca69a29290cc1dd1e5bd0275bdf9c96ad27eab7a898d59958e53f00"
 
   }
 
@@ -4187,8 +4185,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "620MB", link: "https://pub-d36a21ac6d3a4bef8579b40227e2fdf9.r2.dev/863e7215814949d0e51f36a2c1fb5217" },
-  { name: "720p x264", size: "1.5GB", hubcloud: "https://hubcloud.ist/drive/d3afa77y5375ur5", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/3a73a40ac2cf9cc57d132a836bf47df3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125832Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Korean.Kanakaraju.2026.720p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=a3938028eb5bc62a555e4d1debcc3d5c094776365dd63218206f7446ae63e0bb" },
-  { name: "1080p x264", size: "3.4GB", hubcloud: "https://hubcloud.ist/drive/x3r1crslvl00lvw", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/da20ee817d97ac6f93d1db2b205d204b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125835Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Korean.Kanakaraju.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=ecce43cf4792de2e5c2f41b17171254dfac7ee29e65e5c48de345d6bb186f95f" }],
+  { name: "720p x264", size: "1.5GB", hubcloud: "https://hubcloud.ist/drive/d3afa77y5375ur5", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/3a73a40ac2cf9cc57d132a836bf47df3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T111130Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Korean.Kanakaraju.2026.720p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=d9d4c4e0260147eccd54b9dfc1e64ed8165ec6ef786af86f107fb50b1b0c960f" },
+  { name: "1080p x264", size: "3.4GB", hubcloud: "https://hubcloud.ist/drive/x3r1crslvl00lvw", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/da20ee817d97ac6f93d1db2b205d204b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121237Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Korean.Kanakaraju.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=25d1bf1219ef043fcd7132f4aa6686a4c192e633d3ec349660c7cb7e35609fa6" }],
 
 
 
@@ -4197,8 +4195,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/3a73a40ac2cf9cc57d132a836bf47df3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125832Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Korean.Kanakaraju.2026.720p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=a3938028eb5bc62a555e4d1debcc3d5c094776365dd63218206f7446ae63e0bb",
-    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/da20ee817d97ac6f93d1db2b205d204b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125835Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Korean.Kanakaraju.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=ecce43cf4792de2e5c2f41b17171254dfac7ee29e65e5c48de345d6bb186f95f"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/3a73a40ac2cf9cc57d132a836bf47df3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T111130Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Korean.Kanakaraju.2026.720p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=d9d4c4e0260147eccd54b9dfc1e64ed8165ec6ef786af86f107fb50b1b0c960f",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/da20ee817d97ac6f93d1db2b205d204b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121237Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Korean.Kanakaraju.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=25d1bf1219ef043fcd7132f4aa6686a4c192e633d3ec349660c7cb7e35609fa6"
 
   }
 
@@ -4221,9 +4219,9 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "400MB", hubcloud: "https://hubcloud.ist/drive/nn6k6cehoektag1", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/2cef9f524165f233887a05cb926c20be?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125838Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Duja.Rabb.2026.480p.AMZN.WEB-DL.Punjabi.DDP2.0.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=0a909aa9712ca0a5bb1485cfbaaff4749b433d2dbb40cf99cd6aff576642c502" },
-  { name: "720p x264", size: "1.2GB", hubcloud: "https://hubcloud.ist/drive/ne6yyavzzk1wvel", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/1a319fda8fa60da6d8d18275d43bb22f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125841Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Duja.Rabb.2026.720p.AMZN.WEB-DL.Punjabi.DDP5.1.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=3756951da92388979c27be51e325569b564d1e8780082d93d275db42125ac844" },
-  { name: "1080p x264", size: "2.1GB", hubcloud: "https://hubcloud.ist/drive/iki4difcfcixwzt", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/ecf0b78654f26d96fc3b776fe79120ff?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125844Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Duja.Rabb.2026.1080p.AMZN.WEB-DL.Punjabi.DDP5.1.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c97d3ebb84eb902c44309f65b29595d34f8a96a93d972d159048a9081c0ec5a9" }],
+  { name: "480p", size: "400MB", hubcloud: "https://hubcloud.ist/drive/nn6k6cehoektag1", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/2cef9f524165f233887a05cb926c20be?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121240Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Duja.Rabb.2026.480p.AMZN.WEB-DL.Punjabi.DDP2.0.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=5d250a30fd2fa352124687fda07f1ef7293ffe0dac4ff0ea447e2eb7a42f21b2" },
+  { name: "720p x264", size: "1.2GB", hubcloud: "https://hubcloud.ist/drive/ne6yyavzzk1wvel", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/1a319fda8fa60da6d8d18275d43bb22f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121242Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Duja.Rabb.2026.720p.AMZN.WEB-DL.Punjabi.DDP5.1.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=f76ade18f8b49b980fa0b656cf1dbe55ebbce325a2a8156a6a6f8d543a762fb1" },
+  { name: "1080p x264", size: "2.1GB", hubcloud: "https://hubcloud.ist/drive/iki4difcfcixwzt", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/ecf0b78654f26d96fc3b776fe79120ff?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121245Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Duja.Rabb.2026.1080p.AMZN.WEB-DL.Punjabi.DDP5.1.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=1dd6f51829ee1d9b920113809643e241c7fea70e53a1b676b52842e513f381ff" }],
 
 
 
@@ -4233,9 +4231,9 @@ const movies = [
 
   link: {
 
-    "480p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/2cef9f524165f233887a05cb926c20be?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125838Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Duja.Rabb.2026.480p.AMZN.WEB-DL.Punjabi.DDP2.0.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=0a909aa9712ca0a5bb1485cfbaaff4749b433d2dbb40cf99cd6aff576642c502",
-    "720p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/1a319fda8fa60da6d8d18275d43bb22f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125841Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Duja.Rabb.2026.720p.AMZN.WEB-DL.Punjabi.DDP5.1.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=3756951da92388979c27be51e325569b564d1e8780082d93d275db42125ac844",
-    "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/ecf0b78654f26d96fc3b776fe79120ff?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125844Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Duja.Rabb.2026.1080p.AMZN.WEB-DL.Punjabi.DDP5.1.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c97d3ebb84eb902c44309f65b29595d34f8a96a93d972d159048a9081c0ec5a9"
+    "480p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/2cef9f524165f233887a05cb926c20be?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121240Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Duja.Rabb.2026.480p.AMZN.WEB-DL.Punjabi.DDP2.0.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=5d250a30fd2fa352124687fda07f1ef7293ffe0dac4ff0ea447e2eb7a42f21b2",
+    "720p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/1a319fda8fa60da6d8d18275d43bb22f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121242Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Duja.Rabb.2026.720p.AMZN.WEB-DL.Punjabi.DDP5.1.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=f76ade18f8b49b980fa0b656cf1dbe55ebbce325a2a8156a6a6f8d543a762fb1",
+    "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/ecf0b78654f26d96fc3b776fe79120ff?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121245Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Duja.Rabb.2026.1080p.AMZN.WEB-DL.Punjabi.DDP5.1.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=1dd6f51829ee1d9b920113809643e241c7fea70e53a1b676b52842e513f381ff"
 
   }
 
@@ -4257,8 +4255,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "520MB", link: "https://pub-895bb3890c9a4dbb86ac8e02d0b6d925.r2.dev/8bd344059fd82ed21d6f24105b5b4b94" },
-  { name: "720p x264", size: "1.3GB", hubcloud: "https://hubcloud.ist/drive/nlyu9pgp415ih4u", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/c0878490cfc20c9ae5e666ed593e6dd3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125847Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Star.Wars-The.Mandalorian.and.Grogu.2026.iMAX.720p.BluRay.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=4bbcf33b652d7291aad550cccc5fb19f97e14eb4599947362938f50450bb40f9" },
-  { name: "1080p x264", size: "2.9GB", hubcloud: "https://hubcloud.ist/drive/fofwkktyfrlktkl", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/179fa0b78e33bbaeebb331f9a607363a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125849Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Star.Wars-The.Mandalorian.and.Grogu.2026.iMAX.1080p.BluRay.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=d4e040cdad7e3cf418e179bf932b8d17bb46b6e231d4f312f560907ce5b96571" }],
+  { name: "720p x264", size: "1.3GB", hubcloud: "https://hubcloud.ist/drive/nlyu9pgp415ih4u", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/c0878490cfc20c9ae5e666ed593e6dd3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121248Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Star.Wars-The.Mandalorian.and.Grogu.2026.iMAX.720p.BluRay.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=317c04d7d8708077a93612509cd482e9669033f183624644facfb4af1ab6dde1" },
+  { name: "1080p x264", size: "2.9GB", hubcloud: "https://hubcloud.ist/drive/fofwkktyfrlktkl", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/179fa0b78e33bbaeebb331f9a607363a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121251Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Star.Wars-The.Mandalorian.and.Grogu.2026.iMAX.1080p.BluRay.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=e13fb0483fc76310528577b8c792f2991de66be8fd8de564796b9d230d1fb5fa" }],
 
 
 
@@ -4267,8 +4265,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/c0878490cfc20c9ae5e666ed593e6dd3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125847Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Star.Wars-The.Mandalorian.and.Grogu.2026.iMAX.720p.BluRay.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=4bbcf33b652d7291aad550cccc5fb19f97e14eb4599947362938f50450bb40f9",
-    "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/179fa0b78e33bbaeebb331f9a607363a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125849Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Star.Wars-The.Mandalorian.and.Grogu.2026.iMAX.1080p.BluRay.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=d4e040cdad7e3cf418e179bf932b8d17bb46b6e231d4f312f560907ce5b96571"
+    "720p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/c0878490cfc20c9ae5e666ed593e6dd3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121248Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Star.Wars-The.Mandalorian.and.Grogu.2026.iMAX.720p.BluRay.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=317c04d7d8708077a93612509cd482e9669033f183624644facfb4af1ab6dde1",
+    "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/179fa0b78e33bbaeebb331f9a607363a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121251Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Star.Wars-The.Mandalorian.and.Grogu.2026.iMAX.1080p.BluRay.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=e13fb0483fc76310528577b8c792f2991de66be8fd8de564796b9d230d1fb5fa"
 
   }
 
@@ -4290,8 +4288,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "360MB", link: "https://pub-895bb3890c9a4dbb86ac8e02d0b6d925.r2.dev/9d12aa9fa03aa08802439a3769fe5957" },
-  { name: "720p x264", size: "900MB", hubcloud: "https://hubcloud.ist/drive/1umdpnssvyrmjmp", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/978671f5d29adbdd3feeab2cce42aa77?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125852Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Runner.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=047e5bc845cf88d4adec14fcbb07430ae413874883a9cee360c38ce4f6a97fc1" },
-  { name: "1080p x264", size: "1.8GB", hubcloud: "https://hubcloud.ist/drive/bolpo1qraaam1ew", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/7fe0778778a3896ed34a55cb5ce9b5e7?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125856Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Runner.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=ca40fd577156c140f494ab3fc1639529a3e7f68284023242c57499c18d228399" }],
+  { name: "720p x264", size: "900MB", hubcloud: "https://hubcloud.ist/drive/1umdpnssvyrmjmp", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/978671f5d29adbdd3feeab2cce42aa77?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121254Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Runner.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=ff5349e87df391ed78ced105c4149b84043651d8e177894f6f57fd678c571393" },
+  { name: "1080p x264", size: "1.8GB", hubcloud: "https://hubcloud.ist/drive/bolpo1qraaam1ew", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/7fe0778778a3896ed34a55cb5ce9b5e7?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T113811Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Runner.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=5fb81e7bf2f5733350e252b153f4cd9c343bf057efa40a391bcad3492723881d" }],
 
 
 
@@ -4300,8 +4298,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/978671f5d29adbdd3feeab2cce42aa77?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125852Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Runner.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=047e5bc845cf88d4adec14fcbb07430ae413874883a9cee360c38ce4f6a97fc1",
-    "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/7fe0778778a3896ed34a55cb5ce9b5e7?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125856Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Runner.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=ca40fd577156c140f494ab3fc1639529a3e7f68284023242c57499c18d228399"
+    "720p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/978671f5d29adbdd3feeab2cce42aa77?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121254Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Runner.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=ff5349e87df391ed78ced105c4149b84043651d8e177894f6f57fd678c571393",
+    "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/7fe0778778a3896ed34a55cb5ce9b5e7?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T113811Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Runner.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=5fb81e7bf2f5733350e252b153f4cd9c343bf057efa40a391bcad3492723881d"
 
   }
 
@@ -4322,9 +4320,9 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "350MB", hubcloud: "https://hubcloud.ist/drive/9wn9wwdw8yyot0v", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/6bb37585a0139d6aeb32d8c3c1c70bf5?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125859Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22I.Want.Your.Sex.2026.480p.English.WEB-DL.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=3934d463ce617d40040095c3b7ea52728077230d2edab61deb4da64529e792e2" },
-  { name: "720p x264", size: "900MB", hubcloud: "https://hubcloud.ist/drive/mm9wwroqrqv4wml", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/0a06dc2eea6552b7a5c44d2c8f58c3f4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125902Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22I.Want.Your.Sex.2026.720p.English.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=a178e0e90501fe2587037b1eff179a6cf49b2cb6e556e8a288a63c65de265073" },
-  { name: "1080p x264", size: "1.8GB", hubcloud: "https://hubcloud.ist/drive/jmlbffpvx18vfaj", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/d39a1402827135f374fc76dcab03a0a7?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125904Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22I.Want.Your.Sex.2026.1080p.English.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=8fc3600ee96aa97fc3317fb3eca67a8cc0996c8886043bc495f82fba6dc0710c" }],
+  { name: "480p", size: "350MB", hubcloud: "https://hubcloud.ist/drive/9wn9wwdw8yyot0v", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/6bb37585a0139d6aeb32d8c3c1c70bf5?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121259Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22I.Want.Your.Sex.2026.480p.English.WEB-DL.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=ca949924c8befe4050fb7c8285ce677008f376393b80c97aa2da10f080d6b9b4" },
+  { name: "720p x264", size: "900MB", hubcloud: "https://hubcloud.ist/drive/mm9wwroqrqv4wml", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/0a06dc2eea6552b7a5c44d2c8f58c3f4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T111847Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22I.Want.Your.Sex.2026.720p.English.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=1e9964b41ba5890d26da8eb062945977368c8c5d20070b6af2c8b2bb3af79f19" },
+  { name: "1080p x264", size: "1.8GB", hubcloud: "https://hubcloud.ist/drive/jmlbffpvx18vfaj", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/d39a1402827135f374fc76dcab03a0a7?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120041Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22I.Want.Your.Sex.2026.1080p.English.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=715fe84d1319f813ff923826b6827b31e87ff2c6fe7e5137221e63059d87baee" }],
 
 
 
@@ -4334,9 +4332,9 @@ const movies = [
 
   link: {
 
-    "480p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/6bb37585a0139d6aeb32d8c3c1c70bf5?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125859Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22I.Want.Your.Sex.2026.480p.English.WEB-DL.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=3934d463ce617d40040095c3b7ea52728077230d2edab61deb4da64529e792e2",
-    "720p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/0a06dc2eea6552b7a5c44d2c8f58c3f4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125902Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22I.Want.Your.Sex.2026.720p.English.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=a178e0e90501fe2587037b1eff179a6cf49b2cb6e556e8a288a63c65de265073",
-    "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/d39a1402827135f374fc76dcab03a0a7?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125904Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22I.Want.Your.Sex.2026.1080p.English.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=8fc3600ee96aa97fc3317fb3eca67a8cc0996c8886043bc495f82fba6dc0710c"
+    "480p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/6bb37585a0139d6aeb32d8c3c1c70bf5?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121259Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22I.Want.Your.Sex.2026.480p.English.WEB-DL.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=ca949924c8befe4050fb7c8285ce677008f376393b80c97aa2da10f080d6b9b4",
+    "720p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/0a06dc2eea6552b7a5c44d2c8f58c3f4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T111847Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22I.Want.Your.Sex.2026.720p.English.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=1e9964b41ba5890d26da8eb062945977368c8c5d20070b6af2c8b2bb3af79f19",
+    "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/d39a1402827135f374fc76dcab03a0a7?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120041Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22I.Want.Your.Sex.2026.1080p.English.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=715fe84d1319f813ff923826b6827b31e87ff2c6fe7e5137221e63059d87baee"
 
   }
 
@@ -4358,9 +4356,9 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "460MB", hubcloud: "https://hubcloud.ist/drive/k1iy3rf5eks1oid", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/8ee2dd1962ddb7a976c8a30cd509fa9c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125907Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Badland.2019.480p.BluRay.Hindi-English.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=a3e303f2280031c2c42104bb074ce03a8d24852742c5f62382972a49013acbf6" },
-  { name: "720p x264", size: "1.1GB", hubcloud: "https://hubcloud.ist/drive/9pxsvn1bxb7nx1b", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/ace0f475fe9a6e787e40d8183ac19b66?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125909Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Badland.2019.720p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=25ce654eab70d22fdc5b7dd4db6a13739d40c0178858cbc0933a270cdc6ec3f5" },
-  { name: "1080p x264", size: "2.4GB", hubcloud: "https://hubcloud.ist/drive/h20zmi094cefve4", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/7d7650e2fe6a5b0207020bae6dd2607e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125912Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Badland.2019.1080p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=d74404961447e9161f372afcfdc8674f3e24bb82ed6587b4a0734f59ac700fe5" }],
+  { name: "480p", size: "460MB", hubcloud: "https://hubcloud.ist/drive/k1iy3rf5eks1oid", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/8ee2dd1962ddb7a976c8a30cd509fa9c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121306Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Badland.2019.480p.BluRay.Hindi-English.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=1f93db50ee7cefb38ee183c4fe7a01e7e77e59dae75997f1ee33583aee965e04" },
+  { name: "720p x264", size: "1.1GB", hubcloud: "https://hubcloud.ist/drive/9pxsvn1bxb7nx1b", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/ace0f475fe9a6e787e40d8183ac19b66?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121308Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Badland.2019.720p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=a89d9ef5494837bbd73858b51bca6cb6a6c1c7138e8c38debd1346b7bb6048c0" },
+  { name: "1080p x264", size: "2.4GB", hubcloud: "https://hubcloud.ist/drive/h20zmi094cefve4", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/7d7650e2fe6a5b0207020bae6dd2607e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121311Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Badland.2019.1080p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=7fb134dc6628d8b812b8694f05fe7a61b0cd5aa47ce0cc548ef5f83851491660" }],
 
 
 
@@ -4370,9 +4368,9 @@ const movies = [
 
   link: {
 
-    "480p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/8ee2dd1962ddb7a976c8a30cd509fa9c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125907Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Badland.2019.480p.BluRay.Hindi-English.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=a3e303f2280031c2c42104bb074ce03a8d24852742c5f62382972a49013acbf6",
-    "720p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/ace0f475fe9a6e787e40d8183ac19b66?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125909Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Badland.2019.720p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=25ce654eab70d22fdc5b7dd4db6a13739d40c0178858cbc0933a270cdc6ec3f5",
-    "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/7d7650e2fe6a5b0207020bae6dd2607e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125912Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Badland.2019.1080p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=d74404961447e9161f372afcfdc8674f3e24bb82ed6587b4a0734f59ac700fe5"
+    "480p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/8ee2dd1962ddb7a976c8a30cd509fa9c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121306Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Badland.2019.480p.BluRay.Hindi-English.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=1f93db50ee7cefb38ee183c4fe7a01e7e77e59dae75997f1ee33583aee965e04",
+    "720p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/ace0f475fe9a6e787e40d8183ac19b66?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121308Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Badland.2019.720p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=a89d9ef5494837bbd73858b51bca6cb6a6c1c7138e8c38debd1346b7bb6048c0",
+    "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/7d7650e2fe6a5b0207020bae6dd2607e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121311Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Badland.2019.1080p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=7fb134dc6628d8b812b8694f05fe7a61b0cd5aa47ce0cc548ef5f83851491660"
 
   }
 
@@ -4394,9 +4392,9 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "370MB", hubcloud: "https://hubcloud.ist/drive/vtz1b0qbl1zqv44", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/af864bf79e02bd0dbb35195699000387?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125915Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Orphans.2025.480p.WEB-DL.Hindi-French.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=75fc7bb0d91727ea570a21e6e6e88df2e022ba11c604da07150fdca63ee893e9" },
-  { name: "720p x264", size: "930MB", hubcloud: "https://hubcloud.ist/drive/zquvlewnuqcxslo", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/de2d049e9dc99a3421ad4c857cbd148e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125918Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Orphans.2025.720p.WEB-DL.Hindi.2.0-French.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=e04b9960d064d4a401968ec4cdc1d48432545ec73557cbb931cfa792ef50191c" },
-  { name: "1080p x264", size: "1.9GB", hubcloud: "https://hubcloud.ist/drive/sasjlyfxqggghgh", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/8fefb0f37799ae89f35a18618060c87a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125921Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Orphans.2025.1080p.WEB-DL.Hindi.2.0-French.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=1a5537fcefc2d2287f2eb2d3d60b228ff2528e979c63bfc9589444e85d0ed056" }],
+  { name: "480p", size: "370MB", hubcloud: "https://hubcloud.ist/drive/vtz1b0qbl1zqv44", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/af864bf79e02bd0dbb35195699000387?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121313Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Orphans.2025.480p.WEB-DL.Hindi-French.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=f51ada6c754c69056599943abe867d563ec7ac542064127ae08fc1716717dd94" },
+  { name: "720p x264", size: "930MB", hubcloud: "https://hubcloud.ist/drive/zquvlewnuqcxslo", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/de2d049e9dc99a3421ad4c857cbd148e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121316Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Orphans.2025.720p.WEB-DL.Hindi.2.0-French.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=cfdfbba1dc404d577c61903736d1dcdb39d28b87382e85ace85165db50d179c3" },
+  { name: "1080p x264", size: "1.9GB", hubcloud: "https://hubcloud.ist/drive/sasjlyfxqggghgh", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/8fefb0f37799ae89f35a18618060c87a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121318Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Orphans.2025.1080p.WEB-DL.Hindi.2.0-French.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=3c37996bfc7b8945e1e235b7076b4b09b2ecd6be015df55b664f57617a0a7d6f" }],
 
 
 
@@ -4405,9 +4403,9 @@ const movies = [
 
   link: {
 
-    "480p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/af864bf79e02bd0dbb35195699000387?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125915Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Orphans.2025.480p.WEB-DL.Hindi-French.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=75fc7bb0d91727ea570a21e6e6e88df2e022ba11c604da07150fdca63ee893e9",
-    "720p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/de2d049e9dc99a3421ad4c857cbd148e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125918Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Orphans.2025.720p.WEB-DL.Hindi.2.0-French.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=e04b9960d064d4a401968ec4cdc1d48432545ec73557cbb931cfa792ef50191c",
-    "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/8fefb0f37799ae89f35a18618060c87a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125921Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Orphans.2025.1080p.WEB-DL.Hindi.2.0-French.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=1a5537fcefc2d2287f2eb2d3d60b228ff2528e979c63bfc9589444e85d0ed056"
+    "480p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/af864bf79e02bd0dbb35195699000387?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121313Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Orphans.2025.480p.WEB-DL.Hindi-French.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=f51ada6c754c69056599943abe867d563ec7ac542064127ae08fc1716717dd94",
+    "720p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/de2d049e9dc99a3421ad4c857cbd148e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121316Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Orphans.2025.720p.WEB-DL.Hindi.2.0-French.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=cfdfbba1dc404d577c61903736d1dcdb39d28b87382e85ace85165db50d179c3",
+    "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/8fefb0f37799ae89f35a18618060c87a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121318Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Orphans.2025.1080p.WEB-DL.Hindi.2.0-French.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=3c37996bfc7b8945e1e235b7076b4b09b2ecd6be015df55b664f57617a0a7d6f"
 
   }
 
@@ -4429,8 +4427,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "450MB", link: "https://pub-895bb3890c9a4dbb86ac8e02d0b6d925.r2.dev/ac5a1a0b101c6d1a3d9b608e9a066b88" },
-  { name: "720p x264", size: "1.1GB", hubcloud: "https://hubcloud.ist/drive/uteiuqeevuwu5uw", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/064a053e9f01f2a5ca1ceaff137ca13d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T111910Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Raakaasa.2026.720p.DS4K.WEB-DL.Hindi.HQ-Studio.Dub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=61133181612a2b30d9d9d8f98798d1ef8d094ad5c9e96a2027568f7d335ab278" },
-  { name: "1080p x264", size: "2.6GB", hubcloud: "https://hubcloud.ist/drive/wfz3gg7py6r3xwx", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/b1bfbea3625c35e594239480de7f619f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T121717Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Raakaasa.2026.1080p.DS4K.WEB-DL.Hindi.HQ-Studio.Dub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=0fe9180272831af31da6dcc1429e4aa203ffec1ef952326462dc1d3b18b84623" }],
+  { name: "720p x264", size: "1.1GB", hubcloud: "https://hubcloud.ist/drive/uteiuqeevuwu5uw", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/064a053e9f01f2a5ca1ceaff137ca13d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121321Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Raakaasa.2026.720p.DS4K.WEB-DL.Hindi.HQ-Studio.Dub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=dbca88384385a738261a432e86d1eedbd2e92724aafe156b968a345d233cc46a" },
+  { name: "1080p x264", size: "2.6GB", hubcloud: "https://hubcloud.ist/drive/wfz3gg7py6r3xwx", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/b1bfbea3625c35e594239480de7f619f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T114351Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Raakaasa.2026.1080p.DS4K.WEB-DL.Hindi.HQ-Studio.Dub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=85031dd09925d70100601329c5edb3ab3f6ac3bb82679a6cf1f6fc221b827254" }],
 
 
 
@@ -4439,8 +4437,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/064a053e9f01f2a5ca1ceaff137ca13d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T111910Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Raakaasa.2026.720p.DS4K.WEB-DL.Hindi.HQ-Studio.Dub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=61133181612a2b30d9d9d8f98798d1ef8d094ad5c9e96a2027568f7d335ab278",
-    "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/b1bfbea3625c35e594239480de7f619f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T121717Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Raakaasa.2026.1080p.DS4K.WEB-DL.Hindi.HQ-Studio.Dub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=0fe9180272831af31da6dcc1429e4aa203ffec1ef952326462dc1d3b18b84623"
+    "720p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/064a053e9f01f2a5ca1ceaff137ca13d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121321Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Raakaasa.2026.720p.DS4K.WEB-DL.Hindi.HQ-Studio.Dub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=dbca88384385a738261a432e86d1eedbd2e92724aafe156b968a345d233cc46a",
+    "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/b1bfbea3625c35e594239480de7f619f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T114351Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Raakaasa.2026.1080p.DS4K.WEB-DL.Hindi.HQ-Studio.Dub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=85031dd09925d70100601329c5edb3ab3f6ac3bb82679a6cf1f6fc221b827254"
 
   }
 
@@ -4461,9 +4459,9 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "470MB", hubcloud: "https://hubcloud.ist/drive/1fu1bjg1jfuztdb", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/68ea719154c0045d1fe505685bf3d34f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125928Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Newtons.3rd.Law.2026.480p.WEB-DL.Hindi.Telugu.2.0.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=73999e15d591e1e7b5a3d891333aaebae21908e6392911971bb7786113ef441d" },
-  { name: "720p x264", size: "1.3GB", hubcloud: "https://hubcloud.ist/drive/anacqnm1nxacbch", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/715d541299f0087b4f9e3c5a2f857cff?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T114738Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Newtons.3rd.Law.2026.720p.WEB-DL.Hindi.Telugu.5.1.ESub.x264-HDHub4u.Ms..mkv%22&X-Amz-Signature=148b9b370e1f52b5e9e37dea83fc2ffea837de027b3a91ad2cc9812d8f1886f0" },
-  { name: "1080p x264", size: "2.8GB", hubcloud: "https://hubcloud.ist/drive/p818bqj810ibvsq", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/2f58994033d476f35800915a73b2e2e6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T111437Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Newtons.3rd.Law.2026.1080p.WEB-DL.Hindi.Telugu.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=8e9bf759a066fc46764a8022099350660f9da2c7c0bc4cff1a6f9e6fc85b7f31" }],
+  { name: "480p", size: "470MB", hubcloud: "https://hubcloud.ist/drive/1fu1bjg1jfuztdb", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/68ea719154c0045d1fe505685bf3d34f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T104051Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Newtons.3rd.Law.2026.480p.WEB-DL.Hindi.Telugu.2.0.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c0ed27f1f319ac8d704c70a1cd3898d48a201a811b5f63efdf63fe9192ed7d67" },
+  { name: "720p x264", size: "1.3GB", hubcloud: "https://hubcloud.ist/drive/anacqnm1nxacbch", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/715d541299f0087b4f9e3c5a2f857cff?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121328Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Newtons.3rd.Law.2026.720p.WEB-DL.Hindi.Telugu.5.1.ESub.x264-HDHub4u.Ms..mkv%22&X-Amz-Signature=4b75033c80956e259a51bbd63dfe63ab5c4e2c91909ea1b2afd5b377605a74d5" },
+  { name: "1080p x264", size: "2.8GB", hubcloud: "https://hubcloud.ist/drive/p818bqj810ibvsq", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/2f58994033d476f35800915a73b2e2e6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121331Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Newtons.3rd.Law.2026.1080p.WEB-DL.Hindi.Telugu.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=2c4be4a1f925cd836f4d28e66075c7c8642b3e09e43a497cffde4acbbc801496" }],
 
 
 
@@ -4473,9 +4471,9 @@ const movies = [
 
   link: {
 
-    "480p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/68ea719154c0045d1fe505685bf3d34f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125928Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Newtons.3rd.Law.2026.480p.WEB-DL.Hindi.Telugu.2.0.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=73999e15d591e1e7b5a3d891333aaebae21908e6392911971bb7786113ef441d",
-    "720p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/715d541299f0087b4f9e3c5a2f857cff?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T114738Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Newtons.3rd.Law.2026.720p.WEB-DL.Hindi.Telugu.5.1.ESub.x264-HDHub4u.Ms..mkv%22&X-Amz-Signature=148b9b370e1f52b5e9e37dea83fc2ffea837de027b3a91ad2cc9812d8f1886f0",
-    "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/2f58994033d476f35800915a73b2e2e6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T111437Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Newtons.3rd.Law.2026.1080p.WEB-DL.Hindi.Telugu.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=8e9bf759a066fc46764a8022099350660f9da2c7c0bc4cff1a6f9e6fc85b7f31"
+    "480p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/68ea719154c0045d1fe505685bf3d34f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T104051Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Newtons.3rd.Law.2026.480p.WEB-DL.Hindi.Telugu.2.0.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c0ed27f1f319ac8d704c70a1cd3898d48a201a811b5f63efdf63fe9192ed7d67",
+    "720p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/715d541299f0087b4f9e3c5a2f857cff?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121328Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Newtons.3rd.Law.2026.720p.WEB-DL.Hindi.Telugu.5.1.ESub.x264-HDHub4u.Ms..mkv%22&X-Amz-Signature=4b75033c80956e259a51bbd63dfe63ab5c4e2c91909ea1b2afd5b377605a74d5",
+    "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/2f58994033d476f35800915a73b2e2e6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121331Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Newtons.3rd.Law.2026.1080p.WEB-DL.Hindi.Telugu.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=2c4be4a1f925cd836f4d28e66075c7c8642b3e09e43a497cffde4acbbc801496"
 
   }
 
@@ -4497,8 +4495,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "650MB", link: "https://pub-895bb3890c9a4dbb86ac8e02d0b6d925.r2.dev/cabc8c882ff7f96de09b5a5f05208b79" },
-  { name: "720p x264", size: "1.6GB", hubcloud: "https://hubcloud.ist/drive/6phaxb5ipyaa6bq", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/17b651b357fa946e2ca05756b22adb81?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T110953Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Nagabandham.2026.720p.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=4e27f05cdbf8f4df0c8549b7854b8c17511611ecbfe62d30498de06f3e76018b" },
-  { name: "1080p x264", size: "3.6GB", hubcloud: "https://hubcloud.ist/drive/ix9osx31owizggt", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/23422e68b0ad5576d60a80dce650e3a2?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125937Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Nagabandham.2026.1080p.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=80dd9843de07e61ad8f90b0afee6461b19f19b03f6bbf7ff6085ba2eef397862" }],
+  { name: "720p x264", size: "1.6GB", hubcloud: "https://hubcloud.ist/drive/6phaxb5ipyaa6bq", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/17b651b357fa946e2ca05756b22adb81?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T105223Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Nagabandham.2026.720p.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=ee54b9dd73beab61764021988a3187acf6e57000cb1e789661d08bc644d18758" },
+  { name: "1080p x264", size: "3.6GB", hubcloud: "https://hubcloud.ist/drive/ix9osx31owizggt", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/23422e68b0ad5576d60a80dce650e3a2?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121336Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Nagabandham.2026.1080p.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=f08ec0af1e462f6876d278cdaa5102cc2cd43043bb76d21e17000dca3c897e97" }],
 
 
 
@@ -4507,8 +4505,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/17b651b357fa946e2ca05756b22adb81?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T110953Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Nagabandham.2026.720p.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=4e27f05cdbf8f4df0c8549b7854b8c17511611ecbfe62d30498de06f3e76018b",
-    "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/23422e68b0ad5576d60a80dce650e3a2?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125937Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Nagabandham.2026.1080p.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=80dd9843de07e61ad8f90b0afee6461b19f19b03f6bbf7ff6085ba2eef397862"
+    "720p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/17b651b357fa946e2ca05756b22adb81?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T105223Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Nagabandham.2026.720p.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=ee54b9dd73beab61764021988a3187acf6e57000cb1e789661d08bc644d18758",
+    "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/23422e68b0ad5576d60a80dce650e3a2?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121336Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Nagabandham.2026.1080p.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=f08ec0af1e462f6876d278cdaa5102cc2cd43043bb76d21e17000dca3c897e97"
 
   }
 
@@ -4530,8 +4528,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "440MB", link: "https://pub-8580ec4b10224bb1865044c179bdfc7e.r2.dev/886aa05ea5693bf7f98023e7055e43aa" },
-  { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/3xxd5qdhqf3ldya", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/d672f9ba4bd20690c0e47a8e2d9011b7?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125940Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Whisper.Man.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c0a8968470eafa861ad12c60ba81544bc9fcf1d68bf29f78e0881d1162259363" },
-  { name: "1080p x264", size: "2.4GB", hubcloud: "https://hubcloud.ist/drive/il5uqaoa1doaufx", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/c1a02562f73f3da7cd611817628b5f77?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125943Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Whisper.Man.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=cb1c569a76938c8427b7720ac92d5754da7b8f2cd12f518229f52a973721b137" }],
+  { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/3xxd5qdhqf3ldya", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/d672f9ba4bd20690c0e47a8e2d9011b7?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121339Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Whisper.Man.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=2549bed0f34f8af9a368528b06dbdde0c8833d721a06cc9e0cbc08073ec499c7" },
+  { name: "1080p x264", size: "2.4GB", hubcloud: "https://hubcloud.ist/drive/il5uqaoa1doaufx", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/c1a02562f73f3da7cd611817628b5f77?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120557Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Whisper.Man.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=b6d8d2298d3f4c0ad0992d0a98f7caf4708dc03dbfa2145c1f71b6ffefbc4fbe" }],
 
 
 
@@ -4540,8 +4538,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/d672f9ba4bd20690c0e47a8e2d9011b7?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125940Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Whisper.Man.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c0a8968470eafa861ad12c60ba81544bc9fcf1d68bf29f78e0881d1162259363",
-    "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/c1a02562f73f3da7cd611817628b5f77?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125943Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Whisper.Man.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=cb1c569a76938c8427b7720ac92d5754da7b8f2cd12f518229f52a973721b137"
+    "720p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/d672f9ba4bd20690c0e47a8e2d9011b7?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121339Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Whisper.Man.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=2549bed0f34f8af9a368528b06dbdde0c8833d721a06cc9e0cbc08073ec499c7",
+    "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/c1a02562f73f3da7cd611817628b5f77?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120557Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Whisper.Man.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=b6d8d2298d3f4c0ad0992d0a98f7caf4708dc03dbfa2145c1f71b6ffefbc4fbe"
 
   }
 
@@ -4563,8 +4561,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "460MB", link: "https://pub-8580ec4b10224bb1865044c179bdfc7e.r2.dev/06571baf26b36fbedff181466782ad39" },
-  { name: "720p x264", size: "1.1GB", hubcloud: "https://hubcloud.ist/drive/eedfdpfkyef11kd", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/b6f825cabe00f38cc00e0f18c7b8ef02?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T113407Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Babita.Singh.Reporting.2026.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=7e73f4d360d79a7c3a0b4389ab09d87d6bc1e49ac784af94f8ebb5e4f1cd50ce" },
-  { name: "1080p x264", size: "2.6GB", hubcloud: "https://hubcloud.ist/drive/xjrbhaxcqyijbck", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/7611866664e48975f1849e803e674b35?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T112101Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Babita.Singh.Reporting.2026.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=be50d1ad613f4229064dbab6704870fd4d5fcf2f98142d76b4f9d869f8337e56" }],
+  { name: "720p x264", size: "1.1GB", hubcloud: "https://hubcloud.ist/drive/eedfdpfkyef11kd", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/b6f825cabe00f38cc00e0f18c7b8ef02?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T113744Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Babita.Singh.Reporting.2026.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=0c466e824cd73ce60c37c8d50ef5d8426f35a09e955db52cb049e5f566ac9fc5" },
+  { name: "1080p x264", size: "2.6GB", hubcloud: "https://hubcloud.ist/drive/xjrbhaxcqyijbck", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/7611866664e48975f1849e803e674b35?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T111421Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Babita.Singh.Reporting.2026.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=eace21b7e67ecdac50d861ca7ca33a6a1a953cb221a9da6df493fcd56c12253b" }],
 
 
 
@@ -4573,8 +4571,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/b6f825cabe00f38cc00e0f18c7b8ef02?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T113407Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Babita.Singh.Reporting.2026.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=7e73f4d360d79a7c3a0b4389ab09d87d6bc1e49ac784af94f8ebb5e4f1cd50ce",
-    "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/7611866664e48975f1849e803e674b35?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T112101Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Babita.Singh.Reporting.2026.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=be50d1ad613f4229064dbab6704870fd4d5fcf2f98142d76b4f9d869f8337e56"
+    "720p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/b6f825cabe00f38cc00e0f18c7b8ef02?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T113744Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Babita.Singh.Reporting.2026.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=0c466e824cd73ce60c37c8d50ef5d8426f35a09e955db52cb049e5f566ac9fc5",
+    "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/7611866664e48975f1849e803e674b35?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T111421Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Babita.Singh.Reporting.2026.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=eace21b7e67ecdac50d861ca7ca33a6a1a953cb221a9da6df493fcd56c12253b"
 
   }
 
@@ -4595,7 +4593,7 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "100MB", link: "https://pub-8580ec4b10224bb1865044c179bdfc7e.r2.dev/e0a73df64f2fe9588409a792819d23b3" },
-  { name: "1080p x264", size: "570MB", hubcloud: "https://hubcloud.ist/drive/ged1tdhgwlqg1zg", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/9f374f11232be516978f3c58b397f3b6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125950Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Grand.Theft.Auto.VI.An.Extended.Look.2026.1080p.English.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=4f6de6083ac96f2d739d9ddb86e725409d1af20f27379b9552921c283dc1c4d4" }],
+  { name: "1080p x264", size: "570MB", hubcloud: "https://hubcloud.ist/drive/ged1tdhgwlqg1zg", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/9f374f11232be516978f3c58b397f3b6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121348Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Grand.Theft.Auto.VI.An.Extended.Look.2026.1080p.English.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=17f6b9fee905f06cdc67e14d0df08439e4a077950984c89028c7a7d739f4b7ed" }],
 
 
 
@@ -4604,7 +4602,7 @@ const movies = [
 
   link: {
 
-    "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/9f374f11232be516978f3c58b397f3b6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125950Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Grand.Theft.Auto.VI.An.Extended.Look.2026.1080p.English.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=4f6de6083ac96f2d739d9ddb86e725409d1af20f27379b9552921c283dc1c4d4"
+    "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/9f374f11232be516978f3c58b397f3b6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121348Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Grand.Theft.Auto.VI.An.Extended.Look.2026.1080p.English.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=17f6b9fee905f06cdc67e14d0df08439e4a077950984c89028c7a7d739f4b7ed"
 
   }
 
@@ -4627,8 +4625,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "500MB", link: "https://pub-8580ec4b10224bb1865044c179bdfc7e.r2.dev/2a473a1e0c5522c7955c2f35e4902b2a" },
-  { name: "720p x264", size: "1.2GB", hubcloud: "https://hubcloud.ist/drive/ln1uqdaqe7nqaqw", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/fb49104c8c3d74aac028cef8740de328?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T123840Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Alpha.2026.720p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=935e4e61bc84f7f42747453d1d45fe28eab50a6969e6dace6ff8996c8948e03e" },
-  { name: "1080p x264", size: "2.8GB", hubcloud: "https://hubcloud.ist/drive/di1a11xcjukxyi2", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/46f61c946a4310368aa5eea7278fd86a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T121600Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Alpha.2026.1080p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=3ed692e1ea74847d9c8fbe655983a7f98fbc5d3e96f91c397f02460a97b3dea7" }],
+  { name: "720p x264", size: "1.2GB", hubcloud: "https://hubcloud.ist/drive/ln1uqdaqe7nqaqw", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/fb49104c8c3d74aac028cef8740de328?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T111430Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Alpha.2026.720p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=54291633fa4f0e375ea9c72a0b72c65b5ee1c62efdb62ad790b9cf58a20e3b31" },
+  { name: "1080p x264", size: "2.8GB", hubcloud: "https://hubcloud.ist/drive/di1a11xcjukxyi2", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/46f61c946a4310368aa5eea7278fd86a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120836Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Alpha.2026.1080p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=37f294b0d175f7fc1912e305736d1dfe0b0484fd7e594cfa79bcd4d736e71a79" }],
 
 
 
@@ -4637,8 +4635,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/fb49104c8c3d74aac028cef8740de328?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T123840Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Alpha.2026.720p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=935e4e61bc84f7f42747453d1d45fe28eab50a6969e6dace6ff8996c8948e03e",
-    "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/46f61c946a4310368aa5eea7278fd86a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T121600Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Alpha.2026.1080p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=3ed692e1ea74847d9c8fbe655983a7f98fbc5d3e96f91c397f02460a97b3dea7"
+    "720p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/fb49104c8c3d74aac028cef8740de328?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T111430Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Alpha.2026.720p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=54291633fa4f0e375ea9c72a0b72c65b5ee1c62efdb62ad790b9cf58a20e3b31",
+    "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/46f61c946a4310368aa5eea7278fd86a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120836Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Alpha.2026.1080p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=37f294b0d175f7fc1912e305736d1dfe0b0484fd7e594cfa79bcd4d736e71a79"
 
   }
 
@@ -4660,8 +4658,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "470MB", link: "https://pub-8580ec4b10224bb1865044c179bdfc7e.r2.dev/e18f4c001c2dad5d042314d094427e59" },
-  { name: "720p x264", size: "1.2GB", hubcloud: "https://hubcloud.ist/drive/nvn32ih1ak58z5h", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/465b6882b8ab56a533dffbd14a81c982?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T113942Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Bandar.2026.720p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=1eca23746b692a426542a18272e65c92bf9dd9e7ec2c304b010cc4c31435514a" },
-  { name: "1080p x264", size: "2.7GB", hubcloud: "https://hubcloud.ist/drive/8s16ngzsh6is9ms", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/efcd64650cb870172c33545fb3ec08da?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T120050Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Bandar.2026.1080p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=aa0dc61735932764f70db09de586b61c8792848bead3b42410d7dc7ed3eaecb0" }],
+  { name: "720p x264", size: "1.2GB", hubcloud: "https://hubcloud.ist/drive/nvn32ih1ak58z5h", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/465b6882b8ab56a533dffbd14a81c982?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T115709Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Bandar.2026.720p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=638e2bc4e2b25f4372d5b7ce0e7e3985dd44c05855376ed3ee83f2952d732561" },
+  { name: "1080p x264", size: "2.7GB", hubcloud: "https://hubcloud.ist/drive/8s16ngzsh6is9ms", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/efcd64650cb870172c33545fb3ec08da?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121401Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Bandar.2026.1080p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=be37b71ef11157a32ff5d5f8c6ef581e407226ce104bc70365d0d10e4d238085" }],
 
 
 
@@ -4670,8 +4668,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/465b6882b8ab56a533dffbd14a81c982?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T113942Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Bandar.2026.720p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=1eca23746b692a426542a18272e65c92bf9dd9e7ec2c304b010cc4c31435514a",
-    "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/efcd64650cb870172c33545fb3ec08da?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T120050Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Bandar.2026.1080p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=aa0dc61735932764f70db09de586b61c8792848bead3b42410d7dc7ed3eaecb0"
+    "720p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/465b6882b8ab56a533dffbd14a81c982?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T115709Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Bandar.2026.720p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=638e2bc4e2b25f4372d5b7ce0e7e3985dd44c05855376ed3ee83f2952d732561",
+    "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/efcd64650cb870172c33545fb3ec08da?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121401Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Bandar.2026.1080p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=be37b71ef11157a32ff5d5f8c6ef581e407226ce104bc70365d0d10e4d238085"
 
   }
 
@@ -4693,8 +4691,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "420MB", link: "https://pub-8580ec4b10224bb1865044c179bdfc7e.r2.dev/2e56756502058d90ce3e77af8f9f4574" },
-  { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/m41wjse4p3crydh", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/6a4dd6adf30806aab9e4166b70c4ac6e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125735Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Last.Sunrise.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=d7793cb430166282c943ea80ab678b41f189de1e79ed4aba0457c08a05c54c6d" },
-  { name: "1080p x264", size: "2.3GB", hubcloud: "https://hubcloud.ist/drive/ahe0oecegotntd0", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/692afcb48d9a1baf6a427684e3e1f124?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T112908Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Last.Sunrise.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=6e6ba5cda3c160929a4a023c84828f010a4883c6c40ef5c720e021bd2cbf6b61" }],
+  { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/m41wjse4p3crydh", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/6a4dd6adf30806aab9e4166b70c4ac6e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121404Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Last.Sunrise.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=227199c24c7a74c1e947e9480f98081f849bd68ce2ce4d86ebe83850c55f21f3" },
+  { name: "1080p x264", size: "2.3GB", hubcloud: "https://hubcloud.ist/drive/ahe0oecegotntd0", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/692afcb48d9a1baf6a427684e3e1f124?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120626Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Last.Sunrise.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=33c6fa4fe4d3189dc991d3e1d4061962fc9633119f28225ad3f58cced1c2cb4a" }],
 
 
 
@@ -4703,8 +4701,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/6a4dd6adf30806aab9e4166b70c4ac6e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125735Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Last.Sunrise.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=d7793cb430166282c943ea80ab678b41f189de1e79ed4aba0457c08a05c54c6d",
-    "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/692afcb48d9a1baf6a427684e3e1f124?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T112908Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Last.Sunrise.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=6e6ba5cda3c160929a4a023c84828f010a4883c6c40ef5c720e021bd2cbf6b61"
+    "720p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/6a4dd6adf30806aab9e4166b70c4ac6e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121404Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Last.Sunrise.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=227199c24c7a74c1e947e9480f98081f849bd68ce2ce4d86ebe83850c55f21f3",
+    "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/692afcb48d9a1baf6a427684e3e1f124?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120626Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Last.Sunrise.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=33c6fa4fe4d3189dc991d3e1d4061962fc9633119f28225ad3f58cced1c2cb4a"
 
   }
 
@@ -4726,8 +4724,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "540MB", link: "https://pub-8580ec4b10224bb1865044c179bdfc7e.r2.dev/1f4d91a4209c0c1d7795cc02698661a7" },
-  { name: "720p x264", size: "1.3GB", hubcloud: "https://hubcloud.ist/drive/bnekmrm9xhy1ic6", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/96eb06fd8e00b44d2bbb07f8cff07417?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T121431Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Anbe.Diana.2026.720p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=f5c1b9fb6f5f542dbe3dc1caed9c8217dcf2a89790d18bc6555b2a0a1d82e748" },
-  { name: "1080p x264", size: "3GB", hubcloud: "https://hubcloud.ist/drive/kyhm9gdvt0drhvn", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/df3d65fca5fe63a84debad47c728b85e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T112904Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Anbe.Diana.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=2ad065f4e505a8393b53b007da169f576a4a57e1b0f48682c7bbcc174bbf7a74" }],
+  { name: "720p x264", size: "1.3GB", hubcloud: "https://hubcloud.ist/drive/bnekmrm9xhy1ic6", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/96eb06fd8e00b44d2bbb07f8cff07417?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T114601Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Anbe.Diana.2026.720p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=3f702aa956208de6aca0ae7a0101dbe3d2d81386aa46539f733ff6c849a2952b" },
+  { name: "1080p x264", size: "3GB", hubcloud: "https://hubcloud.ist/drive/kyhm9gdvt0drhvn", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/df3d65fca5fe63a84debad47c728b85e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T113443Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Anbe.Diana.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=d8f9ef5ec7cb291c7a2e9a8a0970fa87ead682a9846ebe03fbd99ee6efe8fe22" }],
 
 
 
@@ -4736,8 +4734,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/96eb06fd8e00b44d2bbb07f8cff07417?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T121431Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Anbe.Diana.2026.720p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=f5c1b9fb6f5f542dbe3dc1caed9c8217dcf2a89790d18bc6555b2a0a1d82e748",
-    "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/df3d65fca5fe63a84debad47c728b85e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T112904Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Anbe.Diana.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=2ad065f4e505a8393b53b007da169f576a4a57e1b0f48682c7bbcc174bbf7a74"
+    "720p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/96eb06fd8e00b44d2bbb07f8cff07417?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T114601Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Anbe.Diana.2026.720p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=3f702aa956208de6aca0ae7a0101dbe3d2d81386aa46539f733ff6c849a2952b",
+    "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/df3d65fca5fe63a84debad47c728b85e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T113443Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Anbe.Diana.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=d8f9ef5ec7cb291c7a2e9a8a0970fa87ead682a9846ebe03fbd99ee6efe8fe22"
 
   }
 
@@ -4758,18 +4756,18 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "800MB", hubcloud: "https://hubcloud.ist/drive/raucymrvwxrjjss", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/083ec937cf77158de8a728d3a27a8ae0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T120012Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22TOXiC.2026.480p.UNCENSORED.HDRip.Hindi.Kannada.Telugu.LiNE-Tamil.ORG.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=33a33a6946593a32527afd5a4559f0289736230c9a858164172e9520a41fa185" },
-  { name: "720p x264", size: "2GB", hubcloud: "https://hubcloud.ist/drive/9om0gb91jeh9e30", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/55de26ae4060353907fc37800fff5456?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T123230Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22TOXiC.2026.720p.UNCENSORED.HDRip.Hindi.Kannada.Telugu.LiNE-Tamil.ORG.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=9f7feb06bba3c1ded3ef1b173abceec303502ff1a6f864890e4278ebcdb18817" },
-  { name: "1080p x264", size: "4.2GB", hubcloud: "https://hubcloud.ist/drive/zdmznhmpoy725dd", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/d6d38c6ca3dbbd1dd9da14c46244aa00?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T122348Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22TOXiC.2026.1080p.UNCENSORED.HDRip.Hindi.Kannada.Telugu.LiNE-Tamil.ORG.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=0603a80d74ca4d7fb7854d4c2257131005f91a6996f8b7e1896e997fa03929c0" }],
+  { name: "480p", size: "800MB", hubcloud: "https://hubcloud.ist/drive/raucymrvwxrjjss", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/083ec937cf77158de8a728d3a27a8ae0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T115727Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22TOXiC.2026.480p.UNCENSORED.HDRip.Hindi.Kannada.Telugu.LiNE-Tamil.ORG.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=c6615601b9fdaf170b122ca93437e21da059672e55444e2e22cf06abd769cb80" },
+  { name: "720p x264", size: "2GB", hubcloud: "https://hubcloud.ist/drive/9om0gb91jeh9e30", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/55de26ae4060353907fc37800fff5456?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T114106Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22TOXiC.2026.720p.UNCENSORED.HDRip.Hindi.Kannada.Telugu.LiNE-Tamil.ORG.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=d3565878f434eb6a8b9369b3bb4f2787a7ad3446054f99b795783819aefec821" },
+  { name: "1080p x264", size: "4.2GB", hubcloud: "https://hubcloud.ist/drive/zdmznhmpoy725dd", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/d6d38c6ca3dbbd1dd9da14c46244aa00?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T114909Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22TOXiC.2026.1080p.UNCENSORED.HDRip.Hindi.Kannada.Telugu.LiNE-Tamil.ORG.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=b3a7a698872de55c7a51079ce434a118ab306f52592d4ebdd0269b95fff0fc0f" }],
 
 
 
 
   link: {
 
-    "480p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/083ec937cf77158de8a728d3a27a8ae0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T120012Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22TOXiC.2026.480p.UNCENSORED.HDRip.Hindi.Kannada.Telugu.LiNE-Tamil.ORG.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=33a33a6946593a32527afd5a4559f0289736230c9a858164172e9520a41fa185",
-    "720p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/55de26ae4060353907fc37800fff5456?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T123230Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22TOXiC.2026.720p.UNCENSORED.HDRip.Hindi.Kannada.Telugu.LiNE-Tamil.ORG.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=9f7feb06bba3c1ded3ef1b173abceec303502ff1a6f864890e4278ebcdb18817",
-    "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/d6d38c6ca3dbbd1dd9da14c46244aa00?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T122348Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22TOXiC.2026.1080p.UNCENSORED.HDRip.Hindi.Kannada.Telugu.LiNE-Tamil.ORG.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=0603a80d74ca4d7fb7854d4c2257131005f91a6996f8b7e1896e997fa03929c0"
+    "480p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/083ec937cf77158de8a728d3a27a8ae0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T115727Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22TOXiC.2026.480p.UNCENSORED.HDRip.Hindi.Kannada.Telugu.LiNE-Tamil.ORG.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=c6615601b9fdaf170b122ca93437e21da059672e55444e2e22cf06abd769cb80",
+    "720p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/55de26ae4060353907fc37800fff5456?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T114106Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22TOXiC.2026.720p.UNCENSORED.HDRip.Hindi.Kannada.Telugu.LiNE-Tamil.ORG.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=d3565878f434eb6a8b9369b3bb4f2787a7ad3446054f99b795783819aefec821",
+    "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/d6d38c6ca3dbbd1dd9da14c46244aa00?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T114909Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22TOXiC.2026.1080p.UNCENSORED.HDRip.Hindi.Kannada.Telugu.LiNE-Tamil.ORG.HC-ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=b3a7a698872de55c7a51079ce434a118ab306f52592d4ebdd0269b95fff0fc0f"
 
   }
 
@@ -4791,8 +4789,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "640MB", link: "https://pub-9857c16afc1f44ffb145780a2c4d1fe1.r2.dev/7453423542fe46dacef2a82267b86a5d" },
-  { name: "720p x264", size: "1.6GB", hubcloud: "https://hubcloud.ist/drive/f9umlfhkmlbgjym", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/7ce0d20551e5a3be62039bdd35720cf6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T121706Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22I.Nobody.2026.720p.DS4K.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=1163c1473f7e098794bdd58f0a25995abf169d1fca937329f516c7cde83eb3f2" },
-  { name: "1080p x264", size: "3.5GB", hubcloud: "https://hubcloud.ist/drive/jartjtjaljbjadw", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/a1f2da1604f557020d5577d8408dbaca?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T120536Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22I.Nobody.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c4b1fbfd1c8463e272bd8b8af275fa4b1996dae5b3585ccb4ed865457c676f92" }],
+  { name: "720p x264", size: "1.6GB", hubcloud: "https://hubcloud.ist/drive/f9umlfhkmlbgjym", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/7ce0d20551e5a3be62039bdd35720cf6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121409Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22I.Nobody.2026.720p.DS4K.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=e81cc1b0287321e332113d12101161c150e2c36d25be9eba2d6c4358c153753d" },
+  { name: "1080p x264", size: "3.5GB", hubcloud: "https://hubcloud.ist/drive/jartjtjaljbjadw", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/a1f2da1604f557020d5577d8408dbaca?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T113925Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22I.Nobody.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=15942aa89a6af4662fc54c2a097882c883e3837ef7b722acc7f2ec7bb1593836" }],
 
 
 
@@ -4801,8 +4799,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/7ce0d20551e5a3be62039bdd35720cf6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T121706Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22I.Nobody.2026.720p.DS4K.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=1163c1473f7e098794bdd58f0a25995abf169d1fca937329f516c7cde83eb3f2",
-    "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/a1f2da1604f557020d5577d8408dbaca?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T120536Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22I.Nobody.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c4b1fbfd1c8463e272bd8b8af275fa4b1996dae5b3585ccb4ed865457c676f92"
+    "720p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/7ce0d20551e5a3be62039bdd35720cf6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121409Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22I.Nobody.2026.720p.DS4K.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=e81cc1b0287321e332113d12101161c150e2c36d25be9eba2d6c4358c153753d",
+    "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/a1f2da1604f557020d5577d8408dbaca?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T113925Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22I.Nobody.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=15942aa89a6af4662fc54c2a097882c883e3837ef7b722acc7f2ec7bb1593836"
 
   }
 
@@ -4824,8 +4822,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "440MB", link: "https://pub-9857c16afc1f44ffb145780a2c4d1fe1.r2.dev/d8b9c0250e7c9732d5849da268050410" },
-  { name: "720p x264", size: "1.1GB", hubcloud: "https://hubcloud.ist/drive/jaah8yhfnajnzgj", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/f60a35af9878d7aa375ce58e4c530c8c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T110400Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Evil.Dead.Burn.720p.DS4K.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=33a8d9ad49560e9fe41fb3ace9527d22c49e8e8a4c86f1dc7d3580675164bee1" },
-  { name: "1080p x264", size: "2.4GB", hubcloud: "https://hubcloud.ist/drive/prvnvquldpn1qox", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/297914057258cefeed9c3e1b3ce6efbb?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125634Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Evil.Dead.Burn.1080p.DS4K.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=6e81fb37f4ae497da9ccec2eff91c0196787b315d8d8135400fe3c1d14d58076" }],
+  { name: "720p x264", size: "1.1GB", hubcloud: "https://hubcloud.ist/drive/jaah8yhfnajnzgj", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/f60a35af9878d7aa375ce58e4c530c8c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T102319Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Evil.Dead.Burn.720p.DS4K.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=3bcafef0a2eb9da037b06e25bd4acf8a5fbc6550258ea1cedfb2438855643f59" },
+  { name: "1080p x264", size: "2.4GB", hubcloud: "https://hubcloud.ist/drive/prvnvquldpn1qox", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/297914057258cefeed9c3e1b3ce6efbb?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T114306Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Evil.Dead.Burn.1080p.DS4K.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=4dd34dcce60136bfde971bef5b3455e1b8371dba6d6df34cd7aec33eb47d5557" }],
 
 
 
@@ -4835,8 +4833,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/f60a35af9878d7aa375ce58e4c530c8c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T110400Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Evil.Dead.Burn.720p.DS4K.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=33a8d9ad49560e9fe41fb3ace9527d22c49e8e8a4c86f1dc7d3580675164bee1",
-    "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/297914057258cefeed9c3e1b3ce6efbb?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125634Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Evil.Dead.Burn.1080p.DS4K.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=6e81fb37f4ae497da9ccec2eff91c0196787b315d8d8135400fe3c1d14d58076"
+    "720p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/f60a35af9878d7aa375ce58e4c530c8c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T102319Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Evil.Dead.Burn.720p.DS4K.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=3bcafef0a2eb9da037b06e25bd4acf8a5fbc6550258ea1cedfb2438855643f59",
+    "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/297914057258cefeed9c3e1b3ce6efbb?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T114306Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Evil.Dead.Burn.1080p.DS4K.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=4dd34dcce60136bfde971bef5b3455e1b8371dba6d6df34cd7aec33eb47d5557"
 
   }
 
@@ -4858,8 +4856,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "500MB", link: "https://pub-f6ed519c4f3a418e89db0c92e4d9ddbc.r2.dev/ff210d15eb416fe8c91aea18babb1950" },
-  { name: "720p x264", size: "1.2GB", hubcloud: "https://hubcloud.ist/drive/ygyvneghutvpmuk", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a54ac5f20a5d587569469a7346d07cc5?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130022Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Rush.2013.720p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=ea5831f850a0016057bb3883ee4a296e793c0a512e41a882bf68f55bc7c14266" },
-  { name: "1080p x264", size: "2.6GB", hubcloud: "https://hubcloud.ist/drive/msua1efnotl1kon", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/c0a2ec6ac7d5ac0df2deada8350aff76?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130024Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Rush.2013.1080p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=70a72e42f8e1538b45706e9efe98e92030cb7e56f599d641d047f1fc066fb7b9" }],
+  { name: "720p x264", size: "1.2GB", hubcloud: "https://hubcloud.ist/drive/ygyvneghutvpmuk", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a54ac5f20a5d587569469a7346d07cc5?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121428Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Rush.2013.720p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=fbb614fa564c1659bd4c9a1fbceecdfa019de39ba3aec9b12d71d5269b4e2d55" },
+  { name: "1080p x264", size: "2.6GB", hubcloud: "https://hubcloud.ist/drive/msua1efnotl1kon", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/c0a2ec6ac7d5ac0df2deada8350aff76?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T105842Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Rush.2013.1080p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=cdb5089ecae593e5cdc940830d73add53602c1073a1976a6ff2e332b20fc6441" }],
 
 
 
@@ -4868,8 +4866,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a54ac5f20a5d587569469a7346d07cc5?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130022Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Rush.2013.720p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=ea5831f850a0016057bb3883ee4a296e793c0a512e41a882bf68f55bc7c14266",
-    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/c0a2ec6ac7d5ac0df2deada8350aff76?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130024Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Rush.2013.1080p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=70a72e42f8e1538b45706e9efe98e92030cb7e56f599d641d047f1fc066fb7b9"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a54ac5f20a5d587569469a7346d07cc5?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121428Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Rush.2013.720p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=fbb614fa564c1659bd4c9a1fbceecdfa019de39ba3aec9b12d71d5269b4e2d55",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/c0a2ec6ac7d5ac0df2deada8350aff76?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T105842Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Rush.2013.1080p.BluRay.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=cdb5089ecae593e5cdc940830d73add53602c1073a1976a6ff2e332b20fc6441"
 
   }
 
@@ -4891,7 +4889,7 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "410MB", link: "https://pub-f6ed519c4f3a418e89db0c92e4d9ddbc.r2.dev/11ded6eb0a962698234833e2b145a71f" },
-  { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/yz014zgmimzsbty", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/3847b9e3a25abb57c39a6f4840fdaa7d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125813Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%227-Dogs.2026.720p.HDTC.Hindi.LiNE.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=9c464feb61c9ccd9dee6b3d94b116abe449c341e4e995108a453538b63d82633" },
+  { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/yz014zgmimzsbty", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/3847b9e3a25abb57c39a6f4840fdaa7d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121437Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%227-Dogs.2026.720p.HDTC.Hindi.LiNE.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=caecfada5d08c488d3e7a98291a21ea8e673885a72a49673fc13e58749ace695" },
   { name: "1080p x264", size: "2.3GB", hubcloud: "", link: "https://hubcloud.ist/drive/uuica900jb0tnnb" }],
 
 
@@ -4901,7 +4899,7 @@ const movies = [
 
   link: {
 
-    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/3847b9e3a25abb57c39a6f4840fdaa7d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125813Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%227-Dogs.2026.720p.HDTC.Hindi.LiNE.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=9c464feb61c9ccd9dee6b3d94b116abe449c341e4e995108a453538b63d82633",
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/3847b9e3a25abb57c39a6f4840fdaa7d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121437Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%227-Dogs.2026.720p.HDTC.Hindi.LiNE.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=caecfada5d08c488d3e7a98291a21ea8e673885a72a49673fc13e58749ace695",
     "1080p": "https://pub-f6ed519c4f3a418e89db0c92e4d9ddbc.r2.dev/6be53bb100ec3f62af59069402879adc"
 
   }
@@ -4924,8 +4922,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "330MB", link: "https://pub-f6ed519c4f3a418e89db0c92e4d9ddbc.r2.dev/7a77f81f77caf5c6e868374aac40d3e9" },
-  { name: "720p x264", size: "830MB", hubcloud: "https://hubcloud.ist/drive/3gzigom5kak1dud", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/4ead01c946769646e3f73f66748fc67e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130029Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Bury.the.Devil.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=b914dba8277883b2340c0ee1cb027d5a929d332029f6b46615132b29dba28e65" },
-  { name: "1080p x264", size: "1.8GB", hubcloud: "https://hubcloud.ist/drive/mpmhy7x1nahnbbm", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a65533de0fb3bb092c112e18af3cd765?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130032Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Bury.the.Devil.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=f0773c2711b8129819c2abd7023b92284d56d17b095196510264805e07357269" }],
+  { name: "720p x264", size: "830MB", hubcloud: "https://hubcloud.ist/drive/3gzigom5kak1dud", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/4ead01c946769646e3f73f66748fc67e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121439Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Bury.the.Devil.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=f75edef390d9336813924783c8f902a0e435532e3aa6ea45c795c0afdf5b404f" },
+  { name: "1080p x264", size: "1.8GB", hubcloud: "https://hubcloud.ist/drive/mpmhy7x1nahnbbm", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a65533de0fb3bb092c112e18af3cd765?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121442Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Bury.the.Devil.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=13949ca9e354d14d0462b615cb2ded5733d4c1b45c6ce930143af59aa99aef51" }],
 
 
 
@@ -4934,8 +4932,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/4ead01c946769646e3f73f66748fc67e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130029Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Bury.the.Devil.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=b914dba8277883b2340c0ee1cb027d5a929d332029f6b46615132b29dba28e65",
-    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a65533de0fb3bb092c112e18af3cd765?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130032Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Bury.the.Devil.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=f0773c2711b8129819c2abd7023b92284d56d17b095196510264805e07357269"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/4ead01c946769646e3f73f66748fc67e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121439Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Bury.the.Devil.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=f75edef390d9336813924783c8f902a0e435532e3aa6ea45c795c0afdf5b404f",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a65533de0fb3bb092c112e18af3cd765?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121442Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Bury.the.Devil.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=13949ca9e354d14d0462b615cb2ded5733d4c1b45c6ce930143af59aa99aef51"
 
   }
 
@@ -4957,8 +4955,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "430MB", link: "https://pub-f6ed519c4f3a418e89db0c92e4d9ddbc.r2.dev/f3a786fb5009b4c2d216646c3189a6e0" },
-  { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/f9ynspn999end9y", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/88bf84fd6bd7c13b7f43a483917cd675?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130034Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dial.1975.2026.720p.Hindi.DS4K.WEB-DL.2.0.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=d281abef21a6103b4aabd2e0090c101bc41fcb8518430c1c8cb3424289fa77b9" },
-  { name: "1080p x264", size: "2.3GB", hubcloud: "https://hubcloud.ist/drive/mdzggiprsqiqwum", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/1d5b0fb8122748ecb637bbd5e3cd9c5d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130037Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dial.1975.2026.1080p.Hindi.DS4K.WEB-DL.2.0.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=07a003f5870e82d87768b475c9dede64721e0f4eeac038d25d3a816a55206a28" }],
+  { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/f9ynspn999end9y", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/88bf84fd6bd7c13b7f43a483917cd675?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121445Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dial.1975.2026.720p.Hindi.DS4K.WEB-DL.2.0.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=2d8c9c81850b5b040b9f893d00c312511151296c3b6a5f532b9c16a6e2f44e35" },
+  { name: "1080p x264", size: "2.3GB", hubcloud: "https://hubcloud.ist/drive/mdzggiprsqiqwum", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/1d5b0fb8122748ecb637bbd5e3cd9c5d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120522Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dial.1975.2026.1080p.Hindi.DS4K.WEB-DL.2.0.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=45e74bc12ab58052fc05381333619f9551d485bb97761b2c51694dab525bd771" }],
 
 
 
@@ -4967,8 +4965,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/88bf84fd6bd7c13b7f43a483917cd675?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130034Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dial.1975.2026.720p.Hindi.DS4K.WEB-DL.2.0.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=d281abef21a6103b4aabd2e0090c101bc41fcb8518430c1c8cb3424289fa77b9",
-    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/1d5b0fb8122748ecb637bbd5e3cd9c5d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130037Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dial.1975.2026.1080p.Hindi.DS4K.WEB-DL.2.0.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=07a003f5870e82d87768b475c9dede64721e0f4eeac038d25d3a816a55206a28"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/88bf84fd6bd7c13b7f43a483917cd675?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121445Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dial.1975.2026.720p.Hindi.DS4K.WEB-DL.2.0.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=2d8c9c81850b5b040b9f893d00c312511151296c3b6a5f532b9c16a6e2f44e35",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/1d5b0fb8122748ecb637bbd5e3cd9c5d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120522Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dial.1975.2026.1080p.Hindi.DS4K.WEB-DL.2.0.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=45e74bc12ab58052fc05381333619f9551d485bb97761b2c51694dab525bd771"
 
   }
 
@@ -4990,8 +4988,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "470MB", link: "https://pub-f6ed519c4f3a418e89db0c92e4d9ddbc.r2.dev/70e5d3f3a2f365fa21dd5f645419bd7e" },
-  { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/8py5i75hhbsq8g5", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/c5d19c48efac35bced06cb6f219ba7ec?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130039Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Somebody.2025.720p.WEB-DL.Hindi.5.1-Korean.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c67a3e93542ae225467bebac472301a0620f39efb89dba56fc9ecba2f444b909" },
-  { name: "1080p x264", size: "2.5GB", hubcloud: "https://hubcloud.ist/drive/seyxz5sz835xfxx", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/999c1c68d671c878c31092e5853fad6d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130042Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Somebody.2025.1080p.WEB-DL.Hindi.5.1-Korean.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=db41a697fb3c0ff23356a38b63e8e8cc85904eb1706a16b9f298afb615d3a5f0" }],
+  { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/8py5i75hhbsq8g5", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/c5d19c48efac35bced06cb6f219ba7ec?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121450Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Somebody.2025.720p.WEB-DL.Hindi.5.1-Korean.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=69dff264e75ac424d7b0ce2e7188fa91d5a86f65c21c0c913cbca522431d3eaa" },
+  { name: "1080p x264", size: "2.5GB", hubcloud: "https://hubcloud.ist/drive/seyxz5sz835xfxx", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/999c1c68d671c878c31092e5853fad6d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121452Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Somebody.2025.1080p.WEB-DL.Hindi.5.1-Korean.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=70d71f49ae7e147e2c991411a40feee8ee0e0c021d51316a4ef1ee4cead08bce" }],
 
 
 
@@ -5000,8 +4998,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/c5d19c48efac35bced06cb6f219ba7ec?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130039Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Somebody.2025.720p.WEB-DL.Hindi.5.1-Korean.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c67a3e93542ae225467bebac472301a0620f39efb89dba56fc9ecba2f444b909",
-    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/999c1c68d671c878c31092e5853fad6d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130042Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Somebody.2025.1080p.WEB-DL.Hindi.5.1-Korean.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=db41a697fb3c0ff23356a38b63e8e8cc85904eb1706a16b9f298afb615d3a5f0"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/c5d19c48efac35bced06cb6f219ba7ec?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121450Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Somebody.2025.720p.WEB-DL.Hindi.5.1-Korean.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=69dff264e75ac424d7b0ce2e7188fa91d5a86f65c21c0c913cbca522431d3eaa",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/999c1c68d671c878c31092e5853fad6d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121452Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Somebody.2025.1080p.WEB-DL.Hindi.5.1-Korean.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=70d71f49ae7e147e2c991411a40feee8ee0e0c021d51316a4ef1ee4cead08bce"
 
   }
 
@@ -5023,8 +5021,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "360MB", link: "https://pub-f6ed519c4f3a418e89db0c92e4d9ddbc.r2.dev/a9f7e14cf483b4817e9b151cb72808af" },
-  { name: "720p x264", size: "900MB", hubcloud: "https://hubcloud.ist/drive/o3nt0j0tyqyjqjy", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/ed0ac2370356d67b75be631e7711f8d4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T114159Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Facing.El.Chapo.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=166384ff73442af7064722b8ac3dc430fb385d421a248aac5483f481871aab24" },
-  { name: "1080p x264", size: "1.9GB", hubcloud: "https://hubcloud.ist/drive/vxxfixkmkqfnjiv", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/ceda15dbfd3d58135d811ffc00e238f0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T122317Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Facing.El.Chapo.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=5449710bc21b870b7ef3bed96e5f0c872360f2782bb32d4dd705ba27951703d3" }],
+  { name: "720p x264", size: "900MB", hubcloud: "https://hubcloud.ist/drive/o3nt0j0tyqyjqjy", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/ed0ac2370356d67b75be631e7711f8d4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121455Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Facing.El.Chapo.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=4e117098a7208c0f4ec36398dc894d99a8c5d578171a83fc465600e6852970f5" },
+  { name: "1080p x264", size: "1.9GB", hubcloud: "https://hubcloud.ist/drive/vxxfixkmkqfnjiv", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/ceda15dbfd3d58135d811ffc00e238f0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121458Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Facing.El.Chapo.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=a8f3c5adb8ca4e91e55535cc5a554cc2e0a2f041a52b6682cdd8eb48b3f4a561" }],
 
 
 
@@ -5033,8 +5031,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/ed0ac2370356d67b75be631e7711f8d4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T114159Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Facing.El.Chapo.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=166384ff73442af7064722b8ac3dc430fb385d421a248aac5483f481871aab24",
-    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/ceda15dbfd3d58135d811ffc00e238f0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T122317Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Facing.El.Chapo.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=5449710bc21b870b7ef3bed96e5f0c872360f2782bb32d4dd705ba27951703d3"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/ed0ac2370356d67b75be631e7711f8d4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121455Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Facing.El.Chapo.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=4e117098a7208c0f4ec36398dc894d99a8c5d578171a83fc465600e6852970f5",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/ceda15dbfd3d58135d811ffc00e238f0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121458Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Facing.El.Chapo.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=a8f3c5adb8ca4e91e55535cc5a554cc2e0a2f041a52b6682cdd8eb48b3f4a561"
 
   }
 
@@ -5056,8 +5054,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "430MB", link: "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/f5f9f10b068375a060a59d93936f42bf" },
-  { name: "720p x264", size: "1.1GB", hubcloud: "https://hubcloud.ist/drive/1anj9xxwivbivun", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/5bc0067b09ebbcc90f9b7c58210a4f8c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T123010Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Insidious-Out.of.the.Further.2026.720p.DS4K.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=cd67f4660663b207d6045bb7746b1141ce7269e080dd462cc8f4ce9b3e22639f" },
-  { name: "1080p x264", size: "2.3GB", hubcloud: "https://hubcloud.ist/drive/h3onejq1bebfomq", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/78be34f5bb03ad4eebdea2f169c36853?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T121048Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Insidious-Out.of.the.Further.2026.1080p.DS4K.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=8296a2e56ddeda35c449d676ec18a34717b6db6d1235282f0f9a5b0252552ff9" }],
+  { name: "720p x264", size: "1.1GB", hubcloud: "https://hubcloud.ist/drive/1anj9xxwivbivun", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/5bc0067b09ebbcc90f9b7c58210a4f8c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T112817Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Insidious-Out.of.the.Further.2026.720p.DS4K.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=7b9ffe3b64d5e08365c6044e67e960b0715b526189d2a4cf5d4c8df479eba061" },
+  { name: "1080p x264", size: "2.3GB", hubcloud: "https://hubcloud.ist/drive/h3onejq1bebfomq", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/78be34f5bb03ad4eebdea2f169c36853?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T111202Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Insidious-Out.of.the.Further.2026.1080p.DS4K.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=0065a1104cb7ff838356dbbf5316234bbb96fa105e09e6936d230ad1dd87876a" }],
 
 
 
@@ -5066,8 +5064,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/5bc0067b09ebbcc90f9b7c58210a4f8c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T123010Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Insidious-Out.of.the.Further.2026.720p.DS4K.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=cd67f4660663b207d6045bb7746b1141ce7269e080dd462cc8f4ce9b3e22639f",
-    "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/78be34f5bb03ad4eebdea2f169c36853?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T121048Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Insidious-Out.of.the.Further.2026.1080p.DS4K.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=8296a2e56ddeda35c449d676ec18a34717b6db6d1235282f0f9a5b0252552ff9"
+    "720p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/5bc0067b09ebbcc90f9b7c58210a4f8c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T112817Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Insidious-Out.of.the.Further.2026.720p.DS4K.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=7b9ffe3b64d5e08365c6044e67e960b0715b526189d2a4cf5d4c8df479eba061",
+    "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/78be34f5bb03ad4eebdea2f169c36853?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T111202Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Insidious-Out.of.the.Further.2026.1080p.DS4K.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=0065a1104cb7ff838356dbbf5316234bbb96fa105e09e6936d230ad1dd87876a"
 
   }
 
@@ -5089,8 +5087,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "500MB", link: "https://pub-f6ed519c4f3a418e89db0c92e4d9ddbc.r2.dev/b7a1a47456f988bd8ae5cdd44bf62fd2" },
-  { name: "720p x264", size: "1.2GB", hubcloud: "https://hubcloud.ist/drive/nn6nkaqhiq68k6s", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/3d297f5c5a757f6473243d71451cde05?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T115202Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Pyaar.Prema.Kalyanam.2026.720p.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=2323d0e57c14e81fad942144b142e8368e28216ac342fc2bb4f665e3d56877db" },
-  { name: "1080p x264", size: "2.6GB", hubcloud: "https://hubcloud.ist/drive/9t8cmgxpuiibfsg", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/e08f44608522b654a24529bdcab07982?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T114816Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Pyaar.Prema.Kalyanam.2026.1080p.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=d7c27649afd16ba0fe6a97dea6da50592246bc6f492ec6d56f5eed28c9316fd8" }],
+  { name: "720p x264", size: "1.2GB", hubcloud: "https://hubcloud.ist/drive/nn6nkaqhiq68k6s", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/3d297f5c5a757f6473243d71451cde05?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121505Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Pyaar.Prema.Kalyanam.2026.720p.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=9e86db69582902a2fd9826e96bc87e6491273f91154ec42cf52d1a051f024b38" },
+  { name: "1080p x264", size: "2.6GB", hubcloud: "https://hubcloud.ist/drive/9t8cmgxpuiibfsg", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/e08f44608522b654a24529bdcab07982?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T111657Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Pyaar.Prema.Kalyanam.2026.1080p.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=ab4effad50d41b64363cb04b3f03b91e64913d1cc6589ece4283ea48412ceece" }],
 
 
 
@@ -5099,8 +5097,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/3d297f5c5a757f6473243d71451cde05?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T115202Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Pyaar.Prema.Kalyanam.2026.720p.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=2323d0e57c14e81fad942144b142e8368e28216ac342fc2bb4f665e3d56877db",
-    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/e08f44608522b654a24529bdcab07982?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T114816Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Pyaar.Prema.Kalyanam.2026.1080p.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=d7c27649afd16ba0fe6a97dea6da50592246bc6f492ec6d56f5eed28c9316fd8"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/3d297f5c5a757f6473243d71451cde05?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121505Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Pyaar.Prema.Kalyanam.2026.720p.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=9e86db69582902a2fd9826e96bc87e6491273f91154ec42cf52d1a051f024b38",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/e08f44608522b654a24529bdcab07982?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T111657Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Pyaar.Prema.Kalyanam.2026.1080p.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=ab4effad50d41b64363cb04b3f03b91e64913d1cc6589ece4283ea48412ceece"
 
   }
 
@@ -5122,8 +5120,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "430MB", link: "https://pub-bb3047cda4324954adc1d55b39aaeccc.r2.dev/6d3ee3a6999021e78886d1f291946746" },
-  { name: "720p x264", size: "1.1GB", hubcloud: "https://hubcloud.ist/drive/jjlvl0u1l1yyrxl", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/410daa1cb0ac90de8dcc154a018d984e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T122619Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Backrooms.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=1d0447cdbdfdb229331d1d2a97a85b3a079dc899423c8c7c87792642681342e9" },
-  { name: "1080p x264", size: "2.4GB", hubcloud: "https://hubcloud.ist/drive/k6et2aja2v2gosj", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/906cc8e2d85d698c3c98f7fc20c0d161?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130100Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Backrooms.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=293233261004db778ba339e282cffd4045400a543c4b1a86ea312d26951ec4ed" }],
+  { name: "720p x264", size: "1.1GB", hubcloud: "https://hubcloud.ist/drive/jjlvl0u1l1yyrxl", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/410daa1cb0ac90de8dcc154a018d984e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T110013Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Backrooms.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=818331b952c3521b5753da1be28c4ab8a1fbd879539457083f0dff74f96ebf1b" },
+  { name: "1080p x264", size: "2.4GB", hubcloud: "https://hubcloud.ist/drive/k6et2aja2v2gosj", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/906cc8e2d85d698c3c98f7fc20c0d161?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T102422Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Backrooms.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=994451cc98b5155c36fabecd632817c5c6112a7fe327eca56b438c0b63906d52" }],
 
 
 
@@ -5132,8 +5130,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/410daa1cb0ac90de8dcc154a018d984e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T122619Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Backrooms.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=1d0447cdbdfdb229331d1d2a97a85b3a079dc899423c8c7c87792642681342e9",
-    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/906cc8e2d85d698c3c98f7fc20c0d161?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130100Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Backrooms.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=293233261004db778ba339e282cffd4045400a543c4b1a86ea312d26951ec4ed"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/410daa1cb0ac90de8dcc154a018d984e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T110013Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Backrooms.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=818331b952c3521b5753da1be28c4ab8a1fbd879539457083f0dff74f96ebf1b",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/906cc8e2d85d698c3c98f7fc20c0d161?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T102422Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Backrooms.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=994451cc98b5155c36fabecd632817c5c6112a7fe327eca56b438c0b63906d52"
 
   }
 
@@ -5155,8 +5153,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "400MB", link: "https://video-downloads.googleusercontent.com/ADGPM2m2KK0JGeY1Zazh54Dst--M1uGRNo-lsr0IP-ZtZJmXSXafl70YCFwTOT1jGeegYnL9NaQq7zhX4PGTMifX9nJSGJg_2EfDeksOt0XfCJI1uGL0L-2NsUYaLzI5z7mRFpzg733phnCulayYdyK13D3jkdDQkupIB4cdhUZkHteb-1Xwxd4JPH-XdD1wMuj4s0mdjQ3PL9LFN_LW5ZeEuyD5F9nBjbPdZOO0t8f954-BEZYhOw8" },
-  { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/1pnfgnoijunygf1", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b540b7e606355261ec603ef1080a0005?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T123327Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Great.Grand.Superhero.Aliens.Ka.Aagman.2026.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=3dfc0cdd850f15b36bd13b50723a59cdd7a8784146d380774ee7e05b71e2a9f6" },
-  { name: "1080p x264", size: "2.2GB", hubcloud: "https://hubcloud.ist/drive/aaxvrgxf4djbbya", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/f2dee8d33be552827c823c53c5b13edf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T111601Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Great.Grand.Superhero.Aliens.Ka.Aagman.2026.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=cc7c68e6f002abb2764c8b01d826d5aa1820ed74140225aafa128c48b0780282" }],
+  { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/1pnfgnoijunygf1", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b540b7e606355261ec603ef1080a0005?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121514Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Great.Grand.Superhero.Aliens.Ka.Aagman.2026.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=94c6a065d84f921ecdc8f97609d0b3f5ecdaa758b8b435299259637d672217ac" },
+  { name: "1080p x264", size: "2.2GB", hubcloud: "https://hubcloud.ist/drive/aaxvrgxf4djbbya", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/f2dee8d33be552827c823c53c5b13edf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121517Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Great.Grand.Superhero.Aliens.Ka.Aagman.2026.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=0319b790305a7af84a1bf80ab6b9bd326a7d9d9661a79234e3c13a0770a2a3bc" }],
 
 
 
@@ -5167,8 +5165,8 @@ const movies = [
   link: {
 
 
-    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b540b7e606355261ec603ef1080a0005?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T123327Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Great.Grand.Superhero.Aliens.Ka.Aagman.2026.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=3dfc0cdd850f15b36bd13b50723a59cdd7a8784146d380774ee7e05b71e2a9f6",
-    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/f2dee8d33be552827c823c53c5b13edf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T111601Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Great.Grand.Superhero.Aliens.Ka.Aagman.2026.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=cc7c68e6f002abb2764c8b01d826d5aa1820ed74140225aafa128c48b0780282"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b540b7e606355261ec603ef1080a0005?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121514Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Great.Grand.Superhero.Aliens.Ka.Aagman.2026.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=94c6a065d84f921ecdc8f97609d0b3f5ecdaa758b8b435299259637d672217ac",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/f2dee8d33be552827c823c53c5b13edf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121517Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Great.Grand.Superhero.Aliens.Ka.Aagman.2026.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=0319b790305a7af84a1bf80ab6b9bd326a7d9d9661a79234e3c13a0770a2a3bc"
 
   }
 
@@ -5190,8 +5188,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "670MB", link: "https://pub-bb3047cda4324954adc1d55b39aaeccc.r2.dev/edf2c7c8f6146f08c57086903d27c651" },
-  { name: "720p x264", size: "1.7GB", hubcloud: "https://hubcloud.ist/drive/43ukkbtwb1tbjks", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/503186c559ac6d01e578b87edbc3bdc0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T113131Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Chennai.Love.Story.2026.720p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=1dc6612f70b24e2ac6fbcfe1a1a6810dc6677c71c7ccc757ff3ed6ac972b498f" },
-  { name: "1080p x264", size: "3.7GB", hubcloud: "https://hubcloud.ist/drive/b1lfhlo1q2lrqy1", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/d58a887bd6a85fca02636aa69ed5afd1?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T111137Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Chennai.Love.Story.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=361da27957b391de2119cfc587f3cccb7d691b84b9e82d87fef9206f35ed4aa3" }],
+  { name: "720p x264", size: "1.7GB", hubcloud: "https://hubcloud.ist/drive/43ukkbtwb1tbjks", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/503186c559ac6d01e578b87edbc3bdc0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T111317Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Chennai.Love.Story.2026.720p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=6d1565c5b300f58380d0bde480aab787aaf4433c5d95b9d327572889d2c78e87" },
+  { name: "1080p x264", size: "3.7GB", hubcloud: "https://hubcloud.ist/drive/b1lfhlo1q2lrqy1", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/d58a887bd6a85fca02636aa69ed5afd1?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T103925Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Chennai.Love.Story.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=f5da23f18cf240d51441d0aca3103d8294a9ef152c7f5ca92a407a2ae6080c64" }],
 
 
 
@@ -5201,8 +5199,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/503186c559ac6d01e578b87edbc3bdc0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T113131Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Chennai.Love.Story.2026.720p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=1dc6612f70b24e2ac6fbcfe1a1a6810dc6677c71c7ccc757ff3ed6ac972b498f",
-    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/d58a887bd6a85fca02636aa69ed5afd1?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T111137Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Chennai.Love.Story.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=361da27957b391de2119cfc587f3cccb7d691b84b9e82d87fef9206f35ed4aa3"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/503186c559ac6d01e578b87edbc3bdc0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T111317Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Chennai.Love.Story.2026.720p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=6d1565c5b300f58380d0bde480aab787aaf4433c5d95b9d327572889d2c78e87",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/d58a887bd6a85fca02636aa69ed5afd1?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T103925Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Chennai.Love.Story.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=f5da23f18cf240d51441d0aca3103d8294a9ef152c7f5ca92a407a2ae6080c64"
 
   }
 
@@ -5223,9 +5221,9 @@ const movies = [
 
   qualities: [
 
-  { name: "480p", size: "350MB", hubcloud: "https://hubcloud.ist/drive/ks3bhc3csybpesf", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/451c8e384c771425ea8db9a078829151?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130111Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Kudiyan.Shehar.Diyan.2026.480p.HQ.WEB-DL.Punjabi.DD2.0.ESub.x264-HDHub4u.Ms..mkv%22&X-Amz-Signature=49ec3de1b17ec87b272178dbf86e81aa875bd9bdeec502d33762539e4a9faaca" },
-  { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/sodkysesl0xq0vk", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a871c873e405392ba8a29e2351332554?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130114Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Kudiyan.Shehar.Diyan.2026.720p.HQ.WEB-DL.Punjabi.DD5.1.ESub.x264-HDHub4u.Ms..mkv%22&X-Amz-Signature=e3b957e0e14e1ab6c2f44df33915b084c920169d160fc39b6a0effe1a3f467ab" },
-  { name: "1080p x264", size: "1.8GB", hubcloud: "https://hubcloud.ist/drive/7dxggsnubtdsbgt", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/0d55e5cab54b2d63fcb166f0cfd2e020?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130116Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Kudiyan.Shehar.Diyan.2026.1080p.HQ.WEB-DL.Punjabi.DD5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c4163ae001dd452a26d70ac4d6e7d39778d5121220fdd9481b945ee1acc5551e" }],
+  { name: "480p", size: "350MB", hubcloud: "https://hubcloud.ist/drive/ks3bhc3csybpesf", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/451c8e384c771425ea8db9a078829151?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121524Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Kudiyan.Shehar.Diyan.2026.480p.HQ.WEB-DL.Punjabi.DD2.0.ESub.x264-HDHub4u.Ms..mkv%22&X-Amz-Signature=4dd6ad29f507b78442e5e6394e99e8a8b7933c0a38941366281f293fce4e84d7" },
+  { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/sodkysesl0xq0vk", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a871c873e405392ba8a29e2351332554?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121526Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Kudiyan.Shehar.Diyan.2026.720p.HQ.WEB-DL.Punjabi.DD5.1.ESub.x264-HDHub4u.Ms..mkv%22&X-Amz-Signature=abc42c2204449a353bc36ad277d32941e0b54108942b8256fb17e05a2094059f" },
+  { name: "1080p x264", size: "1.8GB", hubcloud: "https://hubcloud.ist/drive/7dxggsnubtdsbgt", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/0d55e5cab54b2d63fcb166f0cfd2e020?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121529Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Kudiyan.Shehar.Diyan.2026.1080p.HQ.WEB-DL.Punjabi.DD5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=f6cf5c1413745fc7c44781327c85304cf46bad6fe66f17b67c21b66df8e4c3c8" }],
 
 
 
@@ -5235,9 +5233,9 @@ const movies = [
 
   link: {
 
-    "480p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/451c8e384c771425ea8db9a078829151?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130111Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Kudiyan.Shehar.Diyan.2026.480p.HQ.WEB-DL.Punjabi.DD2.0.ESub.x264-HDHub4u.Ms..mkv%22&X-Amz-Signature=49ec3de1b17ec87b272178dbf86e81aa875bd9bdeec502d33762539e4a9faaca",
-    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a871c873e405392ba8a29e2351332554?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130114Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Kudiyan.Shehar.Diyan.2026.720p.HQ.WEB-DL.Punjabi.DD5.1.ESub.x264-HDHub4u.Ms..mkv%22&X-Amz-Signature=e3b957e0e14e1ab6c2f44df33915b084c920169d160fc39b6a0effe1a3f467ab",
-    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/0d55e5cab54b2d63fcb166f0cfd2e020?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130116Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Kudiyan.Shehar.Diyan.2026.1080p.HQ.WEB-DL.Punjabi.DD5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c4163ae001dd452a26d70ac4d6e7d39778d5121220fdd9481b945ee1acc5551e"
+    "480p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/451c8e384c771425ea8db9a078829151?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121524Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Kudiyan.Shehar.Diyan.2026.480p.HQ.WEB-DL.Punjabi.DD2.0.ESub.x264-HDHub4u.Ms..mkv%22&X-Amz-Signature=4dd6ad29f507b78442e5e6394e99e8a8b7933c0a38941366281f293fce4e84d7",
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a871c873e405392ba8a29e2351332554?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121526Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Kudiyan.Shehar.Diyan.2026.720p.HQ.WEB-DL.Punjabi.DD5.1.ESub.x264-HDHub4u.Ms..mkv%22&X-Amz-Signature=abc42c2204449a353bc36ad277d32941e0b54108942b8256fb17e05a2094059f",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/0d55e5cab54b2d63fcb166f0cfd2e020?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121529Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Kudiyan.Shehar.Diyan.2026.1080p.HQ.WEB-DL.Punjabi.DD5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=f6cf5c1413745fc7c44781327c85304cf46bad6fe66f17b67c21b66df8e4c3c8"
 
   }
 
@@ -5259,8 +5257,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "550MB", link: "https://pub-bb3047cda4324954adc1d55b39aaeccc.r2.dev/c56cd43b0e0c1d81c425615db6809f38" },
-  { name: "720p x264", size: "1.4GB", hubcloud: "https://hubcloud.ist/drive/s1ztarwea4aaztb", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a466eaaca31051311474e02eb173e465?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130108Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Welcome.to.The.Jungle.2026.DS4K.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=4bbfb3bc7c2b1de682f1a7babb972e0c7615d27c6218747706197236c568a86e" },
-  { name: "1080p x264", size: "3.1GB", hubcloud: "https://hubcloud.ist/drive/fcqfciyyv1sv4fe", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/9d30ebcddfa106e84384c07bdfdeb9d0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T113844Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Welcome.to.The.Jungle.2026.DS4K.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=78706931777b8806db87d03fcc9915c1da55d4d68ae826439db9f250b8aea550" }],
+  { name: "720p x264", size: "1.4GB", hubcloud: "https://hubcloud.ist/drive/s1ztarwea4aaztb", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a466eaaca31051311474e02eb173e465?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T110741Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Welcome.to.The.Jungle.2026.DS4K.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=bc318b9db606dc84e0b76a456702d8db127cbabfe4b6ecd379341501eb8864ac" },
+  { name: "1080p x264", size: "3.1GB", hubcloud: "https://hubcloud.ist/drive/fcqfciyyv1sv4fe", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/9d30ebcddfa106e84384c07bdfdeb9d0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T115238Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Welcome.to.The.Jungle.2026.DS4K.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=c60df8de108217344a9582acd21d383a6a62b70c28dfc7a808aefe371c72ef9f" }],
 
 
 
@@ -5270,8 +5268,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a466eaaca31051311474e02eb173e465?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130108Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Welcome.to.The.Jungle.2026.DS4K.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=4bbfb3bc7c2b1de682f1a7babb972e0c7615d27c6218747706197236c568a86e",
-    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/9d30ebcddfa106e84384c07bdfdeb9d0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T113844Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Welcome.to.The.Jungle.2026.DS4K.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=78706931777b8806db87d03fcc9915c1da55d4d68ae826439db9f250b8aea550"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a466eaaca31051311474e02eb173e465?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T110741Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Welcome.to.The.Jungle.2026.DS4K.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=bc318b9db606dc84e0b76a456702d8db127cbabfe4b6ecd379341501eb8864ac",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/9d30ebcddfa106e84384c07bdfdeb9d0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T115238Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Welcome.to.The.Jungle.2026.DS4K.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=c60df8de108217344a9582acd21d383a6a62b70c28dfc7a808aefe371c72ef9f"
 
   }
 
@@ -5293,8 +5291,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "340MB", link: "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/a325b7e5b087f48fbf699abe60fbe51b" },
-  { name: "720p x264", size: "900MB", hubcloud: "https://hubcloud.ist/drive/qadvx6cm3axcadx", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a325b7e5b087f48fbf699abe60fbe51b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T113331Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mutiny.2026.720p.English.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=3a7a34a2f575f20cbd0b349c2fd78bdd6880406ea3a4c85bd5fe30f1349d783f" },
-  { name: "1080p x264", size: "1.9GB", hubcloud: "https://hubcloud.ist/drive/bpissnxgitpigto", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/030bf72581d31ff37c49c968810b9cf5?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T113634Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mutiny.2026.1080p.English.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=4c55602d480a43022282bb1f8db144ff3c4df89bfef14fdcf6db3ff6c0e9f9d2" }],
+  { name: "720p x264", size: "900MB", hubcloud: "https://hubcloud.ist/drive/qadvx6cm3axcadx", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a325b7e5b087f48fbf699abe60fbe51b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121535Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mutiny.2026.720p.English.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=3eb9d3d5875a037ef83e8087300f0ab5012182cc90624f559bb51ab5cfddc180" },
+  { name: "1080p x264", size: "1.9GB", hubcloud: "https://hubcloud.ist/drive/bpissnxgitpigto", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/030bf72581d31ff37c49c968810b9cf5?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121538Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mutiny.2026.1080p.English.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=a0cc678ca54e698559e48c2f82f3e8d4c6a8e7b76a931d0fd3f60d143b1e3662" }],
 
 
 
@@ -5304,8 +5302,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a325b7e5b087f48fbf699abe60fbe51b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T113331Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mutiny.2026.720p.English.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=3a7a34a2f575f20cbd0b349c2fd78bdd6880406ea3a4c85bd5fe30f1349d783f",
-    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/030bf72581d31ff37c49c968810b9cf5?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T113634Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mutiny.2026.1080p.English.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=4c55602d480a43022282bb1f8db144ff3c4df89bfef14fdcf6db3ff6c0e9f9d2"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a325b7e5b087f48fbf699abe60fbe51b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121535Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mutiny.2026.720p.English.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=3eb9d3d5875a037ef83e8087300f0ab5012182cc90624f559bb51ab5cfddc180",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/030bf72581d31ff37c49c968810b9cf5?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121538Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mutiny.2026.1080p.English.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=a0cc678ca54e698559e48c2f82f3e8d4c6a8e7b76a931d0fd3f60d143b1e3662"
 
   }
 
@@ -5327,8 +5325,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "500MB", link: "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/ca4ff75047c53c6faf9cb9a5ea8fe5da" },
-  { name: "720p x264", size: "1.2GB", hubcloud: "https://hubcloud.ist/drive/pmdwink8z6o0kzq", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/081ed420fd9d5a6898714062b5714436?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T120407Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Shera.2026.720p.Punjabi.WEB-DL.2.0.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=656475c837eb8463795d032cbabdd65e12625c937454b8f50cc92828aac48fb9" },
-  { name: "1080p x264", size: "2.7GB", hubcloud: "https://hubcloud.ist/drive/hywiyoeow1rlhoo", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/354e709b09278a175f85fd74f8976706?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T112954Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Shera.2026.1080p.Punjabi.WEB-DL.2.0.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=5c54b7a2dba9eefa6761928bb4110c372722b592f1eae746cfc75b7ea21bb9a7" }],
+  { name: "720p x264", size: "1.2GB", hubcloud: "https://hubcloud.ist/drive/pmdwink8z6o0kzq", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/081ed420fd9d5a6898714062b5714436?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121541Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Shera.2026.720p.Punjabi.WEB-DL.2.0.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=4ff589e418d930d57cd238a0c6b8881be3d7a3b80488a2079fd3415c72f53692" },
+  { name: "1080p x264", size: "2.7GB", hubcloud: "https://hubcloud.ist/drive/hywiyoeow1rlhoo", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/354e709b09278a175f85fd74f8976706?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121544Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Shera.2026.1080p.Punjabi.WEB-DL.2.0.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=f2878132304523d4e6f39ebe496473df123a1bdc9f65c850f799e02dee8ef447" }],
 
 
 
@@ -5338,8 +5336,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/081ed420fd9d5a6898714062b5714436?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T120407Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Shera.2026.720p.Punjabi.WEB-DL.2.0.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=656475c837eb8463795d032cbabdd65e12625c937454b8f50cc92828aac48fb9",
-    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/354e709b09278a175f85fd74f8976706?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T112954Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Shera.2026.1080p.Punjabi.WEB-DL.2.0.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=5c54b7a2dba9eefa6761928bb4110c372722b592f1eae746cfc75b7ea21bb9a7"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/081ed420fd9d5a6898714062b5714436?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121541Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Shera.2026.720p.Punjabi.WEB-DL.2.0.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=4ff589e418d930d57cd238a0c6b8881be3d7a3b80488a2079fd3415c72f53692",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/354e709b09278a175f85fd74f8976706?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121544Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Shera.2026.1080p.Punjabi.WEB-DL.2.0.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=f2878132304523d4e6f39ebe496473df123a1bdc9f65c850f799e02dee8ef447"
 
   }
 
@@ -5361,8 +5359,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "570MB", link: "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/4242ecc3468f775b6fbf90e84375e0af" },
-  { name: "720p x264", size: "1.4GB", hubcloud: "https://hubcloud.ist/drive/urb2b11bki1a1iu", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a4aca30fd3534ed4289f515b12836d3c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T114438Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Srinivasa.Mangapuram.2026.720p.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=0363e7b4f540541f7794095d15f73de444aec7c0e5efbd054f20a5a4210df380" },
-  { name: "1080p x264", size: "3.2GB", hubcloud: "https://hubcloud.ist/drive/d1jejxepv10xces", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/8a7c901c7fabdd2c65787deebf23eb92?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T121122Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Srinivasa.Mangapuram.2026.1080p.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=37be56c81a571ed3908142975808998c9226f44d5094053f51f0929e5d0cd68b" }],
+  { name: "720p x264", size: "1.4GB", hubcloud: "https://hubcloud.ist/drive/urb2b11bki1a1iu", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a4aca30fd3534ed4289f515b12836d3c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T115101Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Srinivasa.Mangapuram.2026.720p.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=837a9280f487bace9dace56b389913b79af92184942bbe1529cab6328a5d9458" },
+  { name: "1080p x264", size: "3.2GB", hubcloud: "https://hubcloud.ist/drive/d1jejxepv10xces", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/8a7c901c7fabdd2c65787deebf23eb92?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121548Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Srinivasa.Mangapuram.2026.1080p.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=9cb29da26cc8fe8bf01cfdf49c86f674e4888d3147c8380292613e6e2ea95d77" }],
 
 
 
@@ -5372,8 +5370,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a4aca30fd3534ed4289f515b12836d3c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T114438Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Srinivasa.Mangapuram.2026.720p.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=0363e7b4f540541f7794095d15f73de444aec7c0e5efbd054f20a5a4210df380",
-    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/8a7c901c7fabdd2c65787deebf23eb92?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T121122Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Srinivasa.Mangapuram.2026.1080p.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=37be56c81a571ed3908142975808998c9226f44d5094053f51f0929e5d0cd68b"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a4aca30fd3534ed4289f515b12836d3c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T115101Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Srinivasa.Mangapuram.2026.720p.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=837a9280f487bace9dace56b389913b79af92184942bbe1529cab6328a5d9458",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/8a7c901c7fabdd2c65787deebf23eb92?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121548Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Srinivasa.Mangapuram.2026.1080p.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=9cb29da26cc8fe8bf01cfdf49c86f674e4888d3147c8380292613e6e2ea95d77"
 
   }
 
@@ -5395,8 +5393,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "640MB", link: "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/88648601a21949a7bf837fcdc717da23" },
-  { name: "720p x264", size: "1.6GB", hubcloud: "https://hubcloud.ist/drive/1otwktt8s11on6w", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/af3784e2d2a98953ac75a559ad608123?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130137Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Ranapati.Shivray.Swari.Agra.2026.720p.WEB-DL.Hindi.5.1-Marathi.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=f77c4d5a9ad5291cda9596eb0c187071e8869b0ba0e94c759e6adb7faea0c850" },
-  { name: "1080p x264", size: "3.6GB", hubcloud: "https://hubcloud.ist/drive/mchk5urrzkrmmfs", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/09c985aa6ae52aba3b31d571388ee8cf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130140Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Ranapati.Shivray.Swari.Agra.2026.1080p.WEB-DL.Hindi.5.1-Marathi.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=4304887ba5d2db6812cdc75dc0d829826406fa0f39b7a527c231a0d38f9daeec" }],
+  { name: "720p x264", size: "1.6GB", hubcloud: "https://hubcloud.ist/drive/1otwktt8s11on6w", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/af3784e2d2a98953ac75a559ad608123?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121551Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Ranapati.Shivray.Swari.Agra.2026.720p.WEB-DL.Hindi.5.1-Marathi.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=892c0597bedce4bd263a1affde360d8724fd512f5a5cb5b29552c6de7ad0623f" },
+  { name: "1080p x264", size: "3.6GB", hubcloud: "https://hubcloud.ist/drive/mchk5urrzkrmmfs", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/09c985aa6ae52aba3b31d571388ee8cf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121554Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Ranapati.Shivray.Swari.Agra.2026.1080p.WEB-DL.Hindi.5.1-Marathi.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=6539e70bbddc830df0ac45891ceca7bca22671fcace92052bdb79fa3774f26b4" }],
 
 
 
@@ -5406,8 +5404,8 @@ const movies = [
 
   link: {
 
-    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/af3784e2d2a98953ac75a559ad608123?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130137Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Ranapati.Shivray.Swari.Agra.2026.720p.WEB-DL.Hindi.5.1-Marathi.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=f77c4d5a9ad5291cda9596eb0c187071e8869b0ba0e94c759e6adb7faea0c850",
-    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/09c985aa6ae52aba3b31d571388ee8cf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130140Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Ranapati.Shivray.Swari.Agra.2026.1080p.WEB-DL.Hindi.5.1-Marathi.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=4304887ba5d2db6812cdc75dc0d829826406fa0f39b7a527c231a0d38f9daeec"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/af3784e2d2a98953ac75a559ad608123?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121551Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Ranapati.Shivray.Swari.Agra.2026.720p.WEB-DL.Hindi.5.1-Marathi.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=892c0597bedce4bd263a1affde360d8724fd512f5a5cb5b29552c6de7ad0623f",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/09c985aa6ae52aba3b31d571388ee8cf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121554Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Ranapati.Shivray.Swari.Agra.2026.1080p.WEB-DL.Hindi.5.1-Marathi.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=6539e70bbddc830df0ac45891ceca7bca22671fcace92052bdb79fa3774f26b4"
 
   }
 
@@ -5429,16 +5427,16 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "570MB", link: "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/554aa94c35cf17443596f2f68a71f391" },
-  { name: "720p x264", size: "1.4GB", hubcloud: "https://hubcloud.ist/drive/engj9tj681fuzpu", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a7bc0d27a77a87acce5f54e4c4922684?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130142Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dheeram.2025.UNCUT.720p.WEB-DL.Hindi.2.0-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=8320892c0c042e2f75b29404f6222452e6dad7fb39ec82d81e5b65ce01cb42df" },
-  { name: "1080p x264", size: "3.1GB", hubcloud: "https://hubcloud.ist/drive/3vr876g6ipqaqqq", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b352edc93a95f4599233f319c85ae127?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130146Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dheeram.2025.UNCUT.1080p.WEB-DL.Hindi.2.0-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c855ecdd1c85eb2982fa6af4308c188206012f045093b86b0348cd6d1fb68d08" }],
+  { name: "720p x264", size: "1.4GB", hubcloud: "https://hubcloud.ist/drive/engj9tj681fuzpu", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a7bc0d27a77a87acce5f54e4c4922684?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T103516Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dheeram.2025.UNCUT.720p.WEB-DL.Hindi.2.0-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=20f87580ad7a21b416f05cd65a5b342cf6ca66c184a02e117ea0b590fbafc14c" },
+  { name: "1080p x264", size: "3.1GB", hubcloud: "https://hubcloud.ist/drive/3vr876g6ipqaqqq", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b352edc93a95f4599233f319c85ae127?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T111236Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dheeram.2025.UNCUT.1080p.WEB-DL.Hindi.2.0-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=4a1216514bf14cfd395d1d4ea5bcb08622af0a895c7403f3bf9893ad2d537b5f" }],
 
 
 
 
   link: {
 
-    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a7bc0d27a77a87acce5f54e4c4922684?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130142Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dheeram.2025.UNCUT.720p.WEB-DL.Hindi.2.0-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=8320892c0c042e2f75b29404f6222452e6dad7fb39ec82d81e5b65ce01cb42df",
-    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b352edc93a95f4599233f319c85ae127?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130146Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dheeram.2025.UNCUT.1080p.WEB-DL.Hindi.2.0-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c855ecdd1c85eb2982fa6af4308c188206012f045093b86b0348cd6d1fb68d08"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a7bc0d27a77a87acce5f54e4c4922684?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T103516Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dheeram.2025.UNCUT.720p.WEB-DL.Hindi.2.0-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=20f87580ad7a21b416f05cd65a5b342cf6ca66c184a02e117ea0b590fbafc14c",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b352edc93a95f4599233f319c85ae127?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T111236Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dheeram.2025.UNCUT.1080p.WEB-DL.Hindi.2.0-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=4a1216514bf14cfd395d1d4ea5bcb08622af0a895c7403f3bf9893ad2d537b5f"
 
   }
 
@@ -5460,8 +5458,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "510MB", link: "https://pub-85295683168b46c598dda38ff0227f1c.r2.dev/ae6b52cc97e74ecb06532b3348d8d02f" },
-  { name: "720p x264", size: "1.5GB", hubcloud: "https://hubcloud.ist/drive/zk2sbsqh1csmi1b", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/4f583c0a79b334734baa703ac9813a57?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T112736Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22LENiN.2026.720p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=b475ab1bfbe5553e0fc08408878950d93167553b011a857293168da334ae0ab1" },
-  { name: "1080p x264", size: "3.1GB", hubcloud: "https://hubcloud.ist/drive/dicmx7kihkkwcjh", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/7fb5ef34610ceb8dde47c6d3a08c9de8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130150Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22LENiN.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=81be6b0b3a9c65271e4bd0428a5f1e8eab6db12de20b8d7f3831d77b0254db54" }],
+  { name: "720p x264", size: "1.5GB", hubcloud: "https://hubcloud.ist/drive/zk2sbsqh1csmi1b", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/4f583c0a79b334734baa703ac9813a57?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T110015Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22LENiN.2026.720p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=60694541f7e9d1c8482b417891c361012d4e02ba37db3db1c0ff425b33b2068d" },
+  { name: "1080p x264", size: "3.1GB", hubcloud: "https://hubcloud.ist/drive/dicmx7kihkkwcjh", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/7fb5ef34610ceb8dde47c6d3a08c9de8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T103334Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22LENiN.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=08a6fe095aeee82330904d7742f9a42a76a90813afbf47cda4ff7a39bebe1b12" }],
 
 
 
@@ -5471,8 +5469,40 @@ const movies = [
 
   link: {
 
-    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/4f583c0a79b334734baa703ac9813a57?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T112736Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22LENiN.2026.720p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=b475ab1bfbe5553e0fc08408878950d93167553b011a857293168da334ae0ab1",
-    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/7fb5ef34610ceb8dde47c6d3a08c9de8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130150Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22LENiN.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=81be6b0b3a9c65271e4bd0428a5f1e8eab6db12de20b8d7f3831d77b0254db54"
+    "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/4f583c0a79b334734baa703ac9813a57?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T110015Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22LENiN.2026.720p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=60694541f7e9d1c8482b417891c361012d4e02ba37db3db1c0ff425b33b2068d",
+    "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/7fb5ef34610ceb8dde47c6d3a08c9de8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T103334Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22LENiN.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=08a6fe095aeee82330904d7742f9a42a76a90813afbf47cda4ff7a39bebe1b12"
+
+  }
+
+},
+
+
+{
+  id: "Boulevard",
+  title: "Boulevard",
+  year: "2026",
+  imdb: "5.3",
+  type: "movie",
+  updatedAt: "2026-08-17 17:20",
+  category: ["movies", "drama", "romance", "hollywood", "latestReleases"],
+  duration: "1h 55m",
+  description: "Two high school outcasts find unexpected connection despite their personal demons. As Halsey battles...",
+  image: "https://image.tmdb.org/t/p/w400/fvk8wxyQXLlrBIMuglDxdMYLgBW.jpg",
+  banner: "https://m.media-amazon.com/images/S/pv-target-images/9004638c0f31d6a23d90997ea22252726f1c64c4cfa79b2b450687a57127dab1._SX1080_FMjpg_.jpg",
+
+  qualities: [
+  { name: "480p", size: "470MB", link: "https://pub-bb3047cda4324954adc1d55b39aaeccc.r2.dev/0e1ee81a59fe224a6416834d3b985394" },
+  { name: "720p x264", size: "1.1GB", hubcloud: "https://hubcloud.ist/drive/jybhyjnu3ghzyxn", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/0e1ee81a59fe224a6416834d3b985394?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121605Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Boulevard.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=cfe97f76f5526605a3f5fc2464624d222d26bb83732b698dbf530647664ff9a6" },
+  { name: "1080p x264", size: "2.4GB", hubcloud: "https://hubcloud.ist/drive/gstrtkaddjrxphz", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/c8f3f1d59d8e50a520f3a51a8d3c5442?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T103049Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Boulevard.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=ccad0a0e7cdc68969e1324c04053af5381eea3691627b1202e0cfb7087fc3a65" }],
+
+
+
+
+
+  link: {
+
+    "720p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/0e1ee81a59fe224a6416834d3b985394?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121605Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Boulevard.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=cfe97f76f5526605a3f5fc2464624d222d26bb83732b698dbf530647664ff9a6",
+    "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/c8f3f1d59d8e50a520f3a51a8d3c5442?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T103049Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Boulevard.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=ccad0a0e7cdc68969e1324c04053af5381eea3691627b1202e0cfb7087fc3a65"
 
   }
 
@@ -9050,39 +9080,6 @@ const movies = [
   }
 
 },
-
-
-{
-  id: "Boulevard",
-  title: "Boulevard",
-  year: "2026",
-  imdb: "5.3",
-  type: "movie",
-  updatedAt: "2026-09-10 09:20",
-  category: ["movies", "drama", "romance", "hollywood", "latestReleases"],
-  duration: "1h 55m",
-  description: "Two high school outcasts find unexpected connection despite their personal demons. As Halsey battles...",
-  image: "https://image.tmdb.org/t/p/w400/fvk8wxyQXLlrBIMuglDxdMYLgBW.jpg",
-  banner: "https://m.media-amazon.com/images/S/pv-target-images/9004638c0f31d6a23d90997ea22252726f1c64c4cfa79b2b450687a57127dab1._SX1080_FMjpg_.jpg",
-
-  qualities: [
-  { name: "480p", size: "470MB", link: "https://pub-bb3047cda4324954adc1d55b39aaeccc.r2.dev/0e1ee81a59fe224a6416834d3b985394" },
-  { name: "720p x264", size: "1.1GB", hubcloud: "https://hubcloud.ist/drive/jybhyjnu3ghzyxn", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/0e1ee81a59fe224a6416834d3b985394?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T112155Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Boulevard.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=b2efaac9439b6bf625ed2779c5a1615c9114d420d14b0146e37c77c41f1c6f28" },
-  { name: "1080p x264", size: "2.4GB", hubcloud: "https://hubcloud.ist/drive/gstrtkaddjrxphz", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/c8f3f1d59d8e50a520f3a51a8d3c5442?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T112527Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Boulevard.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=f46c6e97b790a99199089b8c05a392265851a09c13b5cbeb41fb8948a61c307d" }],
-
-
-
-
-
-  link: {
-
-    "720p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/0e1ee81a59fe224a6416834d3b985394?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T112155Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Boulevard.2026.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=b2efaac9439b6bf625ed2779c5a1615c9114d420d14b0146e37c77c41f1c6f28",
-    "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/c8f3f1d59d8e50a520f3a51a8d3c5442?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T112527Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Boulevard.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=f46c6e97b790a99199089b8c05a392265851a09c13b5cbeb41fb8948a61c307d"
-
-  }
-
-},
-
 
 {
   id: "Balti",
@@ -16996,7 +16993,7 @@ const movies = [
   year: "2026",
   imdb: "8.4",
   type: "show",
-  updatedAt: "2026-10-07 17:45",
+  updatedAt: "2026-10-08 15:40",
   duration: "Season 1",
   category: ["tvShows", "action", "crime", "drama", "thriller", "hollywood", "latestReleases"],
   description: "A former Marine out to punish the criminals responsible for his family's murder finds him...",
@@ -17116,7 +17113,16 @@ const movies = [
         "1080p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/eb561a23fa31c685ca3745ef9d53009f"
       }
     },
-    // 12
+    //Ep 12  
+    {
+      title: "Home",
+      thumbnail: "https://img10.hotstar.com/image/upload/f_auto,h_124/sources/r1/cms/prod/8727/1248727-h-1e4c883b3ea4",
+      links: {
+        "720p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/3b71c37e98165c1704939634cfb671cd",
+        "1080p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/4da5cb9aabc27490fdbf5701a8154b1b"
+      }
+    },
+    // 13
     {
       title: "! New Eps Every Day !",
       thumbnail: "https://img.freepik.com/premium-vector/coming-soon-banner-with-grunge-brush-stroke-vector-illustration_275806-2107.jpg",
@@ -17138,7 +17144,7 @@ const movies = [
   year: "2026",
   imdb: "x",
   type: "show",
-  updatedAt: "2026-09-23 17:50",
+  updatedAt: "2026-10-08 16:12",
   duration: "Season 1",
   category: ["tvShows", "drama", "latestReleases"],
   description: "Family Full House with Rohit Sharma features Indian cricketer Rohi...",
@@ -17177,34 +17183,52 @@ const movies = [
         "1080p": "https://pub-182393379e2e4b728d4fe7323e6953d0.r2.dev/6b244835ba3168c6aa21b765ec84bd6b"
       }
     },
-    // //Ep 3  
-    // {
-    //   title: "",
-    //   thumbnail: "",
-    //   links: {
-    //     "720p": "",
-    //     "1080p": ""
-    //   }
-    // },
-    // //Ep 4  
-    // {
-    //   title: "",
-    //   thumbnail: "",
-    //   links: {
-    //     "720p": "",
-    //     "1080p": ""
-    //   }
-    // },
-    // //Ep 5  
-    // {
-    //   title: "",
-    //   thumbnail: "",
-    //   links: {
-    //     "720p": "",
-    //     "1080p": ""
-    //   }
-    // },
-    // 6
+    //Ep 3  
+    {
+      epNumber: 3,
+      title: "Dhawan",
+      thumbnail: "https://images.slivcdn.com/videoasset_images/manage_file/1000024893/1790406499162613_FAMILY-FULL-HOUSE-WITH-ROHIT-SHARMA_EP_03_landscape.jpg?h=131&w=234&q=high",
+      hubcloudLinks: {
+        "1080p": "https://hubcloud.ist/drive/7d8rn7c5r5dx1nu"
+      },
+      links: {
+        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/0a4b84786869513d1052742415060caa?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T101951Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Family.Full.House.With.Rohit.Sharma.S01E03.1080p.Hindi.WEB-DL.2.0.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=635b4340ff55b83ed5466734dddb98c87de7408496c08faee054655e23f18da6"
+      }
+    },
+    //Ep 4  
+    {
+      epNumber: 4,
+      title: "Suniel",
+      thumbnail: "https://images.slivcdn.com/videoasset_images/manage_file/1000025024/1790490427712494_FAMILY_FULL_HOUSE_EP_04_LIV_landscape_thumb.jpeg?h=131&w=234&q=high",
+      hubcloudLinks: {
+        "1080p": "https://hubcloud.ist/drive/bnjbxjqnokkqxbx"
+      },
+      links: {
+        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/82657028928d17e152dcbee799878e45?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T112007Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Family.Full.House.With.Rohit.Sharma.S01E04.1080p.Hindi.WEB-DL.2.0.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=9df6e2c88e47f6828f55ec1535f847038011d587b16a02d80090ef6cc45cb1b6"
+      }
+    },
+    //Ep 5  
+    {
+      title: "Vlogger Family",
+      thumbnail: "https://images.slivcdn.com/videoasset_images/manage_file/1000025739/1791010827016191_FAMILY-FULL-HOUSE-WITH-ROHIT-SHARMA_EP_05_landscape_thumb.jpg?h=131&w=234&q=high",
+      links: {
+        "720p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/e84c7f79bded35fdb5e2f1580e44eb6c",
+        "1080p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/eba9b650e677d96d3dbc065cc20d12e9"
+      }
+    },
+    //Ep 6  
+    {
+      epNumber: 6,
+      title: "Bharti",
+      thumbnail: "https://images.slivcdn.com/videoasset_images/manage_file/1000025843/1791114979506172_FFFH_EP_6_landscape_thumb.jpg?h=131&w=234&q=high",
+      hubcloudLinks: {
+        "1080p": "https://hubcloud.ist/drive/gzrkdgcq9mzmawr"
+      },
+      links: {
+        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/0c1c66decbbe76419e35ae28e9aae650?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T115312Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Family.Full.House.With.Rohit.Sharma.S01E06.1080p.Hindi.WEB-DL.2.0.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=ca6b40b7af8fa79801c499381fd1efb661549104edffdbf2a1752aaad5edde52"
+      }
+    },
+    // 7
     {
       title: "! New Eps Every Week !",
       thumbnail: "https://img.freepik.com/premium-vector/coming-soon-banner-with-grunge-brush-stroke-vector-illustration_275806-2107.jpg",
@@ -17226,7 +17250,7 @@ const movies = [
   year: "2026",
   imdb: "8.3",
   type: "show",
-  updatedAt: "2026-10-04 12:54",
+  updatedAt: "2026-10-08 16:14",
   duration: "Season 1",
   category: ["tvShows", "drama", "romance", "latestReleases"],
   description: "A realistic, emotionally resonant romance about a couple in their tenth...",
@@ -17292,7 +17316,19 @@ const movies = [
         "1080p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/889eb522d67eec9610e1131152276ce1"
       }
     },
-    // 6
+    //Ep 6  
+    {
+      epNumber: 6,
+      title: "Who Is Best Hero?",
+      thumbnail: "https://m.media-amazon.com/images/S/pv-target-images/eb815a5644f41c4d782a35edd2f51b4c77cfecefdfe84034332cf9957a4cb717._BR-6_AC_SX360_FMavif_PQ65_.jpg",
+      hubcloudLinks: {
+        "1080p": "https://hubcloud.ist/drive/2q7qq2xcxtn1d71"
+      },
+      links: {
+        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/22bfc17b5c4766197362cab3ea54812b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T112758Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22A.Love.Other.Than.Yours.S01E06.1080p.WEB-DL.Hindi.2.0-English.2.0.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=6aa0b4ba516793837b03d1070b010d088a3b302e7fbe30742749803ecbba0a4d"
+      }
+    },
+    // 7
     {
       title: "! New Eps Every Week !",
       thumbnail: "https://img.freepik.com/premium-vector/coming-soon-banner-with-grunge-brush-stroke-vector-illustration_275806-2107.jpg",
@@ -17430,7 +17466,7 @@ const movies = [
   year: "2026",
   imdb: "x",
   type: "show",
-  updatedAt: "2026-10-07 10:43",
+  updatedAt: "2026-10-08 15:41",
   duration: "Season 20",
   category: ["tvShows", "drama", "bollywood", "latestReleases"],
   description: "Salman Khan brings season 20 of the greatest reality show, serving entertainment and drama—unfilte...",
@@ -17732,7 +17768,16 @@ const movies = [
         "1080p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/cbc7e3cd011ee296344a960c8f1d92bc"
       }
     },
-    // 32
+    //Ep 32  
+    {
+      title: "It’s Debate Time",
+      thumbnail: "https://img10.hotstar.com/image/upload/f_auto,h_124/sources/r1/cms/prod/4802/1791383594802-h",
+      links: {
+        "720p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/432f26195159e67ad795127d6f368449",
+        "1080p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/5606fa9787ccc13e17c3b6323fdfbce3"
+      }
+    },
+    // 33
     {
       title: "! New Episodes Everyday !",
       thumbnail: "https://img.freepik.com/premium-vector/coming-soon-banner-with-grunge-brush-stroke-vector-illustration_275806-2107.jpg",
@@ -17787,8 +17832,8 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/wrbjkjkrkejja3c"
       },
       links: {
-        "720p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/385df5097a744a4df8964b734779d516?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T115908Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Four.Hands.Two.Sonatas.S01E01.720p.NF.WEB-DL.English.AAC2.0-Korean.AAC2.0.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=8e50b1398bd99f0e6ef0bbbecf2a3e9feb396260f89c2697f81d6b2fd874368b",
-        "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/fc51ef6e9cef43b4f1a7e0a9b2c24afb?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130221Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Four.Hands.Two.Sonatas.S01E01.1080p.NF.WEB-DL.English.AAC2.0-Korean.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=caab323c501cfa9e5be68f04204783a0984dc8b95cfe4933c583c7bcd3e4c3e9"
+        "720p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/385df5097a744a4df8964b734779d516?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121655Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Four.Hands.Two.Sonatas.S01E01.720p.NF.WEB-DL.English.AAC2.0-Korean.AAC2.0.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=e76f6b99b41ea041c865c704451af9f4f9ff606e50a9ccc336e996c7dab15740",
+        "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/fc51ef6e9cef43b4f1a7e0a9b2c24afb?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121658Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Four.Hands.Two.Sonatas.S01E01.1080p.NF.WEB-DL.English.AAC2.0-Korean.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=efe1ac0d5f5f96a8d9f4fa7f502c25c70a5d26382df293551142a15010c92d00"
       }
     },
     //Ep 2  
@@ -17801,8 +17846,8 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/hsnrrlggr7iy1u5"
       },
       links: {
-        "720p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/f644caf684af73827bf1d88da39ba17f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130224Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Four.Hands.Two.Sonatas.S01E02.720p.NF.WEB-DL.English.AAC2.0-Korean.AAC2.0.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=c5e8283c14a8709fa4fa95c800afc41c83a6b15e6dc499806225a0eec2124628",
-        "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/db932d00af3e6906ee85843c14eef8de?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130227Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Four.Hands.Two.Sonatas.S01E02.1080p.NF.WEB-DL.English.AAC2.0-Korean.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=801952d93076e890728a1dee195063b6a480a169afbec62bbef49b393387c0d4"
+        "720p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/f644caf684af73827bf1d88da39ba17f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121701Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Four.Hands.Two.Sonatas.S01E02.720p.NF.WEB-DL.English.AAC2.0-Korean.AAC2.0.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=a2e1d0de72a1ff6622e7b06e5e8369788eaec68bf23d8c9c3b751cc2a6ddea91",
+        "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/db932d00af3e6906ee85843c14eef8de?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121704Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Four.Hands.Two.Sonatas.S01E02.1080p.NF.WEB-DL.English.AAC2.0-Korean.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=47aa433a94ea2c2750b8275cf13984f500483efab5e197a2f989eb960a65703b"
       }
     },
     //Ep 3  
@@ -17815,8 +17860,8 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/z4lcgk31rgx8xfi"
       },
       links: {
-        "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/6cce35d8bebcf35c1ab172cce9211a92?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130230Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Four.Hands.Two.Sonatas.S01E03.720p.NF.WEB-DL.English.AAC2.0-Korean.AAC2.0.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=7fdd3bc77f2e70f289c7ad6bb4877b19fc4b5dfaf86126b0ff9ecaab58b483cf",
-        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/ff5a406cb4139ee759f7657b711c159d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130233Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Four.Hands.Two.Sonatas.S01E03.1080p.NF.WEB-DL.English.AAC2.0-Korean.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=9341f61ae31734a04f57522729ffd6b1a26fbb31f3f8a41e1ac9be8be7974aae"
+        "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/6cce35d8bebcf35c1ab172cce9211a92?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121708Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Four.Hands.Two.Sonatas.S01E03.720p.NF.WEB-DL.English.AAC2.0-Korean.AAC2.0.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=deb10c9405011a92ec12f0100de2be146c6fe9c8840cd0fad9ad132694ec766c",
+        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/ff5a406cb4139ee759f7657b711c159d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121710Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Four.Hands.Two.Sonatas.S01E03.1080p.NF.WEB-DL.English.AAC2.0-Korean.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=f62e4a2a37b7d1854b9f6fe559f816a1f52df1e4f88eaa1fc182f7def00b0460"
       }
     },
     //Ep 4  
@@ -17829,8 +17874,8 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/6kz41zod47z6hx7"
       },
       links: {
-        "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/0ac8f023a799a2ae7c5a09d9a1484d81?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130236Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Four.Hands.Two.Sonatas.S01E04.720p.NF.WEB-DL.English.AAC2.0-Korean.AAC2.0.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=5cb59ee52e9c1a43b8a2400de4aee700f7c5a0faea20bed13d05cd0a672e203c",
-        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/42e56584c405db66d7cf7234dcba4bcd?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130239Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Four.Hands.Two.Sonatas.S01E04.1080p.NF.WEB-DL.English.AAC2.0-Korean.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=d63d085122186c70b218303310eaec938ecdc669ce009063a8a364733b4f3929"
+        "720p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/0ac8f023a799a2ae7c5a09d9a1484d81?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121713Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Four.Hands.Two.Sonatas.S01E04.720p.NF.WEB-DL.English.AAC2.0-Korean.AAC2.0.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=f517aee96121947ac15f6e27e8b0abb505fb151776c4f2648ef1489e10b14e06",
+        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/42e56584c405db66d7cf7234dcba4bcd?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121716Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Four.Hands.Two.Sonatas.S01E04.1080p.NF.WEB-DL.English.AAC2.0-Korean.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=16309b6c64badf743ca021db40d19e0923556064105fffd9125b55dc8f93d071"
       }
     },
     // 5
@@ -18371,6 +18416,132 @@ const movies = [
 // ====================TV Showes==============================//
 
 {
+  id: "Ishqa Ishqa",
+  title: "Ishqa Ishqa",
+  year: "2026",
+  imdb: "x",
+  type: "show",
+  updatedAt: "2026-10-08 15:23",
+  duration: "Season 1",
+  category: ["tvShows", "romance", "latestReleases"],
+  description: "Kabir is a successful writer dating Suhani, who brings calm to his life. As he prepares for...",
+  image: "https://image.tmdb.org/t/p/w400/a8zQAF27Lo7AjWZ8zkFOX8d4OLG.jpg",
+  banner: "https://m.media-amazon.com/images/S/pv-target-images/971049c676f05d45863ff88f8813a3a9d561da7d134e4ab181fc415682aa96e9._SX1920_FMavif_PQ65_.jpg",
+
+  seasons: [
+  {
+    seasonNumber: 1,
+
+    qualities: [
+
+    { name: "480p", size: "840MB", hubcloud: "https://hubcloud.ist/drive/tz5lqrqoukufcvr", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/e83df48b390c65b72d5883aebb6deb35?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T103028Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Ishqa.Ishqa.S01.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=00504ae321aca5f4aff880736c860e529db88c9aeac7e3b71337e6f51ce0acc6" },
+    { name: "720p x264", size: "2GB", hubcloud: "https://hubcloud.ist/drive/tz5lqrqoukufcvr", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/e83df48b390c65b72d5883aebb6deb35?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T103028Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Ishqa.Ishqa.S01.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=00504ae321aca5f4aff880736c860e529db88c9aeac7e3b71337e6f51ce0acc6" },
+    { name: "1080p x264", size: "4.6GB", hubcloud: "https://hubcloud.ist/drive/nvjd4ejvvief7vg", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/16632a3a6ef700e2f6ab7ec1eb1bcf25?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T105858Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Ishqa.Ishqa.S01.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=6427fb800e4ca286f4965c2e158ff01842c994e02b981f3563ec1112ddb86d15" }],
+
+
+
+    episodes: [
+    //Ep 1  
+    {
+      title: "Dare Waala Pyaar",
+      thumbnail: "https://m.media-amazon.com/images/S/pv-target-images/8622a381fc26676dd58a9aba110c45b56ab57ae95afa8c0ae5e723d6c8aa3250._BR-6_AC_SX360_FMavif_PQ65_.jpg",
+      links: {
+        "720p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/aa2bb00ff7a5977b114dfc8fc3c60d84",
+        "1080p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/a9e2f5bee39aa5ca25425eb4f1b233b8"
+      }
+    },
+    //Ep 2  
+    {
+      title: "Khel Khel Mein",
+      thumbnail: "https://m.media-amazon.com/images/S/pv-target-images/459789a799b20f1984d8b40c8de5bd77bcfec58982ae28834e38ea69627f2350._BR-6_AC_SX360_FMavif_PQ65_.jpg",
+      links: {
+        "720p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/f01c0913f9f0369f0811a7eb3b716f0c",
+        "1080p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/d8c541835e1292c8af232aaec9be411f"
+      }
+    },
+    //Ep 3  
+    {
+      title: "Pehla Dare Pehla Ishq",
+      thumbnail: "https://m.media-amazon.com/images/S/pv-target-images/c4254b82d4537a57fa23abd13fd9b658ae5a774da30f652db6bc5e7d35574dd2._BR-6_AC_SX360_FMavif_PQ65_.jpg",
+      links: {
+        "720p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/f749d760a8b66c249c3dda8ba924bed0",
+        "1080p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/22af99833e39945b42eacae65bd8033c"
+      }
+    },
+    //Ep 4  
+    {
+      title: "Dare Accepted",
+      thumbnail: "https://m.media-amazon.com/images/S/pv-target-images/f9e1b99ea15d34afff933c80850a295b93b0533ebf9ec4ddfcb56d891ff13fea._BR-6_AC_SX360_FMavif_PQ65_.jpg",
+      links: {
+        "720p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/e03304df25243adbb31d91415b6c0619",
+        "1080p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/16ad79187246760e86466023e44f22f4"
+      }
+    },
+    //Ep 5  
+    {
+      title: "Ishqa Ishqa",
+      thumbnail: "https://m.media-amazon.com/images/S/pv-target-images/3101447d46daa9348211f60908805ec6fd56ea01f7ecc35be8cac1435ed43526._BR-6_AC_SX360_FMavif_PQ65_.jpg",
+      links: {
+        "720p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/33320f3f1f53d3758d34b1ee68cc2a48",
+        "1080p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/fb2852c2daef1f6ce3ec06b36fb6542d"
+      }
+    },
+    //Ep 6  
+    {
+      title: "Gharwaapsi",
+      thumbnail: "https://m.media-amazon.com/images/S/pv-target-images/5b0fcb2cbb0542ba9180c2450af376e67ce3b671adbcc645527c5519b3c7fbd4._BR-6_AC_SX360_FMavif_PQ65_.jpg",
+      links: {
+        "720p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/51b4420f4ecc63f6d01a62df86d22f3d",
+        "1080p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/369487d706f607c7d7d817eabef380e7"
+      }
+    },
+    //Ep 7  
+    {
+      title: "Das Din",
+      thumbnail: "https://m.media-amazon.com/images/S/pv-target-images/ebd134da586e8ee94c6a1e1d0984e60ee84ffcb6b158b349b28092873295de5d._BR-6_AC_SX360_FMavif_PQ65_.jpg",
+      links: {
+        "720p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/314bf8a043a8108830d978224412d79b",
+        "1080p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/ac48c1ce572963da87a4a2c2e01bdaaf"
+      }
+    },
+    //Ep 8  
+    {
+      title: "Ghar Ki Beti",
+      thumbnail: "https://m.media-amazon.com/images/S/pv-target-images/661d6652c6eb49b57fd63bf76692619d60e26e8e8a2e414312e25bf2d124204c._BR-6_AC_SX360_FMavif_PQ65_.jpg",
+      links: {
+        "720p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/6745c4bf8346bdae35229d5e8abf3364",
+        "1080p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/f5854b5777a9665d63e184b901910664"
+      }
+    },
+    //Ep 9  
+    {
+      title: "Amaanat",
+      thumbnail: "https://m.media-amazon.com/images/S/pv-target-images/7ce72df345eb2cadac5a315db17babc1718d8b543debe086059b20940a4accd3._BR-6_AC_SX360_FMavif_PQ65_.jpg",
+      links: {
+        "720p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/40f3af1713dee77a7a4d94aeb2b60b50",
+        "1080p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/8300634d553e800a1534c7961ac3c0de"
+      }
+    },
+    //Ep 10  
+    {
+      title: "Aakhri Date",
+      thumbnail: "https://m.media-amazon.com/images/S/pv-target-images/d67e0d1a899865c0265ed307a298a5b0f07f36534539243d0018b503e2919b87._BR-6_AC_SX360_FMavif_PQ65_.jpg",
+      links: {
+        "720p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/dde9cd4eb8d78fdece5506040d9ddece",
+        "1080p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/afa0253082f5fdf248b068b33321481d"
+      }
+    }]
+
+
+
+  }]
+
+
+
+
+},
+
+{
   id: "Carrie",
   title: "Carrie",
   year: "2026",
@@ -18389,9 +18560,9 @@ const movies = [
 
     qualities: [
 
-    { name: "480p", size: "1.5GB", hubcloud: "https://hubcloud.ist/drive/ih61hhccchhhcms", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/32e13c4f0bfbc2c9a55186e37e9cf653?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T113303Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Carrie.S01.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=fa6a3b06f41c84a7c6c602dd2d089f2bf43444aaeef7d6ee73c07289a9ee7a1b" },
-    { name: "720p x264", size: "3.9GB", hubcloud: "https://hubcloud.ist/drive/c0rca0ewagj8pej", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/d387c38a8908709421fba91932d4392d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125404Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Carrie.S01.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=2de9c42218050b044814de11035332d8fbd5503b2d3eba0a8db9e5d5ff0eea2c" },
-    { name: "1080p x264", size: "8.7GB", hubcloud: "https://hubcloud.ist/drive/q1qqcqk6cbpx11t", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/f15f703a7318fe96531401e874efb1c9?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T114420Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Carrie.S01.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=5dcbe44cd7b292d25fb29546f8eebbd379b14902205855b38660faa4f5c5bf7d" }],
+    { name: "480p", size: "1.5GB", hubcloud: "https://hubcloud.ist/drive/ih61hhccchhhcms", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/32e13c4f0bfbc2c9a55186e37e9cf653?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120938Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Carrie.S01.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=61c2b4b3f48ec287f3bfdd6a0495561bde9502161de6c99cebf48bf6c35daac4" },
+    { name: "720p x264", size: "3.9GB", hubcloud: "https://hubcloud.ist/drive/c0rca0ewagj8pej", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/d387c38a8908709421fba91932d4392d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T104034Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Carrie.S01.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=059d81523c95909b7b0881874f9ea7d6fc75708cfad6c2f65624817cb28d2576" },
+    { name: "1080p x264", size: "8.7GB", hubcloud: "https://hubcloud.ist/drive/q1qqcqk6cbpx11t", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/f15f703a7318fe96531401e874efb1c9?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T111826Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Carrie.S01.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=93d0c89fbd4517130865cf2167dfdf34884ba5ac3225f8afcfc09fd27e03cf33" }],
 
 
 
@@ -18498,9 +18669,9 @@ const movies = [
 
     qualities: [
 
-    { name: "480p", size: "1.6GB", hubcloud: "https://hubcloud.ist/drive/wqf0wbwqtwqxktx", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/f4ad776235bdfe9c8942e0127a2191ec?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130012Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Lanterns.S01.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=6b4d95907b809b426ab447f9cfd719972c9b85cfc39bb91f6e9bf8dfb98befb5" },
-    { name: "720p x264", size: "4GB", hubcloud: "https://hubcloud.ist/drive/gcgcfuchqhfwwdc", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/03dde1eee8ff3b53c4ece573f76b7daf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T122202Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Lanterns.S01.720p.WEB-DL.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=3e07b1d42f3cab096be9479697b94e131617e084411d3aed324ef6d33fbf3ad1" },
-    { name: "1080p x264", size: "8.5GB", hubcloud: "https://hubcloud.ist/drive/aggmuilnpltlfie", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/ca0a01101810b6f9eb9588caa89f19c1?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125255Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Lanterns.S01.1080p.WEB-DL.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=ea3c08e6c4526f2d50448ef026442b944d2c21d9ff1980b2084d664df329a980" }],
+    { name: "480p", size: "1.6GB", hubcloud: "https://hubcloud.ist/drive/wqf0wbwqtwqxktx", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/f4ad776235bdfe9c8942e0127a2191ec?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T102054Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Lanterns.S01.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=6ba0c90ebee38869693dbc4304da5ed5917efa4761ec0b2fc409826932572a2c" },
+    { name: "720p x264", size: "4GB", hubcloud: "https://hubcloud.ist/drive/gcgcfuchqhfwwdc", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/03dde1eee8ff3b53c4ece573f76b7daf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T110816Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Lanterns.S01.720p.WEB-DL.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=6e7e60ecb178f38282537ac7b00588cf315664113f10c006bb82620be6234965" },
+    { name: "1080p x264", size: "8.5GB", hubcloud: "https://hubcloud.ist/drive/aggmuilnpltlfie", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/ca0a01101810b6f9eb9588caa89f19c1?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121450Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Lanterns.S01.1080p.WEB-DL.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=70c91319c0aa10ea4adb39bec18623af267e4406d08b7788a7ffed82d1fb4f12" }],
 
 
 
@@ -18758,9 +18929,9 @@ const movies = [
 
     qualities: [
 
-    { name: "480p", size: "790MB", hubcloud: "https://hubcloud.ist/drive/sa7htlpt2wrsohz", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/4d4336253f45d46c4fc8d429d6c67fee?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T123114Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Love.S01.480p.WEB-DL.Hindi-Tamil.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=229142dc293e338193e1e443d8663b0be7ff5d73887b4a1e235cd3ede2d15e73" },
-    { name: "720p x264", size: "2GB", hubcloud: "https://hubcloud.ist/drive/adsc0ckuwr0kw48", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/c5ea90ec45cbd089d953a15085cb060e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130002Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Love.S01.720p.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=0d3cbadf0ce7dcee9d73d81e670d123a16de24b337649d2f46334dc000e8e536" },
-    { name: "1080p x264", size: "4.3GB", hubcloud: "https://hubcloud.ist/drive/yzy9y1k4gt9lkzy", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/9cdb7f1e9c70a5d4a921ee34b4b7d6d9?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T111209Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Love.S01.1080p.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=f8238dea8f8b5f1b495d7345db14ee95e57984385ee04c664b9e230ffa5f52b0" }],
+    { name: "480p", size: "790MB", hubcloud: "https://hubcloud.ist/drive/sa7htlpt2wrsohz", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/4d4336253f45d46c4fc8d429d6c67fee?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121000Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Love.S01.480p.WEB-DL.Hindi-Tamil.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=e5fcc9f7d08753ccc7225c18158186854b9d8c8094bd2875e0905e6dee968bbe" },
+    { name: "720p x264", size: "2GB", hubcloud: "https://hubcloud.ist/drive/adsc0ckuwr0kw48", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/c5ea90ec45cbd089d953a15085cb060e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T115903Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Love.S01.720p.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=3b9c9a4922e7504bd68793910aa3ead9d1406fea844e46523f5506181ecce684" },
+    { name: "1080p x264", size: "4.3GB", hubcloud: "https://hubcloud.ist/drive/yzy9y1k4gt9lkzy", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/9cdb7f1e9c70a5d4a921ee34b4b7d6d9?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T114652Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Love.S01.1080p.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=127cc381aabfe139a89190ece009b220dbb2bf6e4a69b88fa002290f02ff295b" }],
 
 
 
@@ -18848,10 +19019,10 @@ const movies = [
 
     qualities: [
 
-    { name: "480p", size: "960MB", hubcloud: "https://hubcloud.ist/drive/qnrtmbzqtfaz1nz", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/015a30a01dc52ca65c68086fef632198?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T113337Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22I.Would.Rather.Die.S01.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=0eced600a75bb83ee9500e6cceab9aa005f53b5797dfd5b9fef79a8ab5cb54e4" },
-    { name: "720p x264", size: "2.4GB", hubcloud: "https://hubcloud.ist/drive/81101ue1sduc14p", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/4edf5b45aa15323c53c9d06b84fb0e0e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130304Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22I.Would.Rather.Die.S01.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=f0a800539e441b53a233a3cafada5bef4e539a659524ada2ab53d6b0332d877a" },
-    { name: "1080p x264", size: "5.4GB", hubcloud: "https://hubcloud.ist/drive/uuq5n06qmbbgxta", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/dffa7da26112936079f465d6788798bd?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T112239Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22I.Would.Rather.Die.S01.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=5a49855e0709f9616f87f6fdae687bb824267c85c644c2fc652613ce634248c2" },
-    { name: "1440p MULTi WEB-DL", size: "18GB", hubcloud: "https://hubcloud.ist/drive/lsn2262glgrkl1w", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/da25e98e104d9675318918e35bfd6b0f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130309Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22I.Would.Rather.Die.S01.1080p.AMZN.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com.zip%22&X-Amz-Signature=b8b5e3aa422dc395b17e8d2ed7fe1329ae3f5c69f93295affaccc39d19544f5a" }],
+    { name: "480p", size: "960MB", hubcloud: "https://hubcloud.ist/drive/qnrtmbzqtfaz1nz", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/015a30a01dc52ca65c68086fef632198?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121742Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22I.Would.Rather.Die.S01.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=fc76f29d4b655b2074f03302b62706a1b221e581d90a591a22c0cff7ae724f44" },
+    { name: "720p x264", size: "2.4GB", hubcloud: "https://hubcloud.ist/drive/81101ue1sduc14p", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/4edf5b45aa15323c53c9d06b84fb0e0e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T105629Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22I.Would.Rather.Die.S01.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=8e38537dd8ecda729133ae26ee5057e17a236e75153f58edc7e5db543971a9f6" },
+    { name: "1080p x264", size: "5.4GB", hubcloud: "https://hubcloud.ist/drive/uuq5n06qmbbgxta", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/dffa7da26112936079f465d6788798bd?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121258Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22I.Would.Rather.Die.S01.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=2b11c0e158331dee37e9b332738a4a3fd92cf6f03d716cb61adeba8bb052c5ed" },
+    { name: "1440p MULTi WEB-DL", size: "18GB", hubcloud: "https://hubcloud.ist/drive/lsn2262glgrkl1w", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/da25e98e104d9675318918e35bfd6b0f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T105448Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22I.Would.Rather.Die.S01.1080p.AMZN.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com.zip%22&X-Amz-Signature=03bb577fd29b697c6a341c6d610e8b3b084662f26acf211310c87ffae753fd6d" }],
 
 
 
@@ -18957,9 +19128,9 @@ const movies = [
 
     qualities: [
 
-    { name: "480p", size: "1.1GB", hubcloud: "https://hubcloud.ist/drive/0xlj1w8aevssel5", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/38aa97d3f3278851e78e730f6b6aaa78?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125712Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Red.Queen.S02.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=142aeff69d549e27e53061240a3edd2943ddbe97764106eafa2a38f4b0c055f5" },
-    { name: "720p x264", size: "2.8GB", hubcloud: "https://hubcloud.ist/drive/jpjzzp11ejjsskf", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/671cefded8cd1c9fcd5d66d0cc52808f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130254Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Red.Queen.S02.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=ccb677d19f18df072b084903b40c1390205d039e4971c65013e2a90212ebfe1b" },
-    { name: "1080p x264", size: "6.2GB", hubcloud: "https://hubcloud.ist/drive/qrrddyc727cr2pz", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/cd1cd5e6c5ecec3e1baaf8cb8a629103?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T123720Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Red.Queen.S02.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=af50cc15645980c27d127b1a81397040f40ba343da5faabec3e32c429b237440" }],
+    { name: "480p", size: "1.1GB", hubcloud: "https://hubcloud.ist/drive/0xlj1w8aevssel5", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/38aa97d3f3278851e78e730f6b6aaa78?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121751Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Red.Queen.S02.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=1e1cc6a2ae32daea381550197ba7ab83baf36f3eba7a6a20a26bccb17535420e" },
+    { name: "720p x264", size: "2.8GB", hubcloud: "https://hubcloud.ist/drive/jpjzzp11ejjsskf", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/671cefded8cd1c9fcd5d66d0cc52808f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T114231Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Red.Queen.S02.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=e20afdd6ba748e12dd9268ace319852978d68aa069d57f289c15940aab3ca92f" },
+    { name: "1080p x264", size: "6.2GB", hubcloud: "https://hubcloud.ist/drive/qrrddyc727cr2pz", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/cd1cd5e6c5ecec3e1baaf8cb8a629103?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T102555Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Red.Queen.S02.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=532d736fda62f528638f2fc8fe9a0a7f2969af7186c279b830a243a605cab780" }],
 
 
 
@@ -19047,9 +19218,9 @@ const movies = [
 
     qualities: [
 
-    { name: "480p", size: "470MB", hubcloud: "https://hubcloud.ist/drive/e400iwsv6vvk1ix", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/1c088361e11cc3bbae9d28a626d43ea1?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T121220Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22East.of.Eden.S01.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=de9ff31bc15ad638c732a58857d12dd2fae08f1b9e54b20b01792e365700d032" },
-    { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/qo1hq4c1jrrcr1e", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/416cd06ce8d0840da6f0c7a85f41434f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T123358Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22East.of.Eden.S01.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=87535bd8c6344c454fa76391530f3252e264ede0931335db4479549308aa611e" },
-    { name: "1080p x264", size: "2.7GB", hubcloud: "https://hubcloud.ist/drive/7x7l16kfz1s7fdc", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/ced6a313b080003ad33fe4f6eb7d9cfb?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130119Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22East.of.Eden.S01.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=272473a2cf20a2c056b6d7ba9c4cd05d1a9c8d3e67a00b77fe938d905f817dc4" }],
+    { name: "480p", size: "470MB", hubcloud: "https://hubcloud.ist/drive/e400iwsv6vvk1ix", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/1c088361e11cc3bbae9d28a626d43ea1?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T114000Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22East.of.Eden.S01.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=e63f68e9a88206f092e8e5704213d7a09d06789f05a9cc14beb7da35ebdc9001" },
+    { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/qo1hq4c1jrrcr1e", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/416cd06ce8d0840da6f0c7a85f41434f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T110851Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22East.of.Eden.S01.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=a4ed9eefaead73947d5c8c2f880402ee3b3f6ef263db4f7cc4ae68cb0fbdaa54" },
+    { name: "1080p x264", size: "2.7GB", hubcloud: "https://hubcloud.ist/drive/7x7l16kfz1s7fdc", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/ced6a313b080003ad33fe4f6eb7d9cfb?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121731Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22East.of.Eden.S01.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=386c20cd3bd890fefd7a12c41f5df707c524eebab893842e334e7f3bde855fe3" }],
 
 
 
@@ -19147,9 +19318,9 @@ const movies = [
 
     qualities: [
 
-    { name: "480p", size: "1.8GB", hubcloud: "https://hubcloud.ist/drive/mwjvzzsllgt7lt7", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/aa54f3f70f3787e3d8629425e22cd951?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T122831Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Medusa.S02.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=c1a99c317a57a42279a5648ed63a4e4dc209d09604a115736092e4829bb113b0" },
-    { name: "720p x264", size: "4.4GB", hubcloud: "https://hubcloud.ist/drive/ipoix1llnz1k7e9", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/46dc9ea61dce3d09ff010e5ebb09f9ad?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T120809Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Medusa.S02.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=ea77543b07a8f2def74a4a69ebdae7fdd84449fc27786793ba78667b5daf6282" },
-    { name: "1080p x264", size: "9.8GB", hubcloud: "https://hubcloud.ist/drive/vb0bj1oosxnnbef", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/a6a53b5aac503e8a0d6bc9c46735d135?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T121042Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Medusa.S02.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=70fee21b3cfcf1ab63db0a23684ebfd8a9bba721a8f16de79fa65e567affb9be" }],
+    { name: "480p", size: "1.8GB", hubcloud: "https://hubcloud.ist/drive/mwjvzzsllgt7lt7", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/aa54f3f70f3787e3d8629425e22cd951?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121147Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Medusa.S02.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=23990c956c659329dfd1319f0dd5cbf07b545c224e4159954f07baf1fc900ffa" },
+    { name: "720p x264", size: "4.4GB", hubcloud: "https://hubcloud.ist/drive/ipoix1llnz1k7e9", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/46dc9ea61dce3d09ff010e5ebb09f9ad?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121805Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Medusa.S02.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=42fa1231c889781791ccc82332cf3b5c7c1612e40d7a54bbdc68911336a8c323" },
+    { name: "1080p x264", size: "9.8GB", hubcloud: "https://hubcloud.ist/drive/vb0bj1oosxnnbef", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/a6a53b5aac503e8a0d6bc9c46735d135?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T111514Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Medusa.S02.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=ec5220cc32da3748954938993a83e2b77f02b1bf7c8a29e32e1344ce66d0eaca" }],
 
 
 
@@ -19291,9 +19462,9 @@ const movies = [
 
     qualities: [
 
-    { name: "480p", size: "1GB", hubcloud: "https://hubcloud.ist/drive/qfrafa1ifoi4yq4", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/80ee516532d6577d3d3826ea70c1c869?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T122545Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dupahiya.S02.480p.Hindi.WEB-DL.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=27137a7004b864de5859eb6e88e801d4e7a4c0dea0b0449b0bcab70c3cedbb7b" },
-    { name: "720p x264", size: "2.6GB", hubcloud: "https://hubcloud.ist/drive/1y1qesyg1ssyn2f", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/e21b6d1f7ff6a775565992683718ac72?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T115633Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dupahiya.S02.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=a0c8d413ae812993bb133eae4f5cd7d213e99d084a52ad2ff968c606f9a1aae9" },
-    { name: "1080p x264", size: "6.2GB", hubcloud: "https://hubcloud.ist/drive/azvhnfgbafxnwna", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/7141ca25d7d1e8a29a13119c9a2797f0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T115704Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dupahiya.S02.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=ff931db803f3f04111196b7884dc9f98a5242488103d5f2042a9029c53789c1c" }],
+    { name: "480p", size: "1GB", hubcloud: "https://hubcloud.ist/drive/qfrafa1ifoi4yq4", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/80ee516532d6577d3d3826ea70c1c869?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T115521Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dupahiya.S02.480p.Hindi.WEB-DL.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=a34fb63f17c70a966de0a09015f8226be4fca593f75eae59a0908f16ae1e2473" },
+    { name: "720p x264", size: "2.6GB", hubcloud: "https://hubcloud.ist/drive/1y1qesyg1ssyn2f", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/e21b6d1f7ff6a775565992683718ac72?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T114912Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dupahiya.S02.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=57dff1bf37224d860f223ff1060fac556bd4633cc0aeba5432fa4f090ef6bc71" },
+    { name: "1080p x264", size: "6.2GB", hubcloud: "https://hubcloud.ist/drive/azvhnfgbafxnwna", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/7141ca25d7d1e8a29a13119c9a2797f0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T114929Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Dupahiya.S02.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=a6768bf0e137cc6b04dc5dd2bf145010ee2a000563e0f2b189552b16d1ecd16c" }],
 
 
 
@@ -19399,10 +19570,10 @@ const movies = [
 
     qualities: [
 
-    { name: "480p", size: "1.1GB", hubcloud: "https://hubcloud.ist/drive/tfd4htyc2iciify", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/dd4cc7d2de82a3d7315e6c9b8a7e6ce6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T114313Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Hunkkaar.The.Roar.S01.720p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=7ea3c7fde33315bdaababef66094ae59a750c1b53ccab78af3f246176355f556" },
-    { name: "720p x264", size: "3.1GB", hubcloud: "https://hubcloud.ist/drive/tfd4htyc2iciify", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/dd4cc7d2de82a3d7315e6c9b8a7e6ce6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T114313Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Hunkkaar.The.Roar.S01.720p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=7ea3c7fde33315bdaababef66094ae59a750c1b53ccab78af3f246176355f556" },
-    { name: "1080p x264", size: "6.8GB", hubcloud: "https://hubcloud.ist/drive/oyctj6dwwpwwkpp", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b2bd55ae9f78a2c27526d3a103b5f713?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T111139Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Hunkkaar.The.Roar.S01.1080p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=fa4aaf4b41b2459473d65405522b96d2049861ba43ba50420099b0d3b8cc521b" },
-    { name: "1440p MULTi WEB-DL", size: "8.9GB", hubcloud: "https://hubcloud.ist/drive/mtarzmdxrl6odkc", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/53668bf71c983ea945617259db521886?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125846Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Hunkkaar.The.Roar.S01.1080p.JHS.WEB-DL.Hindi.DDPA5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=ced5f924205b6f4a91aab3681fd0b9a4a9a9353a0e52239dce3656fba0363020" }],
+    { name: "480p", size: "1.1GB", hubcloud: "https://hubcloud.ist/drive/tfd4htyc2iciify", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/dd4cc7d2de82a3d7315e6c9b8a7e6ce6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T111856Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Hunkkaar.The.Roar.S01.720p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=1e9eb45db28d8412287ada2ed3f81c6f9cd1f3dff69545ee133dbfdf8db786a1" },
+    { name: "720p x264", size: "3.1GB", hubcloud: "https://hubcloud.ist/drive/tfd4htyc2iciify", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/dd4cc7d2de82a3d7315e6c9b8a7e6ce6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T111856Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Hunkkaar.The.Roar.S01.720p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=1e9eb45db28d8412287ada2ed3f81c6f9cd1f3dff69545ee133dbfdf8db786a1" },
+    { name: "1080p x264", size: "6.8GB", hubcloud: "https://hubcloud.ist/drive/oyctj6dwwpwwkpp", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b2bd55ae9f78a2c27526d3a103b5f713?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T114848Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Hunkkaar.The.Roar.S01.1080p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=ae944dad534882f252189d1c96122f6ef5e41df744c217e10aa4e550eb19b71e" },
+    { name: "1440p MULTi WEB-DL", size: "8.9GB", hubcloud: "https://hubcloud.ist/drive/mtarzmdxrl6odkc", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/53668bf71c983ea945617259db521886?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121821Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Hunkkaar.The.Roar.S01.1080p.JHS.WEB-DL.Hindi.DDPA5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=8acf5f8ce0b5eea940e0e075bb19ead5cb5c9186ce3d046246df1d1678795d1b" }],
 
 
 
@@ -19490,9 +19661,9 @@ const movies = [
 
     qualities: [
 
-    { name: "480p", size: "960MB", hubcloud: "https://hubcloud.ist/drive/kpfyutzbhfdassh", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/41db8e9571c25e06b53e668f71604178?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T112236Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Shaque.Trust.No.One.S01.480p.Hindi.WEB-DL.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=d01f6292ff1f12c7b78d1a5a5cf2f9a8088168c829d541bee2c459ba134538cc" },
-    { name: "720p x264", size: "2.3GB", hubcloud: "https://hubcloud.ist/drive/uvma7pjpncbw7cj", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/8af5b5a3b9732b94228a3b721d877fdc?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T122813Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Shaque.Trust.No.One.S01.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=7639917442f1d4c695a6e9a20f6fbbb8b16f39cc14112e0dacae80015191cb3c" },
-    { name: "1080p x264", size: "5.3GB", hubcloud: "https://hubcloud.ist/drive/4chhkqqq5qq5hc3", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/ba9e7240ca0d76841caa75787fb0f6fc?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125807Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Shaque.Trust.No.One.S01.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=b96228dc4f7f3b09f189e1eae409eead30a45c7884568036880a811dcc2864a9" }],
+    { name: "480p", size: "960MB", hubcloud: "https://hubcloud.ist/drive/kpfyutzbhfdassh", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/41db8e9571c25e06b53e668f71604178?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T105630Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Shaque.Trust.No.One.S01.480p.Hindi.WEB-DL.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=e6feed0590213f3a37199e97bb91f52b08955b08d6de238bf4b336ed9868cdce" },
+    { name: "720p x264", size: "2.3GB", hubcloud: "https://hubcloud.ist/drive/uvma7pjpncbw7cj", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/8af5b5a3b9732b94228a3b721d877fdc?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T102628Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Shaque.Trust.No.One.S01.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=022f69335a34f2e74e3297b73f0a259050a8b0e46ec5cac880b3ce5df7990f5a" },
+    { name: "1080p x264", size: "5.3GB", hubcloud: "https://hubcloud.ist/drive/4chhkqqq5qq5hc3", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/ba9e7240ca0d76841caa75787fb0f6fc?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121828Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Shaque.Trust.No.One.S01.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=e816cd195a5b043dcd95b22c29043e444b76a01d49f0406de136137b99611bbd" }],
 
 
 
@@ -19589,10 +19760,10 @@ const movies = [
 
     qualities: [
 
-    { name: "480p", size: "470MB", hubcloud: "https://hubcloud.ist/drive/yldgrffuf2zqrz1", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/5f83dfe214ca4a8d920434918b185bb2?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130353Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Stranger.Things.Tales.From.85.S02.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=eebf1bae8bd03e46497396f865cc9ea63fa3db5ba475a2e69db9da065bccad88" },
-    { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/yldgrffuf2zqrz1", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/5f83dfe214ca4a8d920434918b185bb2?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130353Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Stranger.Things.Tales.From.85.S02.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=eebf1bae8bd03e46497396f865cc9ea63fa3db5ba475a2e69db9da065bccad88" },
-    { name: "1080p x264", size: "2.7GB", hubcloud: "https://hubcloud.ist/drive/yhd1lba5ltawcmp", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/bea2aa63ce5f5a6f6ea4d5838a1022b6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T112502Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Stranger.Things.Tales.From.85.S02.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=745978f5156f75a549a364120fa914a4ec6fa7a0aed8c4cac1e98acc86e1dfa8" },
-    { name: "1440p MULTi WEB-DL", size: "5GB", hubcloud: "https://hubcloud.ist/drive/meacysmsv8hsm8y", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/15c12bf8cfda6b46c7c580f9b4c7f898?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130400Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Stranger.Things.Tales.From.85.S02.1080p.NF.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com.zip%22&X-Amz-Signature=5c09749934e5d018ed0fd72639278d2bde64b395282223b0a57194609662b985" }],
+    { name: "480p", size: "470MB", hubcloud: "https://hubcloud.ist/drive/yldgrffuf2zqrz1", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/5f83dfe214ca4a8d920434918b185bb2?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121831Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Stranger.Things.Tales.From.85.S02.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=522b10d5ce5d1486e037425b9f9e27ce72891df35bda4bed0e6e31476d076d38" },
+    { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/yldgrffuf2zqrz1", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/5f83dfe214ca4a8d920434918b185bb2?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121831Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Stranger.Things.Tales.From.85.S02.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=522b10d5ce5d1486e037425b9f9e27ce72891df35bda4bed0e6e31476d076d38" },
+    { name: "1080p x264", size: "2.7GB", hubcloud: "https://hubcloud.ist/drive/yhd1lba5ltawcmp", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/bea2aa63ce5f5a6f6ea4d5838a1022b6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121835Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Stranger.Things.Tales.From.85.S02.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=72ad26418bb5fb79dc5f0a537bfb5b607be9f5fe1b7f113eb47856e045830537" },
+    { name: "1440p MULTi WEB-DL", size: "5GB", hubcloud: "https://hubcloud.ist/drive/meacysmsv8hsm8y", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/15c12bf8cfda6b46c7c580f9b4c7f898?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121838Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Stranger.Things.Tales.From.85.S02.1080p.NF.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com.zip%22&X-Amz-Signature=5277913ba43b97de8f23cf5d95a9db558a5c9d6c972f67e5eb6a6bb69b77a28c" }],
 
 
 
@@ -19698,10 +19869,10 @@ const movies = [
 
     qualities: [
 
-    { name: "480p", size: "1.7GB", hubcloud: "https://hubcloud.ist/drive/b3wloumlrkl8fko", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/e8fb6b77ae2f33ed23d53f1fc1f9c80a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130404Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Scandal.S01.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=15437a340687ab1310e84d9233872d7a270d39d57b3900f2ef1cd71f00ad60b4" },
-    { name: "720p x264", size: "4.4GB", hubcloud: "https://hubcloud.ist/drive/3tfvqty8d1hdo8q", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/3c5efb9fd14274d9616a2b42cf919948?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T113848Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Scandal.S01.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=cf6b64f48cba97bf8e94a78e690b801363d2eaee86a2c23731cfdebb1b340455" },
-    { name: "1080p x264", size: "9.2GB", hubcloud: "https://hubcloud.ist/drive/7cfrpmsk7b1xsu1", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/f68f4cde3cfc87591258b005789d35e8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130408Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Scandal.S01.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=e95118dede3b4fc3ac7161ffa77210f3cde2b17554c56f17e667af1ca54ef040" },
-    { name: "1440p MULTi WEB-DL", size: "21.5GB", hubcloud: "https://hubcloud.ist/drive/5b2xntywbs3qvcc", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/aaae312838f43c20509d186c50028c48?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130411Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Scandal.S01.1080p.NF.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com.zip%22&X-Amz-Signature=0c3013348f2e9ef348cfbf0475db27ef2a7b94aee41d650d6dac4cf207b41521" }],
+    { name: "480p", size: "1.7GB", hubcloud: "https://hubcloud.ist/drive/b3wloumlrkl8fko", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/e8fb6b77ae2f33ed23d53f1fc1f9c80a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121840Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Scandal.S01.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=863c9e3483796ceaa110fb21c205fecc90f20b95f33af7cd75e69dcd4a2f0dcb" },
+    { name: "720p x264", size: "4.4GB", hubcloud: "https://hubcloud.ist/drive/3tfvqty8d1hdo8q", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/3c5efb9fd14274d9616a2b42cf919948?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T102450Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Scandal.S01.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=f35a23d7f8e87c08e718e7433c55c712c8e7b31a67c00788a8bb32a0c3129f16" },
+    { name: "1080p x264", size: "9.2GB", hubcloud: "https://hubcloud.ist/drive/7cfrpmsk7b1xsu1", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/f68f4cde3cfc87591258b005789d35e8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T111646Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Scandal.S01.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=3020cb500b9d00800bbf0df5805555ad3e24cc98a975c7f5c49304a565e656a6" },
+    { name: "1440p MULTi WEB-DL", size: "21.5GB", hubcloud: "https://hubcloud.ist/drive/5b2xntywbs3qvcc", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/aaae312838f43c20509d186c50028c48?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T115621Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Scandal.S01.1080p.NF.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com.zip%22&X-Amz-Signature=f182f1abec6ddcaa66a36e2f8f0104b3628a061ab71d07624ef8369e15160d9a" }],
 
 
 
@@ -19807,10 +19978,10 @@ const movies = [
 
     qualities: [
 
-    { name: "480p", size: "1.5GB", hubcloud: "https://hubcloud.ist/drive/mrqohqecqdkxbbj", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/c1bba5e39e507710b1424e44d2945b5c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130414Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Monster.The.Lizzie.Borden.Story.S01.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=679a979fccaf7a30bcbc1dc3aff954acb7bcc7e9534e71c06be1c84620f1fcdc" },
-    { name: "720p x264", size: "3.7GB", hubcloud: "https://hubcloud.ist/drive/ggecfmtev1uu8ga", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/80f5b0b574905003e961cce9b9c14dc5?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130417Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Monster.The.Lizzie.Borden.Story.S01.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=43cbff456100f6ff48b96cf8d9002107cea728bdb74de6ab55028f2e3920f11f" },
-    { name: "1080p x264", size: "8GB", hubcloud: "https://hubcloud.ist/drive/4ir5x5xifpt1ntt", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/d8c70afb5df3e328db2c807e11cacf82?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T124740Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Monster.The.Lizzie.Borden.Story.S01.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=96488e55f3ca5720e1163ee3b8055c50e789b5e0c6f9d2d7e3c5fcba93b2a250" },
-    { name: "1440p MULTi WEB-DL", size: "24.5GB", hubcloud: "https://hubcloud.ist/drive/tzriwbbftt2sbt2", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/159db7239f10bd02b5c3cc07072f1e7f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130421Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Monster.The.Lizzie.Borden.Story.S01.1080p.NF.WEB-DL.Multi.DDP5.1.Atmos.H.264-4kHdHub.Com.zip%22&X-Amz-Signature=954d15453479ef6e4b92c34a5d870eb17c962e0b2963c4aa049f1da9135111c3" }],
+    { name: "480p", size: "1.5GB", hubcloud: "https://hubcloud.ist/drive/mrqohqecqdkxbbj", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/c1bba5e39e507710b1424e44d2945b5c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T111108Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Monster.The.Lizzie.Borden.Story.S01.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=023320fa5b7c37df9967cf30c80a0e7c93e95deb57cb021eb88f4c9a0967d298" },
+    { name: "720p x264", size: "3.7GB", hubcloud: "https://hubcloud.ist/drive/ggecfmtev1uu8ga", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/80f5b0b574905003e961cce9b9c14dc5?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T110519Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Monster.The.Lizzie.Borden.Story.S01.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=61c25d3ba3134cb970705b0e30c2862fdbb5e8de5cb4c390637df4088c0b2991" },
+    { name: "1080p x264", size: "8GB", hubcloud: "https://hubcloud.ist/drive/4ir5x5xifpt1ntt", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/d8c70afb5df3e328db2c807e11cacf82?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121854Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Monster.The.Lizzie.Borden.Story.S01.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=fa928d449bd639acc5bb51b620b127abe7b03358ebd3c3b7092a02db897087de" },
+    { name: "1440p MULTi WEB-DL", size: "24.5GB", hubcloud: "https://hubcloud.ist/drive/tzriwbbftt2sbt2", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/159db7239f10bd02b5c3cc07072f1e7f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121857Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Monster.The.Lizzie.Borden.Story.S01.1080p.NF.WEB-DL.Multi.DDP5.1.Atmos.H.264-4kHdHub.Com.zip%22&X-Amz-Signature=598d20af6f011d05e35e1eb9572eeb573a61f772e9c8fc48199d96cd067c8d84" }],
 
 
 
@@ -19916,10 +20087,10 @@ const movies = [
 
     qualities: [
 
-    { name: "480p", size: "1.5GB", hubcloud: "https://hubcloud.ist/drive/5gwmzyikcrb8rgi", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/9d51d035160afcd78d209b3fb769243b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T122954Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Neagley.S01.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=4bde540b4ca42e02f59809cb451f021be2784709949844889c7c47c12fe170ef" },
-    { name: "720p x264", size: "3.7GB", hubcloud: "https://hubcloud.ist/drive/xeddhdh3hkj2ruk", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/c6c6976c62d936eb6bc8752ac477a7b1?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T112513Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Neagley.S01.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=7a618f614383b9515a73fe9b08d334163cdc5ee578fb3c760bc5576363eb2d88" },
-    { name: "1080p x264", size: "8GB", hubcloud: "https://hubcloud.ist/drive/5ylpu1fmyyw500a", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/58869d43fb1c29e17cee9f4c107d5af5?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T115009Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Neagley.S01.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=686e721d1c385343fff3611acbc47402bb4f4f1d59168075f1e3ae6008943757" },
-    { name: "1440p MULTi WEB-DL", size: "28.3GB", hubcloud: "https://hubcloud.ist/drive/b2ctoply7izxg7y", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/6601263390d61f89a130e05b2c5918b8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T115043Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Neagley.S01.1080p.AMZN.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com.zip%22&X-Amz-Signature=60efa8049bcaf67c7fe19a763ca8bb114da0a7a9a1229abde1ac98cfeb113cb8" }],
+    { name: "480p", size: "1.5GB", hubcloud: "https://hubcloud.ist/drive/5gwmzyikcrb8rgi", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/9d51d035160afcd78d209b3fb769243b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T105831Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Neagley.S01.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=a960849f3fa2fc214b0e43338604b3e1f6c77cddce333f2e13da73f312f73c61" },
+    { name: "720p x264", size: "3.7GB", hubcloud: "https://hubcloud.ist/drive/xeddhdh3hkj2ruk", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/c6c6976c62d936eb6bc8752ac477a7b1?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121903Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Neagley.S01.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=3dc23f4cadc9f6a20ad1b8fdb186e1e5fa8481165316d005456dd576af75b7f7" },
+    { name: "1080p x264", size: "8GB", hubcloud: "https://hubcloud.ist/drive/5ylpu1fmyyw500a", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/58869d43fb1c29e17cee9f4c107d5af5?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T115052Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Neagley.S01.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=af4b57630be41d3167743d472afdeaec7e2d435d3cda1313839bf93abdc9bf08" },
+    { name: "1440p MULTi WEB-DL", size: "28.3GB", hubcloud: "https://hubcloud.ist/drive/b2ctoply7izxg7y", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/6601263390d61f89a130e05b2c5918b8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121908Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Neagley.S01.1080p.AMZN.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com.zip%22&X-Amz-Signature=a4e00d1d0eb99264ce9ed48b5ada01a5d2aeff8cf6a478261aa8f8529d94a434" }],
 
 
 
@@ -20025,10 +20196,10 @@ const movies = [
 
     qualities: [
 
-    { name: "480p", size: "930MB", hubcloud: "https://hubcloud.ist/drive/kxu1c1ckftjk4uu", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/05476662eb6749095ebf94386cc8c4c7?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T122028Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Waiting.Hai.S01.480p.Hindi.WEB-DL.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=f826a300f220190f9ed05d5c035e1f5ca6f87cf9f51878d91a51d9d8adfa6975" },
-    { name: "720p x264", size: "2.5GB", hubcloud: "https://hubcloud.ist/drive/vlkhw1d11gpfkdv", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/7519541054b27cafef64466195e40aaf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T115231Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Waiting.Hai.S01.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=f9ca868e3e5867c016eb0d8b9d6a77b28af37f024faf6a7e106a898cfbdd2263" },
-    { name: "1080p x264", size: "5.2GB", hubcloud: "https://hubcloud.ist/drive/pup2pa21vsusle5", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/217c534e52201347153445dc31cfbd88?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130437Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Waiting.Hai.S01.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=1252e33b77a40c2dc58f95276e4388e206e8f6cf35fd73b35d3ec805f784121a" },
-    { name: "1440p MULTi WEB-DL", size: "16.5GB", hubcloud: "https://hubcloud.ist/drive/yqiiyqkbiytyrsw", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/fa810a2a49a5db4ed04899e57613ac6e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130440Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Waiting.Hai.S01.1080p.AMZN.WEB-DL.Hindi.DDP5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=5d0f562af39b60b1ea2686eaf43642824534f9e8212750887cdd83b7594d58c9" }],
+    { name: "480p", size: "930MB", hubcloud: "https://hubcloud.ist/drive/kxu1c1ckftjk4uu", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/05476662eb6749095ebf94386cc8c4c7?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121910Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Waiting.Hai.S01.480p.Hindi.WEB-DL.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=b98ef9c30efea498e08ecc6eb4cabd85cea698212187005a7148b9ea29b6e512" },
+    { name: "720p x264", size: "2.5GB", hubcloud: "https://hubcloud.ist/drive/vlkhw1d11gpfkdv", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/7519541054b27cafef64466195e40aaf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T114350Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Waiting.Hai.S01.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=9d8a9c17c72108fc4e3d32fa1e0a1c0d8bea97e008e604a447dabf10b63250ff" },
+    { name: "1080p x264", size: "5.2GB", hubcloud: "https://hubcloud.ist/drive/pup2pa21vsusle5", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/217c534e52201347153445dc31cfbd88?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T111931Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Waiting.Hai.S01.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=578d2b60d0626bdbe36f892ae38db105659d1b79739ad4d2aa3ee2031ad90600" },
+    { name: "1440p MULTi WEB-DL", size: "16.5GB", hubcloud: "https://hubcloud.ist/drive/yqiiyqkbiytyrsw", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/fa810a2a49a5db4ed04899e57613ac6e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T111011Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Waiting.Hai.S01.1080p.AMZN.WEB-DL.Hindi.DDP5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=09a7ff93fd13858082253a0d0acbb4eea61f6a86c3ce1df5f12fba0e33922e89" }],
 
 
 
@@ -20126,10 +20297,10 @@ const movies = [
 
     qualities: [
 
-    { name: "480p", size: "1.4GB", hubcloud: "https://hubcloud.ist/drive/a5knfnpyx14zl5z", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/9f356e17273133712ecdfd399133dc36?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T115726Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Reacher.S04.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=1150670127f7b565dc237ecc5abb39ea72eaeb1f216393e017c5c0977c0a4d11" },
-    { name: "720p x264", size: "3.5GB", hubcloud: "https://hubcloud.ist/drive/qacl1aaeloax4gs", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/cdf5defd06eb7d5eeba449fb42de2147?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T122305Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Reacher.S04.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=0b13f2a2a8423b66e415630bbc14c5fbaaa39825ef903d95eed3513d920c654f" },
-    { name: "1080p x264", size: "7.6GB", hubcloud: "https://hubcloud.ist/drive/awle8cgwo2tl2pm", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/11eb0d8915857af548c38232efbf09f7?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T120748Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Reacher.S04.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=7908b863a771ff7d14d7df5046921c5d5923a6ca77c3f0eabc3080292077347f" },
-    { name: "1440p MULTi WEB-DL", size: "25GB", hubcloud: "https://hubcloud.ist/drive/nqqqqhud12sfhgh", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/9b7389b51f41c68e7e97bafe63a15dce?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T123423Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Reacher.S04.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.Atmos.H.264-4kHdHub.Com.zip%22&X-Amz-Signature=8669e0e52b91472717060380eda640b982b47b7439f2abcf1ce69229e6c9027e" }],
+    { name: "480p", size: "1.4GB", hubcloud: "https://hubcloud.ist/drive/a5knfnpyx14zl5z", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/9f356e17273133712ecdfd399133dc36?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121653Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Reacher.S04.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=ed431048e7d97a9bca5100e6746c70a1544a421e35adc74473e2f383e880d59b" },
+    { name: "720p x264", size: "3.5GB", hubcloud: "https://hubcloud.ist/drive/qacl1aaeloax4gs", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/cdf5defd06eb7d5eeba449fb42de2147?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T115348Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Reacher.S04.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=3a80f461b334944e378c36c2ee1b6bdb1299d67bccc87b2f29dfd1b5116b210b" },
+    { name: "1080p x264", size: "7.6GB", hubcloud: "https://hubcloud.ist/drive/awle8cgwo2tl2pm", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/11eb0d8915857af548c38232efbf09f7?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120709Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Reacher.S04.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=48bf30e2c0fe7d82ded78a56f00c07a2475904dcb377ed5be96f811bbe405911" },
+    { name: "1440p MULTi WEB-DL", size: "25GB", hubcloud: "https://hubcloud.ist/drive/nqqqqhud12sfhgh", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/9b7389b51f41c68e7e97bafe63a15dce?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T110023Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Reacher.S04.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.Atmos.H.264-4kHdHub.Com.zip%22&X-Amz-Signature=b448eeb64a08315a384f1d34d42890d509558bda9ace99b7939267238d5d769d" }],
 
 
 
@@ -20210,10 +20381,10 @@ const movies = [
 
     qualities: [
 
-    { name: "480p", size: "1.7GB", hubcloud: "https://hubcloud.ist/drive/ch1snrncohc71sm", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/fcbd860265f68b1725e6c3ba210775dd?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130451Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Fauda.S05.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=5ce6135f4c0aede7bb8c1a2a638fec85e714869d3411a17c9837efefb3cbf2d7" },
-    { name: "720p x264", size: "4.3GB", hubcloud: "https://hubcloud.ist/drive/0ikau0bahaiplkj", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/156623c4002c840f35c8a77d104d08cc?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T112011Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Fauda.S05.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=d07f831d7a9b6662c209b7d73c41834b32252adbed8e39670f839a059d1718ae" },
-    { name: "1080p x264", size: "9.4GB", hubcloud: "https://hubcloud.ist/drive/aepzztezeglevrg", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/9a96cc791ee44930f061b36ed55b2c60?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130456Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Fauda.S05.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=7d5248600dd0dd31eec584a02ac4dfa522a54b22ef48641635eca1689669d322" },
-    { name: "1440p MULTi WEB-DL", size: "22.8GB", hubcloud: "https://hubcloud.ist/drive/2x7bgz118ng712n", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/3749f78721d2f7eff931bbd5eb1a36a6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130459Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Fauda.S05.1080p.NF.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com.zip%22&X-Amz-Signature=84090fd74357c1b4da01a5a8d252c17bf3af3d450890ed4624299c9940b75c9f" }],
+    { name: "480p", size: "1.7GB", hubcloud: "https://hubcloud.ist/drive/ch1snrncohc71sm", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/fcbd860265f68b1725e6c3ba210775dd?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121927Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Fauda.S05.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=4a3bf51b66a9483d1a84a3c8e4a776a5259d37449cde4b1a8b7595b6e02b7457" },
+    { name: "720p x264", size: "4.3GB", hubcloud: "https://hubcloud.ist/drive/0ikau0bahaiplkj", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/156623c4002c840f35c8a77d104d08cc?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T110805Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Fauda.S05.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=fc2234c2d81d73f08657063508959ed21877dcde08bf46003b56474e6f6cd321" },
+    { name: "1080p x264", size: "9.4GB", hubcloud: "https://hubcloud.ist/drive/aepzztezeglevrg", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/9a96cc791ee44930f061b36ed55b2c60?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T114739Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Fauda.S05.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=4c231191151caa2b08fe519c3077017b0f6a323d0c1115150b764f7f633242ee" },
+    { name: "1440p MULTi WEB-DL", size: "22.8GB", hubcloud: "https://hubcloud.ist/drive/2x7bgz118ng712n", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/3749f78721d2f7eff931bbd5eb1a36a6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121934Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Fauda.S05.1080p.NF.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com.zip%22&X-Amz-Signature=89e167e336a670b07d3f95963eb9a029815c3d42aa8c773297bef945dd4d09a9" }],
 
 
 
@@ -20346,11 +20517,11 @@ const movies = [
 
     qualities: [
 
-    { name: "480p", size: "1.4GB", hubcloud: "https://hubcloud.cx/drive/4oa4mazjooaamcl", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/ede4ec62644ecf9c9d61527588bf5050?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130501Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Revolutionaries.S01.480p.Hindi.WEB-DL.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=9c4d603fec0c0fc6c7e93ea8c0c1345ad452450a4b022c3d64a9bacd2687f886" },
-    { name: "720p x264", size: "3.6GB", hubcloud: "https://hubcloud.cx/drive/acazdljmglkl6p6", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/dec8510c6f0855baa7622aa8a34590a6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125555Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Revolutionaries.S01.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=54fc00d6f6cb2ce9f28f4913f80ee2b7cf80536c4bb81ea05a76819a9798f7cc" },
-    { name: "1080p x264", size: "8.4GB", hubcloud: "https://hubcloud.cx/drive/pycldwlpcedvsyk", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/b64f77b29d589371f0ce57ffaf4b6713?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125408Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Revolutionaries.S01.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=7ad7661217d4744b8b505ec68877fdfc3a2d289e80d58a70b5d4b7adf0627a4d" },
-    { name: "1440p MULTi WEB-DL", size: "25.4GB", hubcloud: "https://hubcloud.cx/drive/a6d09zl6ybd6lzg", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/cd9b0f91218c95eb67cf67854fc5171b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130509Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Revolutionaries.S01.1080p.AMZN.WEB-DL.Hindi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv.zip%22&X-Amz-Signature=a678ca231fd6491482b5e866dcaaac9e39442fa489261d1dcb9d6d62a4c9c0f3" },
-    { name: "4K[2160p]", size: "45GB", hubcloud: "https://hubcloud.cx/drive/zznjzyymhch16vz", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/727b9590204bff77864cce9d152cf188?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T114915Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Revolutionaries.S01.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms.zip%22&X-Amz-Signature=8fec599426694e801fd6872e3222f30c53af2c79318fc58ceb1c68fdb577ce9c" }],
+    { name: "480p", size: "1.4GB", hubcloud: "https://hubcloud.cx/drive/4oa4mazjooaamcl", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/ede4ec62644ecf9c9d61527588bf5050?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T111021Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Revolutionaries.S01.480p.Hindi.WEB-DL.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=0568889bcd03d3b0d33645ea658815fd93689b3680192008f8cd341e4efbc20b" },
+    { name: "720p x264", size: "3.6GB", hubcloud: "https://hubcloud.cx/drive/acazdljmglkl6p6", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/dec8510c6f0855baa7622aa8a34590a6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T110001Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Revolutionaries.S01.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=755fa03a6b73d2fe24c2e3eb9a34e1c2cb0e6a47639ee7c33ea940bd998546bc" },
+    { name: "1080p x264", size: "8.4GB", hubcloud: "https://hubcloud.cx/drive/pycldwlpcedvsyk", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/b64f77b29d589371f0ce57ffaf4b6713?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121941Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Revolutionaries.S01.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=41ab7e4ca710f2c89252c0ec40aa378f98fd5b7bfa91c278534f97fd025e9c54" },
+    { name: "1440p MULTi WEB-DL", size: "25.4GB", hubcloud: "https://hubcloud.cx/drive/a6d09zl6ybd6lzg", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/cd9b0f91218c95eb67cf67854fc5171b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121944Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Revolutionaries.S01.1080p.AMZN.WEB-DL.Hindi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv.zip%22&X-Amz-Signature=524ed2024ce0cc4f0eb16a5fb1cbc3214363718e61684c56641ff1df33daa984" },
+    { name: "4K[2160p]", size: "45GB", hubcloud: "https://hubcloud.cx/drive/zznjzyymhch16vz", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/727b9590204bff77864cce9d152cf188?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T103458Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Revolutionaries.S01.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms.zip%22&X-Amz-Signature=b0617e076fa58edf2cce4369c0724e5405419ae829ad239a43b15e078dceefeb" }],
 
 
 
@@ -20456,10 +20627,10 @@ const movies = [
 
     qualities: [
 
-    { name: "480p", size: "1.6GB", hubcloud: "https://hubcloud.cx/drive/fvvmrkzrty1mitn", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/25b0fb5c5141a267ce54a47be0bbce08?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T112417Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02.480p.Hindi.WEB-DL.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=08afa7ebbb325f432118b537cdd84e758b52ab7c52c50ab237ee1a3dd8fa9ce1" },
-    { name: "720p x264", size: "3.9GB", hubcloud: "https://hubcloud.cx/drive/ty4bn1ts4qxhnqx", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/4b0bddb8143d4d219a2fb42613e59fda?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125548Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=e3d6adcd0e9edc5d792bd1e65da5fd9b8b31cf28a2f7dfc92e48b355fe6c83ac" },
-    { name: "1080p x264", size: "8.9GB", hubcloud: "https://hubcloud.cx/drive/gqlhgeqexfcaxqc", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/70cfa12c1c998a57639ce492cfe4f3f5?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T123430Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=85c9829e95dd8e7c0f23dd99c728f3234f71f38bba7b472ae8c8f69019605ce9" },
-    { name: "1440p MULTi WEB-DL", size: "15.3GB", hubcloud: "https://hubcloud.cx/drive/r5rrhr5whrr6ewy", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/1dbee1c1eb98e83f470368fbad01d8b3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130521Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02.1080p.AMZN.WEB-DL.Hindi.DDP5.1.H.264-HDHub4u.Ms.zip%22&X-Amz-Signature=a7b360fab0bbe1f6e50d0567edff3a748def82d273f59e9854c853d36c383438" }],
+    { name: "480p", size: "1.6GB", hubcloud: "https://hubcloud.cx/drive/fvvmrkzrty1mitn", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/25b0fb5c5141a267ce54a47be0bbce08?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121949Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02.480p.Hindi.WEB-DL.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=b4b65ef33f5a7ca63e5cf266ff4cc367d4ec4f7418982ad90f290e71bcf63634" },
+    { name: "720p x264", size: "3.9GB", hubcloud: "https://hubcloud.cx/drive/ty4bn1ts4qxhnqx", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/4b0bddb8143d4d219a2fb42613e59fda?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121952Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=48bed183d8a7b987f6bbb1de9c2d16ddd8a4fbb023d4eb070b055264c7126c86" },
+    { name: "1080p x264", size: "8.9GB", hubcloud: "https://hubcloud.cx/drive/gqlhgeqexfcaxqc", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/70cfa12c1c998a57639ce492cfe4f3f5?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T112703Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=24bbd7a239009bfa4f09771ed36adb20891ee30fe722e1c240ca1a3fa8ec9b62" },
+    { name: "1440p MULTi WEB-DL", size: "15.3GB", hubcloud: "https://hubcloud.cx/drive/r5rrhr5whrr6ewy", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/1dbee1c1eb98e83f470368fbad01d8b3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121959Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02.1080p.AMZN.WEB-DL.Hindi.DDP5.1.H.264-HDHub4u.Ms.zip%22&X-Amz-Signature=a9c4028e4df6077eef99d8ef03a81fa3d149e2fd5f2b3449d718389b322c6d17" }],
 
 
 
@@ -20473,7 +20644,7 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/t1v81omfw0rg1zs"
       },
       links: {
-        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/d48c2a6dcf4030a1d26399abf0820e1b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130523Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E01.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=7df27c2fa5986bd8e7dbcf17bb2022fcb78a8f4919bbc6e3ff2a742f7be91ca9"
+        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/d48c2a6dcf4030a1d26399abf0820e1b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122002Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E01.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=48bfc9153d15ee58508b89ee77f9d09483a81a5441206dc61b7cd2ae94b13eee"
       }
     },
     //Ep 2  
@@ -20485,7 +20656,7 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/4wm4w3nq1sshge3"
       },
       links: {
-        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/496b34e81fddb5fbf9a5545dafc1b6ad?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130526Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E02.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=406f3790b330b8bede48009e579713c2df4724f21cbec605f90812ecc0f410f3"
+        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/496b34e81fddb5fbf9a5545dafc1b6ad?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122005Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E02.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=45155d34a22d33f34a46f7236ffada2bc70bf70bd593e6be5dfef2046994bdf7"
       }
     },
     //Ep 3  
@@ -20497,7 +20668,7 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/fmwjjhxa1nxih1u"
       },
       links: {
-        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/485ab8133978fc2e070b66fe1346a978?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130529Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E03.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=8d1f7af68d73af9c1ccc38d7edc5fcbfa1f53cb3e4b8dcff9a1fe8bdae18eec2"
+        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/485ab8133978fc2e070b66fe1346a978?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122008Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E03.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=b197425a34bc02df844d03764567c4620bfe742a7d0c24f3fe84d41523312c62"
       }
     },
     //Ep 4  
@@ -20510,7 +20681,7 @@ const movies = [
       },
       links: {
         "720p": "",
-        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/ba184fdeee4bdcdea8b7be1aae8d1432?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T110858Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E04.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=3c39be898a2579358a7423a2994cf346eb7b2d73551b6714464ffd6b488836be"
+        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/ba184fdeee4bdcdea8b7be1aae8d1432?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122012Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E04.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=ad7096bda44057c94b517e69b22ace42cf2000ee0c6459f558ce08a29aff500f"
       }
     },
     //Ep 5  
@@ -20522,7 +20693,7 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/6trkrurrutk785c"
       },
       links: {
-        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/21ed422683f626dcc043724159720d4b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T110929Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E05.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=7c455bec1eaf22bf1a01397cf7e64876ceaa5f44e43ef84cb49986f72d8a25fb"
+        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/21ed422683f626dcc043724159720d4b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122015Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E05.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=61fcc66029936ba8e82bad46dd39a6507a485a927d8b38a396b446ba1c2239cd"
       }
     },
     //Ep 6  
@@ -20534,7 +20705,7 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/jjayk3fjczvjj5g"
       },
       links: {
-        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/37f14666d9b1b24e5106e6dfaebd4cab?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130536Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E06.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=0cf3427953a51cd870857c9fdb82c15c8afaa394a5f5efe6068f12f0d0ac75cb"
+        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/37f14666d9b1b24e5106e6dfaebd4cab?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122018Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E06.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=9cca241413e825bd3564de38f5147d460c5352eae5ce27d43f261dcd93de7dae"
       }
     },
     //Ep 7  
@@ -20546,7 +20717,7 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/vs6tllxuuvh9oos"
       },
       links: {
-        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/465b22dfa758b015768981433b12ba8a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T115310Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E07.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=b7d8ddf7a2805152a652b84d13d386b830fc0eb0c3729d7a51457fac53a1bf8e"
+        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/465b22dfa758b015768981433b12ba8a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122021Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E07.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=66a24f4c251c387baf71cdb98d0e132656d43a6cde7b4c3d208560187b194a1b"
       }
     },
     //Ep 8  
@@ -20558,7 +20729,7 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/ddwivvcdpmpd1vv"
       },
       links: {
-        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/880e03329fc661cbbedd0c056356c6ca?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T115346Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E08.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=068f6bbf1bd4688747a0b88c117f6924bccf75c7e80b8762eb6d936e91e8171e"
+        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/880e03329fc661cbbedd0c056356c6ca?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122024Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E08.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=620c99b589bcc1afb970e47c3ac0834e016331f2c2e443f7d91291bf85d90439"
       }
     },
     //Ep 9  
@@ -20570,7 +20741,7 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/pynzmulafjfmovf"
       },
       links: {
-        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/2bdf38b287160e25d78f922e33045935?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T112443Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E09.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=e7a77cc8a0ae5bf8093ed4e2a639d916248f3a48bfacdab3899ac95fca2b3a88"
+        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/2bdf38b287160e25d78f922e33045935?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122027Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E09.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=28ecdf718e7911211683f5cc5664bd6724d8cdca21d629013fd408ad8cbf0a60"
       }
     },
     //Ep 10  
@@ -20582,7 +20753,7 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/kuucwed5w9qsq5h"
       },
       links: {
-        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/f21095f1921daa11d59f43179515d476?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T114126Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E10.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=a9243bc63c1db771aa84f933369e0db01cdd6f55eb1a54e6f3420ec3d2acc604"
+        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/f21095f1921daa11d59f43179515d476?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122029Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E10.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=a835c408f5e7f562507b3761eff0ddbf469e3e89dbf8df504c440de4b23b4990"
       }
     },
     //Ep 11  
@@ -20594,7 +20765,7 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/alrwlwd6f7j1bvp"
       },
       links: {
-        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/fa62fa7f49ef6ad91f29b5bcc2a1fbf6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T122710Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E11.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=fed92c7ec1fd18b545387c4b2b340400f6cb6176f634dbcd50551ac5a4e1411b"
+        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/fa62fa7f49ef6ad91f29b5bcc2a1fbf6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122032Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E11.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=fdf61b9d07d8d496cb33968e54ba34f4fe81b9a56642b4d0369530ac77061e8b"
       }
     },
     //Ep 12  
@@ -20606,7 +20777,7 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/w5pgw6g15jw2y62"
       },
       links: {
-        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/8281818ecc72c687955aef40909e7290?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T120656Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E12.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=9bdadc16ba32c4f395b6ab3ce38d29f5c5b56b1f6aea726c1731bb7f0c7bd9a9"
+        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/8281818ecc72c687955aef40909e7290?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122035Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E12.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=363c18e02aacedc8a028bd40dfbb69cd2ac591c636e2e4c04533c135dfaa7de3"
       }
     },
     //Ep 13  
@@ -20618,7 +20789,7 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/9zl3zvhjramrlly"
       },
       links: {
-        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/0beff584f4b001089ba17a170ff83239?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T121628Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E13.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=f55c8ceb5a98a7c11dbbed8c71c451b31cec0721a385e530c02ef0d2812d9f73"
+        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/0beff584f4b001089ba17a170ff83239?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122038Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E13.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=a71cdc23bc43267361f62e04abb0e71f5ecf5cd4bfee40f4f292a6c7ecaf7c3a"
       }
     },
     //Ep 14  
@@ -20630,7 +20801,7 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/xmzjqccyfmbgkyv"
       },
       links: {
-        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/5f7ad8ae25a1c1bcea4b380f1e8adcf4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130555Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E14.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=0229e93b6cb2942b89a45d3a8dd9f160fca8bcc166db829c07044fbc6fc5da3b"
+        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/5f7ad8ae25a1c1bcea4b380f1e8adcf4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122040Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E14.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=6fdd73c24ea2463c4ad8c58a7c4fbbafe907e6872bb258a2ae9d7e0136940ba2"
       }
     },
     //Ep 15  
@@ -20642,7 +20813,7 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/2snp1tzaicwc1cm"
       },
       links: {
-        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/c10fa4b3692da50295ff0f9bed37fdd0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130557Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E15.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=b5c41e7db7cd5821dfc35eedea17cad986f6da62953b4bf958545fd7950f3fee"
+        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/c10fa4b3692da50295ff0f9bed37fdd0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122043Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E15.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=ecaaa986ec91e7d8fc560948de0bb8f1abd9a41be9a6af07a27e6a71f22a6c48"
       }
     },
     //Ep 16  
@@ -20654,7 +20825,7 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/wtlcb3bm5mfwvde"
       },
       links: {
-        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/8e51da2caa2243ffb13d3f46d5bc4720?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130600Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E16.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=47dbaced480da1bf9644e2889894eda0a3247ce8adcf45218b15bb64643c9a7c"
+        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/8e51da2caa2243ffb13d3f46d5bc4720?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122046Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E16.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=8491dce2e9325d104eb60ba8c591e584f90db174a68d35ce8b398d1acf6569b2"
       }
     },
     //Ep 17  
@@ -20666,7 +20837,7 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/1f91jxxx8jwo8tx"
       },
       links: {
-        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/c6570e5a727627d6686e8b921e1fcc51?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130105Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E17.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=1fe5de26ffe7020f2a3c7b75d306943b94f8afe7b0431c432125310a0ee17bdc"
+        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/c6570e5a727627d6686e8b921e1fcc51?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122048Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E17.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=4c17cbeef2bc5b3106af583b53063f8b035a8c3cd6893784b48dc2b9dde891c8"
       }
     },
     //Ep 18  
@@ -20678,7 +20849,7 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/gglektob3tbf9g1"
       },
       links: {
-        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/bc7f2c493f2998c8b89c95543ea1cb01?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130605Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E18.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=c245265230def06ed387f862053a4120c09e00c172405ff29e83317e347fdcd0"
+        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/bc7f2c493f2998c8b89c95543ea1cb01?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122051Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E18.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=d2084fcebf08914bf0e83af0801a34c150ac57924a9be5704012e872e840d372"
       }
     },
     //Ep 19  
@@ -20690,7 +20861,7 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/uhhzv6w57z7tdq1"
       },
       links: {
-        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/df7590b0d9d13435eb50ce5331e9a6a1?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130608Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E19.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=9bf2e2ed6013d3f97a6866d9d76c82e5a503196d89d88389f96dc8d0381ba328"
+        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/df7590b0d9d13435eb50ce5331e9a6a1?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122054Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E19.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=98d82a42aca470ba4df943d9be6e8e85a78851f571246ca2f2f4dc809c54c700"
       }
     },
     //Ep 20  
@@ -20702,7 +20873,7 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/pri0qnpdos0o66d"
       },
       links: {
-        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/a43fee2f79b30423c0f20065f7b58673?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130611Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E20.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=b5e0f5bbe6f7c7124d93eb8cd905ed10a066ea8212eaaafbf17fbd8adff73c7e"
+        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/a43fee2f79b30423c0f20065f7b58673?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122057Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Heartbeats.Pyaar.Aur.Armaan.S02E20.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=b7130fcc6a74d5c7e3aa8e2a8d65d68c06abc9eac494577a51a46d9969f3f457"
       }
     }]
 
@@ -20734,10 +20905,10 @@ const movies = [
 
     qualities: [
 
-    { name: "480p", size: "750MB", hubcloud: "https://hubcloud.cx/drive/1czw1xz11jtzsqj", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/e25da388c9b0ffe2a1dfc857b6ba36da?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T113558Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Chumbak.S01.E01-E08.480p.Hindi.WEB-DL.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=349bcf31c87dd47ac66b59d5972e17837c1688245cbfa71f9f784adca5692ade" },
-    { name: "720p x264", size: "1.8GB", hubcloud: "https://hubcloud.cx/drive/dv1xhxmp1tbtt3o", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/dcaa01c94f62495bcda8d3cc5b001cc8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T123057Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Chumbak.S01.E01-E08.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=10b9d1a46c3469e4c2066c46ea96356bc9128adfce3cea203e1b5df9e1c639ae" },
-    { name: "1080p x264", size: "4.1GB", hubcloud: "https://hubcloud.cx/drive/znnvffqnqrfvfcd", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/4684edc09fe1cccf8f855703f86557da?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125829Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Chumbak.S01.E01-E08.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=158a5601a388b3c1c0e9126d13143d310e4b477fa6f4c8e2fd1b8864dd6b5649" },
-    { name: "1440p MULTi WEB-DL", size: "9.9GB", hubcloud: "https://hubcloud.cx/drive/usyve0pibufp1dg", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/5436b78c4d7a08e9e47c13cce5bc28c8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130621Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Chumbak.S01.E01-E08.1080p.NF.WEB-DL.Hindi-Tamil-Telugu.DDPA5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=dfc16d459ef2a5392de2a6498618ff3ed3008a0994c4f2698fbd2bae8f41d29b" }],
+    { name: "480p", size: "750MB", hubcloud: "https://hubcloud.cx/drive/1czw1xz11jtzsqj", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/e25da388c9b0ffe2a1dfc857b6ba36da?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121720Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Chumbak.S01.E01-E08.480p.Hindi.WEB-DL.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=a049a7bcec66d270fdff4837e8515bdfd36ebfee9094fe9acd9bbea76f06ad31" },
+    { name: "720p x264", size: "1.8GB", hubcloud: "https://hubcloud.cx/drive/dv1xhxmp1tbtt3o", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/dcaa01c94f62495bcda8d3cc5b001cc8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121435Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Chumbak.S01.E01-E08.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=cc69ef07fb1e4ad72b9faaf6b0156b5ac632c643964f959fc6428c3991a08f3a" },
+    { name: "1080p x264", size: "4.1GB", hubcloud: "https://hubcloud.cx/drive/znnvffqnqrfvfcd", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/4684edc09fe1cccf8f855703f86557da?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T115819Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Chumbak.S01.E01-E08.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=39e7deb8bda71fa57ec08e0d12c45b12266a7be4ee7ac1961b82b5f0e2666846" },
+    { name: "1440p MULTi WEB-DL", size: "9.9GB", hubcloud: "https://hubcloud.cx/drive/usyve0pibufp1dg", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/5436b78c4d7a08e9e47c13cce5bc28c8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120055Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Chumbak.S01.E01-E08.1080p.NF.WEB-DL.Hindi-Tamil-Telugu.DDPA5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=ff041c65cf6c032b7cb9ddf684a814222e5010016ce9a6ccf63891c31263af7f" }],
 
 
 
@@ -20843,11 +21014,11 @@ const movies = [
 
     qualities: [
 
-    { name: "480p", size: "1.8GB", hubcloud: "https://hubcloud.cx/drive/6eeetne1r6avru1", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/da350f3547576b962fee9cdc820a4f96?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T111621Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22MobLand.S01.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=6178d217b167f4b0606b55c3dcf1fdbed19659b03102f14d3dbfc83cbb73c2e4" },
-    { name: "720p x264", size: "4.5GB", hubcloud: "https://hubcloud.cx/drive/6aoqojom6jgqfrg", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/2fee7c001d56ec32d6bbb6df88fe9d75?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130626Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22MobLand.S01.720p.WEB-DL.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=7cb59d9e3eea5eb70ac1eabdb9da05e4d40e523ac8d06b4cc9041296291d68e5" },
-    { name: "1080p x264", size: "9.5GB", hubcloud: "https://hubcloud.cx/drive/hwfo55xsao5551c", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/73e42eff23b585125955e2bc6059cde8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T123015Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22MobLand.S01.1080p.WEB-DL.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=993d61f4e7684dc6624b7a1dabd828c780e062f76bae970ac797e56124b5a45c" },
-    { name: "1440p MULTi WEB-DL", size: "35.7GB", hubcloud: "https://hubcloud.cx/drive/8yh2q42k1kbb1c0", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a16a209c6ec716e53d2b7d69790b4637?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T111724Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22MobLand.S01.1080p.ATV.WEB-DL.Hindi.AAC2.0.English.DDP5.1.H.264-4KHDHub.com.zip%22&X-Amz-Signature=c9877dc10250726ce99ac07b08bdebe36c3304e4d743cc78db156e947f740e7c" },
-    { name: "4K[2160p]", size: "71.3GB", hubcloud: "https://hubcloud.cx/drive/oogihqlvq87ndzw", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/43f2b62e7068c53c26788e3638bd825b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130634Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22MobLand.S01.2160p.ATV.WEB-DL.Hindi.AAC2.0.English.DDP5.1.H.265-4KHDHub.com.zip%22&X-Amz-Signature=6a94a059163272b36d4f5d09497d6fc44883af902c18e54d3f88e8afbd545861" }],
+    { name: "480p", size: "1.8GB", hubcloud: "https://hubcloud.cx/drive/6eeetne1r6avru1", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/da350f3547576b962fee9cdc820a4f96?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T102449Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22MobLand.S01.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=2f0d7bc5f5f70463f4c27e757b0b7e898cff05165cadabe47d2c3fa721748f16" },
+    { name: "720p x264", size: "4.5GB", hubcloud: "https://hubcloud.cx/drive/6aoqojom6jgqfrg", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/2fee7c001d56ec32d6bbb6df88fe9d75?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T112727Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22MobLand.S01.720p.WEB-DL.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=6b2ca12515b763f56f3add201889edce06a78d89fefe9eeffa45fd574373f9c2" },
+    { name: "1080p x264", size: "9.5GB", hubcloud: "https://hubcloud.cx/drive/hwfo55xsao5551c", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/73e42eff23b585125955e2bc6059cde8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T112529Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22MobLand.S01.1080p.WEB-DL.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=0d76ee6e6d0547ece4977a35c3fa23c5d098d8923daa8b0babc63bb523d4f5c7" },
+    { name: "1440p MULTi WEB-DL", size: "35.7GB", hubcloud: "https://hubcloud.cx/drive/8yh2q42k1kbb1c0", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a16a209c6ec716e53d2b7d69790b4637?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121044Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22MobLand.S01.1080p.ATV.WEB-DL.Hindi.AAC2.0.English.DDP5.1.H.264-4KHDHub.com.zip%22&X-Amz-Signature=989ed319d18d15022a77deaa3255b90fc9a18fa1151c4cd25a5c2a3bc0cc8465" },
+    { name: "4K[2160p]", size: "71.3GB", hubcloud: "https://hubcloud.cx/drive/oogihqlvq87ndzw", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/43f2b62e7068c53c26788e3638bd825b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122118Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22MobLand.S01.2160p.ATV.WEB-DL.Hindi.AAC2.0.English.DDP5.1.H.265-4KHDHub.com.zip%22&X-Amz-Signature=5c6f5691aac8af3a0e4d530fd29e543dcc4f14ad4e99090cb2400b7bf0573dd5" }],
 
 
 
@@ -21024,10 +21195,10 @@ const movies = [
 
     qualities: [
 
-    { name: "480p", size: "4.3GB", hubcloud: "https://hubcloud.cx/drive/ejrnpc1uxeprjmj", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/e2129878279e9259b59778908a921e09?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130637Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Thukra.Ke.Mera.Pyaar.S02.480p.Hindi.DS4K.WEB-DL.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=b3dd68efca6cc01a86c4510148742936360ba8de1e93f9cb4f511880934eb09e" },
-    { name: "720p HEVC", size: "6.9GB", hubcloud: "https://hubcloud.cx/drive/eigzkemaohcfmdo", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/1cf9d2f5e30b310be04f7ceadc3d2f80?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T114928Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Thukra.Ke.Mera.Pyaar.S02.720p.HEVC.Hindi.DS4K.WEB-DL.5.1.ESub.x265-HDHub4u.Ms.zip%22&X-Amz-Signature=ebb35102ed477b073ec3c6f56cb6bc0edd3c75315f5c2c0999e0f0d6762f11a6" },
-    { name: "720p x264", size: "10.4GB", hubcloud: "https://hubcloud.cx/drive/vu9kpdwwqhttpwv", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/7507c9ab920eb555aa41f42872ad4b55?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T110829Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Thukra.Ke.Mera.Pyaar.S02.720p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=54674271ad35d500f01184e5e50996c6798e79466b18c9f991e9fec5318c9a53" },
-    { name: "1080p x264", size: "22.7GB", hubcloud: "https://hubcloud.cx/drive/7mcc27m71ccks9m", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b585445d95fec58d3badb7e0d53420d1?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125737Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Thukra.Ke.Mera.Pyaar.S02.1080p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=4ca5d7889ed9d5f18839a0c22c1fbae8781e5f5eb65a511364849c0bb82df7c5" }],
+    { name: "480p", size: "4.3GB", hubcloud: "https://hubcloud.cx/drive/ejrnpc1uxeprjmj", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/e2129878279e9259b59778908a921e09?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122120Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Thukra.Ke.Mera.Pyaar.S02.480p.Hindi.DS4K.WEB-DL.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=c2a8e856b66932f698d9f69b9c2a2966f5d39905e1d1cee758816620b01b3465" },
+    { name: "720p HEVC", size: "6.9GB", hubcloud: "https://hubcloud.cx/drive/eigzkemaohcfmdo", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/1cf9d2f5e30b310be04f7ceadc3d2f80?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121311Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Thukra.Ke.Mera.Pyaar.S02.720p.HEVC.Hindi.DS4K.WEB-DL.5.1.ESub.x265-HDHub4u.Ms.zip%22&X-Amz-Signature=3152a6630e48465b5d184a79d4f3ba93d4beb312c05349dbb3f70abe2ecede34" },
+    { name: "720p x264", size: "10.4GB", hubcloud: "https://hubcloud.cx/drive/vu9kpdwwqhttpwv", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/7507c9ab920eb555aa41f42872ad4b55?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121303Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Thukra.Ke.Mera.Pyaar.S02.720p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=08010ad30eadaaa5d2fbf86f0bd3b485b76217abbfaf1369842deaeba6a9def4" },
+    { name: "1080p x264", size: "22.7GB", hubcloud: "https://hubcloud.cx/drive/7mcc27m71ccks9m", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b585445d95fec58d3badb7e0d53420d1?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122127Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Thukra.Ke.Mera.Pyaar.S02.1080p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=d54411e9444cb244276f9d94cbe2a25efd95c54f895bc4baead2f97b71bb33bd" }],
 
 
 
@@ -21358,13 +21529,13 @@ const movies = [
 
     qualities: [
 
-    { name: "480p", size: "1.4GB", hubcloud: "https://hubcloud.cx/drive/iet41uatrpiyyre", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/316d024a1cda3c7b05b49cd10304e62a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130648Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Gentlemen.S01.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=f837773baa38d2fb990c1b93a41c4ec64911394dacc6b2ca6cbb1ad30b27d049" },
-    { name: "720p 10Bit HEVC", size: "2.2GB", hubcloud: "https://hubcloud.cx/drive/algf6ulx52y5ana", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/39053c9854d2455d6c65b69dc03b2592?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T121554Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Gentlemen.S01.720p.10Bit.WEB-DL.Hindi.5.1-English.HEVC.x265-HDHub4u.Ms.zip%22&X-Amz-Signature=4f9f953c987823e2f0cf655e0809ca360e7d5acc85f129474e7a771cd8d26cdc" },
-    { name: "720p x264", size: "3.7GB", hubcloud: "https://hubcloud.cx/drive/yy90hbp6srrfp9b", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/9de481e646b8c4906cfbcacfa6f542ef?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T114420Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Gentlemen.S01.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=9b8472c0f7588c2e00083fbcbda3c0ccf9f8e8a895567d608eb1cef825d48d4c" },
-    { name: "1080p 10Bit HEVC", size: "5.2GB", hubcloud: "https://hubcloud.cx/drive/y1kslltkpsl2h4h", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/fdbb31b707e5370aeb005239bb5594bb?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130656Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Gentlemen.S01.1080p.10Bit.WEB-DL.Hindi.5.1-English.5.1.HEVC.x265-HDHub4u.Ms.zip%22&X-Amz-Signature=d159c3f0dd04643a389452f9ccbe43019042f5dd79033c92942c40dfeb5effb0" },
-    { name: "1080p x264", size: "8GB", hubcloud: "https://hubcloud.cx/drive/dbazkmlmlhdbz8a", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/828034924649f27190ce4201849224a8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130659Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Gentlemen.S01.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=85b066d54c4e99614f90e4c61a951353e5b5b72357e6b3141c19749d10fcb41c" },
+    { name: "480p", size: "1.4GB", hubcloud: "https://hubcloud.cx/drive/iet41uatrpiyyre", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/316d024a1cda3c7b05b49cd10304e62a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122130Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Gentlemen.S01.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=606aa28d0ac33a7fdca336ce10e52e557d488634c22c2b86ca9e916c49df540a" },
+    { name: "720p 10Bit HEVC", size: "2.2GB", hubcloud: "https://hubcloud.cx/drive/algf6ulx52y5ana", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/39053c9854d2455d6c65b69dc03b2592?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T110516Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Gentlemen.S01.720p.10Bit.WEB-DL.Hindi.5.1-English.HEVC.x265-HDHub4u.Ms.zip%22&X-Amz-Signature=11f342a3e8dacb53bba7ecc63bbdbfb7803d8804f689ab893c7edd5b799cc38b" },
+    { name: "720p x264", size: "3.7GB", hubcloud: "https://hubcloud.cx/drive/yy90hbp6srrfp9b", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/9de481e646b8c4906cfbcacfa6f542ef?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122137Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Gentlemen.S01.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=5a5ac9a9112e9b7254505c82a40ed1ab28ea5bb419dd786d82913c9c64ceaadd" },
+    { name: "1080p 10Bit HEVC", size: "5.2GB", hubcloud: "https://hubcloud.cx/drive/y1kslltkpsl2h4h", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/fdbb31b707e5370aeb005239bb5594bb?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120440Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Gentlemen.S01.1080p.10Bit.WEB-DL.Hindi.5.1-English.5.1.HEVC.x265-HDHub4u.Ms.zip%22&X-Amz-Signature=d60929dd308bf580d728ae95fa39693c029ecf6b3d4f966083fe88695c85f2ee" },
+    { name: "1080p x264", size: "8GB", hubcloud: "https://hubcloud.cx/drive/dbazkmlmlhdbz8a", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/828034924649f27190ce4201849224a8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122144Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Gentlemen.S01.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=7a5ff61691aef40e7bd7c7a386997972ead1f51a5f1b60792917637f530e5da4" },
     { name: "1440p MULTi WEB-DL", size: "17.2GB", hubcloud: "https://hubcloud.cx/drive/4nyydvxyyr6xrrn", link: "" },
-    { name: "4K[2160p]", size: "50GB", hubcloud: "https://hubcloud.cx/drive/cpl5jmml8nljwdv", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b05197b7883027b2e69d3091c0acf629?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T114907Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The%20Gentlemen%20S01%202160p%20NF%2010bit%20WEB-DL%20SDR%20HEVC%20%5BHindi%20DDP%205.1%20%2B%20English%20DDP.Atmos%205.1%5D%20H.265%20%28HHWEB-4kHDHub.com%29.rar%22&X-Amz-Signature=d2801b0b61cea8062524b8a7496417ec23c04ce7c92229e69455dbbbd956a2d4" }],
+    { name: "4K[2160p]", size: "50GB", hubcloud: "https://hubcloud.cx/drive/cpl5jmml8nljwdv", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b05197b7883027b2e69d3091c0acf629?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122152Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The%20Gentlemen%20S01%202160p%20NF%2010bit%20WEB-DL%20SDR%20HEVC%20%5BHindi%20DDP%205.1%20%2B%20English%20DDP.Atmos%205.1%5D%20H.265%20%28HHWEB-4kHDHub.com%29.rar%22&X-Amz-Signature=d47986f280c29b42b7abdd753c9530f5929f2265f370001fd4bd742e6c38b761" }],
 
 
 
@@ -21451,13 +21622,13 @@ const movies = [
 
     qualities: [
 
-    { name: "480p", size: "1.6GB", hubcloud: "https://hubcloud.cx/drive/4htrdkektooq4ox", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/39b85530c339ed3484fe2ce55d89392b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130708Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Gentlemen.S02.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=298c17b9cfe46654e3ec2e6c4a5d0eab4916e61566deb195cc0b4d19f76de278" },
+    { name: "480p", size: "1.6GB", hubcloud: "https://hubcloud.cx/drive/4htrdkektooq4ox", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/39b85530c339ed3484fe2ce55d89392b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122156Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Gentlemen.S02.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=5232f78c748dad16cc047804e153386c98981c4d17f8bcb5bf4d8b3779a1ba6d" },
     { name: "720p HEVC", size: "3GB", hubcloud: "", link: "https://hubcloud.cx/drive/lvm1wcijv31ilj1" },
-    { name: "720p x264", size: "1.2GB", hubcloud: "https://hubcloud.cx/drive/ttptppslpqi8sa1", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/f1e325e822aa3501cc90acfc6deaa2c9?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130710Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Gentlemen.S02.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=eaa72dd2675dc479c7f66277434e5074000c7818a14424dd34195d9e1a338ffd" },
-    { name: "1080p HEVC", size: "7.1GB", hubcloud: "https://hubcloud.cx/drive/l1ho0rvopzny1nu", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/0f8b9bd05018546733475f05a990d5b4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T110748Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Gentlemen.S02.1080p.10Bit.WEB-DL.Hindi.5.1-English.5.1.HEVC.x265-HDHub4u.Ms.zip%22&X-Amz-Signature=56ffd1ab39081f75ce428ebcd311cb8081721617fcfd80888c78f59530495852" },
-    { name: "1080p x264", size: "9.2GB", hubcloud: "https://hubcloud.cx/drive/omjkj5qcmzcgqcc", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/994a29bfdc7f30190918ff3e70c1e5ab?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T123112Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Gentlemen.S02.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=3f73bf9fbc547969ad4458eb32853287ef3a7741c234f7a963d375e5a53da81a" },
-    { name: "1440p MULTi WEB-DL", size: "26.7GB", hubcloud: "https://hubcloud.cx/drive/sjenaiwfbw13zsk", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/829c9956b791ba8a8630a639d37eea67?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130718Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Gentlemen.S02.1080p.NF.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com.zip%22&X-Amz-Signature=9595226c8dc0f51c74c4a1749b942d315e64e6e473654f03bc3093bfcf8e817e" },
-    { name: "4K[2160p]", size: "54.7GB", hubcloud: "https://hubcloud.cx/drive/iz5ff91w1g9xypi", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/df043450d0a30710badb9d43b7ada4d7?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130720Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Gentlemen.S02.2160p.NF.WEB-DL.MULTi.DDP5.1.Atmos.H.265-4kHdHub.Com.zip%22&X-Amz-Signature=ab4d222e4ede2fa1c21ee9f529f3d432baf0707830dcbf62861d9de0da17d9a1" }],
+    { name: "720p x264", size: "1.2GB", hubcloud: "https://hubcloud.cx/drive/ttptppslpqi8sa1", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/f1e325e822aa3501cc90acfc6deaa2c9?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122200Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Gentlemen.S02.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=72c48442d3ceb4bbff50563b551e26327cf173cba04b80e471484f61b454f1fe" },
+    { name: "1080p HEVC", size: "7.1GB", hubcloud: "https://hubcloud.cx/drive/l1ho0rvopzny1nu", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/0f8b9bd05018546733475f05a990d5b4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122204Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Gentlemen.S02.1080p.10Bit.WEB-DL.Hindi.5.1-English.5.1.HEVC.x265-HDHub4u.Ms.zip%22&X-Amz-Signature=74c01786bdebef76caabd521baba8da1a37161bc5b9b75c2744c4938e0961610" },
+    { name: "1080p x264", size: "9.2GB", hubcloud: "https://hubcloud.cx/drive/omjkj5qcmzcgqcc", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/994a29bfdc7f30190918ff3e70c1e5ab?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122208Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Gentlemen.S02.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=9143988f9d20e84d638bf619c90319996ed6b7d59ec2bb0e5ec58ea428eb8e0d" },
+    { name: "1440p MULTi WEB-DL", size: "26.7GB", hubcloud: "https://hubcloud.cx/drive/sjenaiwfbw13zsk", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/829c9956b791ba8a8630a639d37eea67?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122211Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Gentlemen.S02.1080p.NF.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com.zip%22&X-Amz-Signature=228e90b76e2bb3cdb99ee867dfdbbab56f961d5bd5694cf96b036215188e76de" },
+    { name: "4K[2160p]", size: "54.7GB", hubcloud: "https://hubcloud.cx/drive/iz5ff91w1g9xypi", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/df043450d0a30710badb9d43b7ada4d7?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122215Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Gentlemen.S02.2160p.NF.WEB-DL.MULTi.DDP5.1.Atmos.H.265-4kHdHub.Com.zip%22&X-Amz-Signature=0890995bb9039bbbfc72e7eab1095a7a364000c198c56799d38d25e5b16fa114" }],
 
 
 
@@ -21563,11 +21734,11 @@ const movies = [
 
     qualities: [
 
-    { name: "480p", size: "1.6GB", hubcloud: "https://hubcloud.cx/drive/1mlyybbzj3rp1lp", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/83e829c043bdcec20624d6a58472018e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125352Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Lovesick.S01.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=2c8b175ef6d0c5af30d726a1984b88704be4067b20a86b3de6d929df5bd52a6d" },
-    { name: "720p x264", size: "4GB", hubcloud: "https://hubcloud.cx/drive/dzihb5lhhiuqdus", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/67b17e12b9b505ffc781c9987a58dc4d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T123735Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Lovesick.S01.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=da2e542a7a67ade9bc4b4f839aec32c55034e9e548902cae661afbb4bcedbf2f" },
-    { name: "1080p x264", size: "8.8GB", hubcloud: "https://hubcloud.cx/drive/1qz5edqzz4eqwy4", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/1f57b26425897193507ed952184d1d22?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130647Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Lovesick.S01.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=dc93cd2d98188ce8b7c06839413cb1eed7e243b66e3217ccacc12b7db660bb41" },
-    { name: "1440p MULTi WEB-DL", size: "20.7GB", hubcloud: "https://hubcloud.cx/drive/ppkt0w9zz1ggr3k", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/2c8b0d80c340a12416a88878ef6d07b8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T120223Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Lovesick.S01.1080p.NF.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com.zip%22&X-Amz-Signature=9dd88bfe3cf9ebd40ddbab79a1f8264012327c310a8ee8a2dee5d7c15e5a1ad1" },
-    { name: "4K[2160p]", size: "51.2GB", hubcloud: "https://hubcloud.cx/drive/do9s9nenjnsb9xt", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/b557a893b8caec5c0e93ab1ce0c4acaa?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T122252Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Lovesick.S01.2160p.NF.WEB-DL.MULTi.DDP5.1.Atmos.H.265-4kHdHub.Com.zip%22&X-Amz-Signature=bedf1ee502aa9180c4c2fe73479ee2942fa9f63bef7c11b11215f15b228be58e" }],
+    { name: "480p", size: "1.6GB", hubcloud: "https://hubcloud.cx/drive/1mlyybbzj3rp1lp", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/83e829c043bdcec20624d6a58472018e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122219Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Lovesick.S01.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=84794de10241566d6255c925870ab2e63ecdb40d7929880e74678f1e046d585f" },
+    { name: "720p x264", size: "4GB", hubcloud: "https://hubcloud.cx/drive/dzihb5lhhiuqdus", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/67b17e12b9b505ffc781c9987a58dc4d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122223Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Lovesick.S01.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=c6c5a8f959a7905ba5954108747ed98dc5c245860c38e553efefa88736277b49" },
+    { name: "1080p x264", size: "8.8GB", hubcloud: "https://hubcloud.cx/drive/1qz5edqzz4eqwy4", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/1f57b26425897193507ed952184d1d22?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122226Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Lovesick.S01.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=ab41c14c0803cd418aefcd3d46113a4846d4b79e60d4f36c035ca9415bbdbf03" },
+    { name: "1440p MULTi WEB-DL", size: "20.7GB", hubcloud: "https://hubcloud.cx/drive/ppkt0w9zz1ggr3k", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/2c8b0d80c340a12416a88878ef6d07b8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122230Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Lovesick.S01.1080p.NF.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com.zip%22&X-Amz-Signature=136548dcb850dbdd6b53bc3f2728264fea4494a2575311671124b1f51ae1314b" },
+    { name: "4K[2160p]", size: "51.2GB", hubcloud: "https://hubcloud.cx/drive/do9s9nenjnsb9xt", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/b557a893b8caec5c0e93ab1ce0c4acaa?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122234Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Lovesick.S01.2160p.NF.WEB-DL.MULTi.DDP5.1.Atmos.H.265-4kHdHub.Com.zip%22&X-Amz-Signature=34d5d43d7395d86bf28edcec15ba72e38e0344558ad96cd5c6025ced723ed8f2" }],
 
 
 
@@ -21665,10 +21836,10 @@ const movies = [
 
     qualities: [
 
-    { name: "480p", size: "2.4GB", hubcloud: "https://hubcloud.cx/drive/jputnx4yj4eppkf", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/d183478e69d4ef002f2a3badae18ba89?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130737Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Traitors.S02.480p.Hindi.WEB-DL.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=cfdbcf29ddead987bca71af507a245eb4622dd34e1e1715efe8e8969ad7ac938" },
-    { name: "720p x264", size: "5.9GB", hubcloud: "https://hubcloud.cx/drive/f1elbrxlanbfdub", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/ae1ae7ee439a65b3615beed1a541477b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130740Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Traitors.S02.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=4e24e7bddefb3616c607449416b0cd6f1103576e6e35253d2d336cd663d9058c" },
-    { name: "1080p x264", size: "13.4GB", hubcloud: "https://hubcloud.cx/drive/dxlfr23tc83ezaw", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/5f31d723f8ee0d828aa5d9276cce8024?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T114407Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Traitors.S02.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=aa35cf38842a60feda976a2bda2ea722b3a2357a974515afeb69f259eb9b5bd8" },
-    { name: "1440p MULTi WEB-DL", size: "43.1GB", hubcloud: "https://hubcloud.cx/drive/lvfgdffgftdoa0e", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/d96fc20368824dd375a8cbc21fd347c2?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130746Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Traitors.S02.1080p.AMZN.WEB-DL.Hindi.DDP5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=2c3fbf02c63f48df83998a8b998abdbe167c380261844fe7607c885a1f2c9b03" }],
+    { name: "480p", size: "2.4GB", hubcloud: "https://hubcloud.cx/drive/jputnx4yj4eppkf", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/d183478e69d4ef002f2a3badae18ba89?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122239Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Traitors.S02.480p.Hindi.WEB-DL.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=ae366c885764f293863ea51719a957258926650cf7fbf045b5c28a413c41e663" },
+    { name: "720p x264", size: "5.9GB", hubcloud: "https://hubcloud.cx/drive/f1elbrxlanbfdub", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/ae1ae7ee439a65b3615beed1a541477b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122242Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Traitors.S02.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=8d5e75d5bd6461ac1e19f10bff130e3b280277eb0746e13162e394aedd64ea4b" },
+    { name: "1080p x264", size: "13.4GB", hubcloud: "https://hubcloud.cx/drive/dxlfr23tc83ezaw", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/5f31d723f8ee0d828aa5d9276cce8024?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122245Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Traitors.S02.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=e0a9bf2cbbcc5027cc1667f52d82c8d047f1a9c02307a14d1474062cdc72be91" },
+    { name: "1440p MULTi WEB-DL", size: "43.1GB", hubcloud: "https://hubcloud.cx/drive/lvfgdffgftdoa0e", link: "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/d96fc20368824dd375a8cbc21fd347c2?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122249Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Traitors.S02.1080p.AMZN.WEB-DL.Hindi.DDP5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=767bc51c174cf390e8c94dcbe04eba5651c0966d82c82a847897e4fe68006224" }],
 
 
 
@@ -21767,11 +21938,11 @@ const movies = [
 
     qualities: [
 
-    { name: "480p", size: "1.9GB", hubcloud: "https://hubcloud.cx/drive/yqczqebcxpfq443", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/79c664a9deeffef0bd2b5668c27f7d20?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T123327Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Silo.S03.480p.English.WEB-DL.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=572f1f7deb194cc1834214ba2d438d63655705cbeecc43e428b1c168f2138153" },
-    { name: "720p x264", size: "4GB", hubcloud: "https://hubcloud.cx/drive/a2hi2j1hdipjyop", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/7c383a70bd8370ba3751865f1e69846c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130752Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Silo.S03.720p.English.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=f25fa637374cefecee93c18a2dc56c4134f03f32f67c8fbf11ec7920e5cb354e" },
-    { name: "1080p x264", size: "7.7GB", hubcloud: "https://hubcloud.cx/drive/s1ueu1zksu7lkk1", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b35287e084a29a2e79399064a9ab6cac?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130755Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Silo.S03.1080p.English.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=608d0bb4033596a0f05acde1256b3a04331f95c4ebfc5f19f45f83d9ea4dc621" },
-    { name: "1440p MULTi WEB-DL", size: "40.8GB", hubcloud: "https://hubcloud.cx/drive/7jqsjjs7sj10j7q", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/e6fe6530895bffbe446a2d843f083c68?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130758Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Silo.2023.S03.1078p.ATV.WEB-DL.DDP5.1.Atmos.H.264-4kHdHub.Com.zip%22&X-Amz-Signature=08d62c0e6f7573668aabcf20c77e5a888be6a53c292c995c5d8bf96c8463d72a" },
-    { name: "4K[2160p]", size: "80.7GB", hubcloud: "https://hubcloud.cx/drive/rwck65adapdcxpg", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/430eb99b4b495cbb5a0ff2aeb399b05f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130801Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Silo.2023.S03.2160p.ATV.WEB-DL.DDP5.1.Atmos.H.265-4kHdHub.Com.zip%22&X-Amz-Signature=727a7d4549d02a34106c2fab6f1c44ef747c0874ea86ace804ff83f96457c3c1" }],
+    { name: "480p", size: "1.9GB", hubcloud: "https://hubcloud.cx/drive/yqczqebcxpfq443", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/79c664a9deeffef0bd2b5668c27f7d20?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122254Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Silo.S03.480p.English.WEB-DL.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=b4934521f3477c9f241f534cfcfdaba17b6883aa53173cf32170f2530e79f1f7" },
+    { name: "720p x264", size: "4GB", hubcloud: "https://hubcloud.cx/drive/a2hi2j1hdipjyop", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/7c383a70bd8370ba3751865f1e69846c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122258Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Silo.S03.720p.English.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=c5238423d8c7aa6113be9da99f91ea5ff73d86ac98d604aa92f6e9b2633d0378" },
+    { name: "1080p x264", size: "7.7GB", hubcloud: "https://hubcloud.cx/drive/s1ueu1zksu7lkk1", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b35287e084a29a2e79399064a9ab6cac?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122302Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Silo.S03.1080p.English.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=d0fb1ba355b8703c8f2e7be56c2817e55006c71c99e44e26baddf79100c76500" },
+    { name: "1440p MULTi WEB-DL", size: "40.8GB", hubcloud: "https://hubcloud.cx/drive/7jqsjjs7sj10j7q", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/e6fe6530895bffbe446a2d843f083c68?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122306Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Silo.2023.S03.1078p.ATV.WEB-DL.DDP5.1.Atmos.H.264-4kHdHub.Com.zip%22&X-Amz-Signature=60c362d185637fc7c65089917094cf0cb01c8b4551da415405ccd7fc4a224c6b" },
+    { name: "4K[2160p]", size: "80.7GB", hubcloud: "https://hubcloud.cx/drive/rwck65adapdcxpg", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/430eb99b4b495cbb5a0ff2aeb399b05f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122309Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Silo.2023.S03.2160p.ATV.WEB-DL.DDP5.1.Atmos.H.265-4kHdHub.Com.zip%22&X-Amz-Signature=ffdac4abd3117f9ac4b7165e513c9a71f6574066fbce7aaee2c3c4222c9dbe59" }],
 
 
 
@@ -21862,12 +22033,12 @@ const movies = [
 
     qualities: [
 
-    { name: "480p", size: "2.1GB", hubcloud: "https://hubcloud.cx/drive/jm11yujlpz2cvs2", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/c5d45e7b9658887ad3a2539f3fde2f3e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125748Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mousetrap.S01.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=178c2fc4e4f741f6e37c508f7b3ca063591d2ff975eff6f24ed9eadb832e0cde" },
-    { name: "720p 10Bit HEVC", size: "3.8GB", hubcloud: "https://hubcloud.cx/drive/okenwspdpxokhxz", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/c3aa8bd2ff8ba25228fe2bddba282241?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T115721Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mousetrap.S01.720p.10Bit.WEB-DL.Hindi.5.1-English.HEVC.x265-HDHub4u.Ms.zip%22&X-Amz-Signature=0d97a5e1d896b28a2e23058a947cba6c6e2c6bc97b637f022d3f7bc4a13d27de" },
-    { name: "720p x264", size: "5.4GB", hubcloud: "https://hubcloud.cx/drive/xtvxfzkxrvxrmct", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/dcd1ce7f82c5a4003a371aa856aea58c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130809Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mousetrap.S01.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=e2f359dc27fa3ac99c05d169bfcbb897c2985b7a2b7fa80478cc8b075b8f89b1" },
-    { name: "1080p x264", size: "11.8GB", hubcloud: "https://hubcloud.cx/drive/vtqatrorv0rtyo3", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/c1a00ac5d8b463f5512d14aaa240af2c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130812Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mousetrap.S01.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=19146f10b002a13ddb1bee9bea275be8fee499c59b04d57f4ade5ee43ec3fcb3" },
-    { name: "1440p MULTi WEB-DL", size: "27.2GB", hubcloud: "https://hubcloud.cx/drive/pqssslvjoxs4cpl", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/cf38f912997ef43f333d726b1419395c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130815Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mousetrap.S01.1080p.NF.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com.zip%22&X-Amz-Signature=db5effc07d5a0106d07534b49b80dcc6be218dd0b06ede547d70ed9fedee3b88" },
-    { name: "4K[2160p]", size: "71.8GB", hubcloud: "https://hubcloud.cx/drive/nz3v8pnagkbaefl", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/088923e608c768c04c96c3a8fc3501bb?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130818Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mousetrap.S01.2160p.NF.WEB-DL.MULTi.DDP5.1.Atmos.H.265-4kHdHub.Com.zip%22&X-Amz-Signature=d34395b4cb385117e449343a0bea44b54021d910e10aec9a5d65d3a23e34eed5" }],
+    { name: "480p", size: "2.1GB", hubcloud: "https://hubcloud.cx/drive/jm11yujlpz2cvs2", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/c5d45e7b9658887ad3a2539f3fde2f3e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122313Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mousetrap.S01.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=5c8b8e5d66149cfce863fdf6f0c935de67facbdcd1947aa1451178aa2cb0149d" },
+    { name: "720p 10Bit HEVC", size: "3.8GB", hubcloud: "https://hubcloud.cx/drive/okenwspdpxokhxz", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/c3aa8bd2ff8ba25228fe2bddba282241?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122317Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mousetrap.S01.720p.10Bit.WEB-DL.Hindi.5.1-English.HEVC.x265-HDHub4u.Ms.zip%22&X-Amz-Signature=542ae891d1e21edec26f3016c56b2ae1bec78dad710ec479e4e120f530ec8677" },
+    { name: "720p x264", size: "5.4GB", hubcloud: "https://hubcloud.cx/drive/xtvxfzkxrvxrmct", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/dcd1ce7f82c5a4003a371aa856aea58c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122320Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mousetrap.S01.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=40ba932aa68efd16148c3fea6f7e46528d873385c9750af7594468633e64a0e8" },
+    { name: "1080p x264", size: "11.8GB", hubcloud: "https://hubcloud.cx/drive/vtqatrorv0rtyo3", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/c1a00ac5d8b463f5512d14aaa240af2c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122324Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mousetrap.S01.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=07b2eb6bcf5a22ad7354950cddd57adfaddd52f55c413a985361e830a4900889" },
+    { name: "1440p MULTi WEB-DL", size: "27.2GB", hubcloud: "https://hubcloud.cx/drive/pqssslvjoxs4cpl", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/cf38f912997ef43f333d726b1419395c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122328Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mousetrap.S01.1080p.NF.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com.zip%22&X-Amz-Signature=ea9c79e18e67a9422f3d4889c98e7a0a3782bd6096f02bca56212f5f7ef7a9de" },
+    { name: "4K[2160p]", size: "71.8GB", hubcloud: "https://hubcloud.cx/drive/nz3v8pnagkbaefl", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/088923e608c768c04c96c3a8fc3501bb?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122331Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mousetrap.S01.2160p.NF.WEB-DL.MULTi.DDP5.1.Atmos.H.265-4kHdHub.Com.zip%22&X-Amz-Signature=0b4e4483267e4429ee5a655bc1da9a7e059249bd0c53649d919031ac22aa24c3" }],
 
 
 
@@ -21995,9 +22166,9 @@ const movies = [
 
     qualities: [
 
-    { name: "720p x264", size: "3.2GB", hubcloud: "https://hubcloud.cx/drive/r3lxlb31p31e1sz", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/2fb7ee00c3f8aad66abe2298bcf7b5e7?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T123247Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01.720p.NF.WEB-DL.Multi.AAC2.0.H.265-4kHdHub.Com.zip%22&X-Amz-Signature=e45e8efbdaa4bdaefdb536857ead2bbe82b038113a47f52bebbb01f210492e55" },
-    { name: "1080p x264", size: "7.5GB", hubcloud: "https://hubcloud.cx/drive/fgean3hvvhbbav1", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/6659d4ef01102cd9b90bf112646544f3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130823Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01.1080p.NF.WEB-DL.Multi.AAC2.0.AV1-4kHdHub.Com.zip%22&X-Amz-Signature=feed36c0875464cc6f57f3c40fbcebca44b83c5621076379cda0aab512d15a11" },
-    { name: "1440p MULTi WEB-DL", size: "10.9GB", hubcloud: "https://hubcloud.cx/drive/z1rygimm4xzwmdn", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/2ca0f59b3c8c89cded027c2a7e1d48fc?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130827Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01.1080p.NF.WEB-DL.Multi.AAC2.0.H.265-4kHdHub.Com.zip%22&X-Amz-Signature=ef2a7819ef480dd4e3783a97f06ba383005eaababb0d2e812540262a38517808" }],
+    { name: "720p x264", size: "3.2GB", hubcloud: "https://hubcloud.cx/drive/r3lxlb31p31e1sz", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/2fb7ee00c3f8aad66abe2298bcf7b5e7?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122335Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01.720p.NF.WEB-DL.Multi.AAC2.0.H.265-4kHdHub.Com.zip%22&X-Amz-Signature=4bc381724cbc10a907206268d5401986869132bffdf1ad04aac81a697c7a2969" },
+    { name: "1080p x264", size: "7.5GB", hubcloud: "https://hubcloud.cx/drive/fgean3hvvhbbav1", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/6659d4ef01102cd9b90bf112646544f3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122338Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01.1080p.NF.WEB-DL.Multi.AAC2.0.AV1-4kHdHub.Com.zip%22&X-Amz-Signature=7569f84d24ea1cbeb697d3faad0067f34613e20958c5508234624abbedc6621e" },
+    { name: "1440p MULTi WEB-DL", size: "10.9GB", hubcloud: "https://hubcloud.cx/drive/z1rygimm4xzwmdn", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/2ca0f59b3c8c89cded027c2a7e1d48fc?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122342Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01.1080p.NF.WEB-DL.Multi.AAC2.0.H.265-4kHdHub.Com.zip%22&X-Amz-Signature=84a95ba75da7cdd8686799ebab1c81fed7fb85bef93ab197bb733c86f993d1eb" }],
 
 
 
@@ -22013,7 +22184,7 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/k1wzea7gktng167"
       },
       links: {
-        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/1510cfdf7a6c56c30547d5d0b592f8b0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130830Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E01.1080p.NF.WEB-DL.Multi.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=73d91bcd05a383a7a009278652b7a4502ef9fbebe4ca9ae7fccf9d2af1b74a2a"
+        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/1510cfdf7a6c56c30547d5d0b592f8b0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122346Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E01.1080p.NF.WEB-DL.Multi.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=eaddeeb74ccafdeb8fbc8ee8036f02ae205c97730e910999e9bd70ed4a96cd29"
       }
     },
     // 2
@@ -22025,7 +22196,7 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/dvk1gdgd7dc43mi"
       },
       links: {
-        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/e84d3504d578e69332c867bf525e71a1?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130833Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E02.1080p.NF.WEB-DL.Multi.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=8698102c71a2811b99e90932f6f250bc9edd173b532f0a135e11710160ffea73"
+        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/e84d3504d578e69332c867bf525e71a1?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122351Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E02.1080p.NF.WEB-DL.Multi.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=23805f7c7aeea73c6b11de4d37dfb495efe18e7e2d549ff695707efdfc664eac"
       }
     },
     // 3
@@ -22037,7 +22208,7 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/zbs1cxhztjc9gjz"
       },
       links: {
-        "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/5669c8775f66ab294361b901ccfd83e6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130836Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E03.1080p.NF.WEB-DL.Multi.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=f640c04562a402831c2eb41f2096e42b62c3d80cf0811c31885cdeee4ac6ceed"
+        "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/5669c8775f66ab294361b901ccfd83e6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122355Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E03.1080p.NF.WEB-DL.Multi.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=50b7425117d2303ef6e5a2f25fa11c4a571d936d319d24ef63b953dffa60ce4d"
       }
     },
     // 4
@@ -22049,7 +22220,7 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/lgspwllpbadzoal"
       },
       links: {
-        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/f52cc390efbd59a5b253c9b283859934?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130840Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E04.1080p.NF.WEB-DL.Multi.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=9f4a5aa835f6f8bc6a7055198cbf1de88db96d3049c14e1d6176ace896ad1fc8"
+        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/f52cc390efbd59a5b253c9b283859934?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122359Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E04.1080p.NF.WEB-DL.Multi.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=e129c59ae4bbc5f20e6dfcdd42b1bf6a9e9d9ea24934802a56c3449b74f59e1f"
       }
     },
     // 5
@@ -22061,7 +22232,7 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/hluahqebl12o1hl"
       },
       links: {
-        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/941ae4df8650b0ae3b9c954591fa0131?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130842Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E05.1080p.NF.WEB-DL.Multi.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=cd41058d7e5f969be621b9b3bcdec57f39bf98ca840f4172508f1dd23d31ed64"
+        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/941ae4df8650b0ae3b9c954591fa0131?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122403Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E05.1080p.NF.WEB-DL.Multi.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=b53e40f7892a98d5715f3daaea1f39a71e65b721b629915856f72ddd48f17ca0"
       }
     },
     // 6
@@ -22073,7 +22244,7 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/eqqw2y7xxxrra1v"
       },
       links: {
-        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/86033c4449a3fdded344a6e0a61cb440?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130845Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E06.1080p.NF.WEB-DL.Multi.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=24a23e2ffc7bf233fb8b7116f8f3a3884b1118aead574235d54c58ab2fedceb5"
+        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/86033c4449a3fdded344a6e0a61cb440?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122407Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E06.1080p.NF.WEB-DL.Multi.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=f7d43f8d4df7385abca2b3d21e88992facd2194fe10056d2e99be8ab5956e710"
       }
     },
     // 7
@@ -22085,7 +22256,7 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/5j1xoaa11acdaj8"
       },
       links: {
-        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/ec07786b71e5e352ac4efb40a50142a2?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130848Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E07.1080p.NF.WEB-DL.Multi.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=809fe213d1f2f664d6f740507dc1039c8c6769d0a211695abff30f51dc8d2b5b"
+        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/ec07786b71e5e352ac4efb40a50142a2?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122411Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E07.1080p.NF.WEB-DL.Multi.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=ca095dd12ef0bf08ac7cc894cbd0ca7b307b8273c1e7e45ac19d5f3e88963114"
       }
     },
     // 8
@@ -22097,7 +22268,7 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/nuz8ncuqcgnzugc"
       },
       links: {
-        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/da9187cf95b7b2246617e1a5ee7d088a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130851Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E08.1080p.NF.WEB-DL.Multi.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=8996690b24401602922b8d661b23e932ab8affc9335d9b5b394eb14cdb56af6e"
+        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/da9187cf95b7b2246617e1a5ee7d088a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122415Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E08.1080p.NF.WEB-DL.Multi.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=3de3044eb27a7b48abbcb5caffa1dbb2f85496b6fdffa4960b1688432f2dbda6"
       }
     },
     // 9
@@ -22109,7 +22280,7 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/zzysw5rjsyldu33"
       },
       links: {
-        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/45c68d6054415deb806823dfa3481196?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130925Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E09.1080p.NF.WEB-DL.Multi.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=2e43306d94bf007e951b990a45eb4ec1b1823e7285685c1abe464d9e6dc6a701"
+        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/45c68d6054415deb806823dfa3481196?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122419Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E09.1080p.NF.WEB-DL.Multi.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=9c1d1374707cead5eccf1d8ab8f97dc65ca826fb01208b8bd15f17c4931b0a3c"
       }
     },
     // 10
@@ -22121,7 +22292,7 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/1rqriwjclrxcmfl"
       },
       links: {
-        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/190877538d7a97d70df22b079ee2bbc6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130930Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E10.1080p.NF.WEB-DL.Multi.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=d66269645686dcb4f0050539429b657e0831cd9a6cfc4ca4850566ea38984137"
+        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/190877538d7a97d70df22b079ee2bbc6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122423Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E10.1080p.NF.WEB-DL.Multi.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=7cf6874cbabe9da2b0d7093a818a976c77e0280cda8adfbb27260d93b99d1e11"
       }
     },
     // 11  
@@ -22133,7 +22304,7 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/b1lzzwylk1lu1le"
       },
       links: {
-        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/ac8814cc7a3930fb931aa4912b604ea4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130933Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E11.1080p.NF.WEB-DL.Multi.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=0fdeecbb726e388abacf1a636a66db1aef9006148e3a10e0517a326d6e984e2f"
+        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/ac8814cc7a3930fb931aa4912b604ea4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122427Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E11.1080p.NF.WEB-DL.Multi.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=c4633eb639e3421b8b6850253542c6cffb10c46b9024550a63186909b6db8acc"
       }
     },
     // 12  
@@ -22145,7 +22316,7 @@ const movies = [
         "1080p": "https://hubcloud.cx/drive/ixbifwqfuifhjxa"
       },
       links: {
-        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/755e2af3912ab8abafe7a1eba60965cc?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130936Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E12.1080p.NF.WEB-DL.Multi.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=e02cfd35b55b33a8b08c8520096da9789a647de281b97170d35b7dff2abb1ba4"
+        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/755e2af3912ab8abafe7a1eba60965cc?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122431Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Spooky.in.Love.S01E12.1080p.NF.WEB-DL.Multi.AAC2.0.AV1-4kHdHub.Com.mkv%22&X-Amz-Signature=effc63622d3008a323f526160e6e34c8f688466fa6f263d3bdb04793e3b92eec"
       }
     }]
 
@@ -22177,11 +22348,11 @@ const movies = [
 
     qualities: [
 
-    { name: "480p", size: "1.1GB", hubcloud: "https://hubcloud.cx/drive/5tpmu4rzkfcbf7g", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a067e0164f15a956517f66a9c289b5a6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130941Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Clean.Up.Company.S01.480p.Hindi.WEB-DL.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=2af0fedbcfaa91015c420d7266c43d38be995768078ab275fa10827f56c58f7f" },
-    { name: "720p x264", size: "2.7GB", hubcloud: "https://hubcloud.cx/drive/knlxjkqbbg1nikq", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/ba1dc6785afd2d8a8c9950595036079d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130243Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Clean.Up.Company.S01.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=6896f28e30d50aacae45b99b62c93b42f5ca509eb101a1a1176820a5f989bf51" },
-    { name: "1080p x264", size: "6.1GB", hubcloud: "https://hubcloud.cx/drive/icyxycu1a3pxliw", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/266e569a6fd6c4aaba4a800afd4c70ca?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T120114Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Clean.Up.Company.S01.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=8d1ec0d2a545931ee125b8969246353f695d059f505f492e213e0474a3648195" },
-    { name: "1440p MULTi WEB-DL", size: "15GB", hubcloud: "https://hubcloud.cx/drive/ntuetanfntqymvf", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/3205571006c448b8ede8c8471b8dcdd0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130951Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Clean.Up.Company.S01.1080p.AMZN.WEB-DL.Hindi.DDP5.1.H.264-HDHub4u.Ms.zip%22&X-Amz-Signature=0dc890b01e23dc63d01e942e0a75e8905a8289157ac783e08d6e3a0bfdefbbe5" },
-    { name: "4K[2160p]", size: "34GB", hubcloud: "https://hubcloud.cx/drive/13k3fatxl1roaiw", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/08bd7b2ee609aaceba556aedb40027c8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130955Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Clean.Up.Company.S01.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms.zip%22&X-Amz-Signature=88481437f94ba9b41c894553f0e7958eee57dc6b15dd5c0d633a924801c58a2a" }],
+    { name: "480p", size: "1.1GB", hubcloud: "https://hubcloud.cx/drive/5tpmu4rzkfcbf7g", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a067e0164f15a956517f66a9c289b5a6?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122435Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Clean.Up.Company.S01.480p.Hindi.WEB-DL.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=b9f5dbe54342a589e03f3981debcefe79cb6c4617e571ed7afbea2fed1223b2d" },
+    { name: "720p x264", size: "2.7GB", hubcloud: "https://hubcloud.cx/drive/knlxjkqbbg1nikq", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/ba1dc6785afd2d8a8c9950595036079d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122438Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Clean.Up.Company.S01.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=51ffd63568899a92ef771105e5d9231a8985f45a9b834a9fa8e02b30afdc5bc6" },
+    { name: "1080p x264", size: "6.1GB", hubcloud: "https://hubcloud.cx/drive/icyxycu1a3pxliw", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/266e569a6fd6c4aaba4a800afd4c70ca?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122412Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Clean.Up.Company.S01.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=ac6740d8d2a0156b7b443f163b2cd3b2f6ff5403d48132dad6b6b299a7759e20" },
+    { name: "1440p MULTi WEB-DL", size: "15GB", hubcloud: "https://hubcloud.cx/drive/ntuetanfntqymvf", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/3205571006c448b8ede8c8471b8dcdd0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122445Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Clean.Up.Company.S01.1080p.AMZN.WEB-DL.Hindi.DDP5.1.H.264-HDHub4u.Ms.zip%22&X-Amz-Signature=fb99b385266058aeef628b2b07f426600f188b6d87370c9a7b713be901f96a50" },
+    { name: "4K[2160p]", size: "34GB", hubcloud: "https://hubcloud.cx/drive/13k3fatxl1roaiw", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/08bd7b2ee609aaceba556aedb40027c8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122448Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Clean.Up.Company.S01.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms.zip%22&X-Amz-Signature=70a84be55940d08a86c7802d81513ccce2b6a2fe3f4f01541de4892d4dbdf7fe" }],
 
 
 
@@ -22287,11 +22458,11 @@ const movies = [
 
     qualities: [
 
-    { name: "480p", size: "2.9GB", hubcloud: "https://hubcloud.cx/drive/1vzap1gjja4bajb", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/8d073578693d4e4ebaa65a762b4716f7?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130958Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mad.Concrete.Dreams.S01.480p.WEB-DL.Hindi-Korean.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=8515d4ae2c9c712afddf07639af59fe8bdc18fc4674740a8f5be40aa8cf944a4" },
-    { name: "720p 10Bit HEVC", size: "5.1GB", hubcloud: "https://hubcloud.cx/drive/2gfxwgigwtcqnc1", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/cac99bd0e3edd6f2254216d0c29bc7b1?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T130915Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mad.Concrete.Dreams.S01.720p.10Bit.WEB-DL.Hindi-Korean.HEVC.x265-HDHub4u.Ms.zip%22&X-Amz-Signature=e9cdbef8ff8e2ffb351a255b0c953cb489c430d6acf6f20d1fd3364eec69b17b" },
-    { name: "720p x264", size: "7.2GB", hubcloud: "https://hubcloud.cx/drive/vwv7oqvtmtl3mvx", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/03ffbf86076eea6ff7e89fd257d24a90?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131005Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mad.Concrete.Dreams.S01.720p.WEB-DL.Hindi.2.0-Korean.2.0.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=ec16e34df4b28cbe410895651ed1af0352cd5f8d7f527aae41bc96d8d49ae7fc" },
-    { name: "1080p x264", size: "15.7GB", hubcloud: "https://hubcloud.cx/drive/5fo72gu5e57u2li", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/bc99eca76708cd84083d5ff2b835dd80?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131009Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mad.Concrete.Dreams.S01.1080p.WEB-DL.Hindi.2.0-Korean.2.0.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=93a396164e79104d76b22ee300b8bf5fcb2d6286766bef8fd858ee105757a04c" },
-    { name: "1440p MULTi WEB-DL", size: "43.1GB", hubcloud: "https://hubcloud.cx/drive/lu5thuc17oiiewr", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/ad058eee16000d3d704e80815b1d3ca9?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131012Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mad.Concrete.Dreams.S01.1080p.AMZN.WEB-DL.Multi.DDP2.0.H.264-4kHdHub.Com.zip%22&X-Amz-Signature=63c9c30502d5f025c677c82d308c093b9146892f0befc920d550e39fd2e24d65" }],
+    { name: "480p", size: "2.9GB", hubcloud: "https://hubcloud.cx/drive/1vzap1gjja4bajb", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/8d073578693d4e4ebaa65a762b4716f7?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122452Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mad.Concrete.Dreams.S01.480p.WEB-DL.Hindi-Korean.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=f6bbad4b52428e417297ba7e2b96dedbb5b010a23922df5f8ecaaf66abb000ca" },
+    { name: "720p 10Bit HEVC", size: "5.1GB", hubcloud: "https://hubcloud.cx/drive/2gfxwgigwtcqnc1", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/cac99bd0e3edd6f2254216d0c29bc7b1?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T120430Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mad.Concrete.Dreams.S01.720p.10Bit.WEB-DL.Hindi-Korean.HEVC.x265-HDHub4u.Ms.zip%22&X-Amz-Signature=656c523e416f4c270912f4be164ad19fe89466ac58901eac8f7e9694415d87aa" },
+    { name: "720p x264", size: "7.2GB", hubcloud: "https://hubcloud.cx/drive/vwv7oqvtmtl3mvx", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/03ffbf86076eea6ff7e89fd257d24a90?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122457Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mad.Concrete.Dreams.S01.720p.WEB-DL.Hindi.2.0-Korean.2.0.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=9f34a24b6f335905f2d7de1c59f119cad8bf201c511372d6b84cd380fafe65f8" },
+    { name: "1080p x264", size: "15.7GB", hubcloud: "https://hubcloud.cx/drive/5fo72gu5e57u2li", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/bc99eca76708cd84083d5ff2b835dd80?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122502Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mad.Concrete.Dreams.S01.1080p.WEB-DL.Hindi.2.0-Korean.2.0.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=3faa74f2743e1982ffa49a610f050ea4302a80ba90028f171a0c1d137895c73d" },
+    { name: "1440p MULTi WEB-DL", size: "43.1GB", hubcloud: "https://hubcloud.cx/drive/lu5thuc17oiiewr", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/ad058eee16000d3d704e80815b1d3ca9?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122506Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mad.Concrete.Dreams.S01.1080p.AMZN.WEB-DL.Multi.DDP2.0.H.264-4kHdHub.Com.zip%22&X-Amz-Signature=7f07bf767fcad5d9636e340379e767232813a5d0dde82e3068b0980d891221db" }],
 
 
 
@@ -22433,11 +22604,11 @@ const movies = [
 
     qualities: [
 
-    { name: "480p", size: "2GB", hubcloud: "https://hubcloud.cx/drive/jvei31hveuugleo", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/574d5cba2f952b280e8e401e37b7a01f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131015Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Outer.Banks.S05.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=0bd840b81f5f571253a7e147d1dda162bba0147382eef426a34a01da390c4f9e" },
-    { name: "720p x264", size: "4.9GB", hubcloud: "https://hubcloud.cx/drive/vya6gqszbs8osyy", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/93d42b912038ffc60ec6d0998d2b7965?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125912Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Outer.Banks.S05.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=9b8efb77d8cf0bb0624d63984cc30842132bf591b108b26b20ba9bce53d9f7e5" },
-    { name: "1080p x264", size: "10.7GB", hubcloud: "https://hubcloud.cx/drive/9nqasmabda9hctd", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/490f7ce5934a3d1ca44b029c85b02086?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T120628Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Outer.Banks.S05.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=e401f320f06e92babd1e00d090883eb9c7b0f5df6427f3f66daa1e5fae8d7a76" },
-    { name: "1440p MULTi WEB-DL", size: "22GB", hubcloud: "https://hubcloud.cx/drive/w4n3yubkwv1wmq0", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b1d59e482ce36b0447cecfee15731b09?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T122045Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Outer.Banks.S05.1080p.NF.WEB-DL.Hindi.DDP5.1-English.DDP5.1.Atmos.H.264-4kHdHub.Com.zip%22&X-Amz-Signature=6023a25397011c47bb106e9c8fffaca9e13354ec7b3d1764ac86a0baff461f79" },
-    { name: "4K[2160p]", size: "62.6GB", hubcloud: "https://hubcloud.cx/drive/svy8lfvluc1bhac", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/4811df546b1d966382c4a10ac7444fa1?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131027Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Outer.Banks.S05.2160p.HQ.NF.WEB-DL.DUAL.DDP5.1.Atmos.H.265-4kHdHub.Com.zip%22&X-Amz-Signature=ae872662c808e60990fb4179546555359fb342245a516aa0a930e54081d100ea" }],
+    { name: "480p", size: "2GB", hubcloud: "https://hubcloud.cx/drive/jvei31hveuugleo", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/574d5cba2f952b280e8e401e37b7a01f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122510Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Outer.Banks.S05.480p.WEB-DL.Hindi-English.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=ff3908a997befa19575588d6522995143c81b305fa8163b4e9290b7223c1be25" },
+    { name: "720p x264", size: "4.9GB", hubcloud: "https://hubcloud.cx/drive/vya6gqszbs8osyy", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/93d42b912038ffc60ec6d0998d2b7965?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122514Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Outer.Banks.S05.720p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=b0529d4304f25c63740ed621b670ebe62a158c06e46fb76198422e3c0aeaa4ed" },
+    { name: "1080p x264", size: "10.7GB", hubcloud: "https://hubcloud.cx/drive/9nqasmabda9hctd", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/490f7ce5934a3d1ca44b029c85b02086?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122517Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Outer.Banks.S05.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.zip%22&X-Amz-Signature=f20134f2db8a36108f378f5974d18e0cf05432e57edb07ec6b74a3789b16a976" },
+    { name: "1440p MULTi WEB-DL", size: "22GB", hubcloud: "https://hubcloud.cx/drive/w4n3yubkwv1wmq0", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/b1d59e482ce36b0447cecfee15731b09?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122521Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Outer.Banks.S05.1080p.NF.WEB-DL.Hindi.DDP5.1-English.DDP5.1.Atmos.H.264-4kHdHub.Com.zip%22&X-Amz-Signature=162cc3aed6312243e6fd8f4a42fb1a656acb31f0b69b4d933bedb6d2b59841d2" },
+    { name: "4K[2160p]", size: "62.6GB", hubcloud: "https://hubcloud.cx/drive/svy8lfvluc1bhac", link: "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/4811df546b1d966382c4a10ac7444fa1?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122525Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Outer.Banks.S05.2160p.HQ.NF.WEB-DL.DUAL.DDP5.1.Atmos.H.265-4kHdHub.Com.zip%22&X-Amz-Signature=00a0e2e82e7ca5d36cfb1350a4da85480c36d80ad291f26ea6da055853944d4f" }],
 
 
 
@@ -31875,7 +32046,7 @@ const movies = [
   year: "2026",
   imdb: "x",
   type: "anime",
-  updatedAt: "2026-09-29 18:16",
+  updatedAt: "2026-10-08 16:25",
   duration: "Season 1",
   category: ["animes", "action", "adventure", "fantasy", "latestReleases"],
   description: "The official website and accounts launched today for the Overgeared anime adaptation, base...",
@@ -31904,10 +32075,21 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/b7abn7b91qdxrq4"
       },
       links: {
-        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/d92cbab6b40134f04b4dbe26bd470501?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131129Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20Overgeared%20S01E01%201080p%20x264%20HQ%20WEB-DL%20Multi%20Audio%20Esub.mkv%22&X-Amz-Signature=8d6eaa98b2fbe06f692e681c9a510ed68baa8e738a46380415b9f655a7250302"
+        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/d92cbab6b40134f04b4dbe26bd470501?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122554Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20Overgeared%20S01E01%201080p%20x264%20HQ%20WEB-DL%20Multi%20Audio%20Esub.mkv%22&X-Amz-Signature=9cd22287eadcaba042b03af57011d5a8640ff0e6f59f4c06b09bb30019c17115"
       }
     },
-    // 2
+    //Ep 2  
+    {
+      title: "First Step",
+      thumbnail: "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=70,width=320,height=180/catalog/crunchyroll/da971f197bbd8ffccc829ebca833329d.png",
+      hubcloudLinks: {
+        "1080p": "https://hubcloud.ist/drive/6t11fu68mf8z6c8"
+      },
+      links: {
+        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/cd3261802c3c1f3422b2f72680455a70?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122559Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20Overgeared%20S01E02%201080p%20x264%20HQ%20WEB-DL%20Multi%20Audio%20Esub.mkv%22&X-Amz-Signature=b7222fa6fff33de0ec24a4423881d6e29fc4e35a6355d44cfaa2a64682aa58d4"
+      }
+    },
+    // 3
     {
       title: "! New Episode Every Sunday !",
       thumbnail: "https://img.freepik.com/premium-vector/coming-soon-banner-with-grunge-brush-stroke-vector-illustration_275806-2107.jpg",
@@ -31959,7 +32141,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/gqtvtqjjvgm4kzz"
       },
       links: {
-        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/45a63f2f7006c3d030b47f59eda5ea2c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131134Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20BLACK%20TORCH%20S01E01%201080p%20x264%20HQ%20WEB-DL%20%5BHindi-Eng-Jap%5D%20Esub%20v2.mkv%22&X-Amz-Signature=1e78ae4f7751035cffdd0c62c7ffdd06fe9e2ba69682a53ac47beb72fb0eb51c"
+        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/45a63f2f7006c3d030b47f59eda5ea2c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122603Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20BLACK%20TORCH%20S01E01%201080p%20x264%20HQ%20WEB-DL%20%5BHindi-Eng-Jap%5D%20Esub%20v2.mkv%22&X-Amz-Signature=81cda25207dabcb5982c73bc648540cc6e3507f23729129d4e2e371a1e032db6"
       }
     },
     //Ep 2  
@@ -31971,7 +32153,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/vvnynpmbuobqgbl"
       },
       links: {
-        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/7ed4fabe96c430ffd8c6062bca0c4161?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131137Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20BLACK%20TORCH%20S01E02%201080p%20x264%20HQ%20WEB-DL%20%5BHindi-Eng-Jap%5D%20Esub.mkv%22&X-Amz-Signature=375fc5fbfc1acb1ac1d52cc97e21fded89960fcbbfaaf8ff3290f47f74703994"
+        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/7ed4fabe96c430ffd8c6062bca0c4161?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122607Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20BLACK%20TORCH%20S01E02%201080p%20x264%20HQ%20WEB-DL%20%5BHindi-Eng-Jap%5D%20Esub.mkv%22&X-Amz-Signature=33570b108ad792f442b8744704362b85c8787a61c1c0131fd53c0cac17f18adb"
       }
     },
     //Ep 3  
@@ -31983,7 +32165,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/hob6yfcmdtzuocy"
       },
       links: {
-        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/5554b61ccb88aabea19e56ab9441ea75?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131140Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20BLACK%20TORCH%20S01E03%201080p%20x264%20HQ%20WEB-DL%20%5BHindi-Eng-Jap%5D%20Esub.mkv%22&X-Amz-Signature=b816618c477268657b322ca16874151c14ba2e9f410d21f398ec9c07643808b1"
+        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/5554b61ccb88aabea19e56ab9441ea75?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122612Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20BLACK%20TORCH%20S01E03%201080p%20x264%20HQ%20WEB-DL%20%5BHindi-Eng-Jap%5D%20Esub.mkv%22&X-Amz-Signature=fdade24cb184f915242e00c119ed0cc158a46ffffe551aa166dffe69ce372360"
       }
     },
     //Ep 4  
@@ -31995,7 +32177,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/k6eer62mmp4tzak"
       },
       links: {
-        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/8ed87bb56415723926c7fdd3c7b6b133?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131144Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20BLACK%20TORCH%20S01E04%201080p%20x264%20HQ%20WEB-DL%20%5BHindi-Eng-Jap%5D%20Esub.mkv%22&X-Amz-Signature=6263210cd9e29a22763757ae0dc0f90057725b263024ce50f811f9d4c1d10d95"
+        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/8ed87bb56415723926c7fdd3c7b6b133?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122615Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20BLACK%20TORCH%20S01E04%201080p%20x264%20HQ%20WEB-DL%20%5BHindi-Eng-Jap%5D%20Esub.mkv%22&X-Amz-Signature=0ce4a650aeba09eb5461b38af5769a16d3a462609267c01cfcfdb294c6e9fec6"
       }
     },
     //Ep 5  
@@ -32007,7 +32189,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/893udjcto1o3b3j"
       },
       links: {
-        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/99906decd5e02593847d602831505889?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131147Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20BLACK%20TORCH%20S01E05%201080p%20x264%20HQ%20WEB-DL%20%5BHindi-Eng-Jap%5D%20Esub.mkv%22&X-Amz-Signature=cbda98a9c94e14f7902667ad1ca5f7c48b1f83677d298e1107a0d2701a7b7468"
+        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/99906decd5e02593847d602831505889?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122619Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20BLACK%20TORCH%20S01E05%201080p%20x264%20HQ%20WEB-DL%20%5BHindi-Eng-Jap%5D%20Esub.mkv%22&X-Amz-Signature=5710919385b64fc48e64258f31591bc61638bc3d963a2a360cdcf5b00a167b55"
       }
     },
     //Ep 6  
@@ -32019,7 +32201,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/gnfti4obooinc5g"
       },
       links: {
-        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/3390955083f95144dbff548e6cc03417?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131150Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20BLACK%20TORCH%20S01E06%201080p%20x264%20HQ%20WEB-DL%20%5BHindi-Eng-Jap%5D%20Esub.mkv%22&X-Amz-Signature=43acfac373006658167bd60482afaa131cd4a32bf4e3fbcca88835d711178337"
+        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/3390955083f95144dbff548e6cc03417?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122623Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20BLACK%20TORCH%20S01E06%201080p%20x264%20HQ%20WEB-DL%20%5BHindi-Eng-Jap%5D%20Esub.mkv%22&X-Amz-Signature=21d6a4d0fd8288997291de78fdea2a80e59fc50b2d1e10e7711aef2ce6fde1df"
       }
     },
     // 7
@@ -32044,7 +32226,7 @@ const movies = [
   year: "2026",
   imdb: "6.4",
   type: "anime",
-  updatedAt: "2026-10-03 16:52",
+  updatedAt: "2026-10-08 16:27",
   duration: "Season 1",
   category: ["animes", "action", "adventure", "fantasy", "latestReleases"],
   description: "Chaos ensues overnight when mysterious tombs suddenly surface, filled with divine relics...",
@@ -32071,10 +32253,10 @@ const movies = [
       title: "Episode 1",
       thumbnail: "https://m.media-amazon.com/images/S/pv-target-images/b49bd4731c66c2c3d09db835e38077c13baa8874b65e6bfa4756ad9274c6d988._BR-6_AC_SX360_FMavif_PQ65_.jpg",
       hubcloudLinks: {
-        "1080p": "https://hubcloud.ist/drive/zjvsgqygvygmr6r"
+        "1080p": "https://hubcloud.ist/drive/ihvdvaxzsh5zwaw"
       },
       links: {
-        "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/47bac0dbbcb80f7df8db7dc946f69500?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131153Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20Tomb%20Raider%20King%20S01E01%201080p%20x264%20HQ%20WEB-DL%20Multi%20Audio%20ESub.mkv%22&X-Amz-Signature=c0e7e516bcde043e480fe9a2cab0cda0a194cca5a3eb79d358f0ff36db8ce793"
+        "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/c6983c5259a9100d515737324104e887?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122627Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20Tomb%20Raider%20King%20S01E01%20720p%20x264%20WEB-DL%20Multi%20Audio%20ESub.mkv%22&X-Amz-Signature=a18c41c6814f2a1b9c2c7408f0afbcd82e261b67fd799e9ee5b6ad20a32e61f4"
       }
     },
     //Ep 2  
@@ -32086,7 +32268,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/gmbtzxgh5xuzq5t"
       },
       links: {
-        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/7ca423ba2b9982cd490fc954a5687397?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131157Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20Tomb%20Raider%20King%20S01E02%201080p%20x264%20HQ%20WEB-DL%20Multi%20Audio%20ESub.mkv%22&X-Amz-Signature=480350dbcf136613561be43061be57e7267ae2db5b8b3c4ac5fbbe0ddb1db3a5"
+        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/7ca423ba2b9982cd490fc954a5687397?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122631Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20Tomb%20Raider%20King%20S01E02%201080p%20x264%20HQ%20WEB-DL%20Multi%20Audio%20ESub.mkv%22&X-Amz-Signature=c44721781e8e25dce572b0fcc206be5d5c3d9ef71a4bfc24af8a96a643ac2a51"
       }
     },
     //Ep 3  
@@ -32098,7 +32280,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/omkr7ug1kzcz7qk"
       },
       links: {
-        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/f2b93e72ce054b268ef799f0504cf37d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131200Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20Tomb%20Raider%20King%20S01E03%201080p%20x264%20HQ%20WEB-DL%20Multi%20Audio%20ESub.mkv%22&X-Amz-Signature=05f383a2266065841bd258c6283ccba21be26ee0de3f71363850ca4b41f807c8"
+        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/f2b93e72ce054b268ef799f0504cf37d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122634Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20Tomb%20Raider%20King%20S01E03%201080p%20x264%20HQ%20WEB-DL%20Multi%20Audio%20ESub.mkv%22&X-Amz-Signature=8a1051678d9ba101ac42944fae55be5429a8e518a8408bd553ba11024e03d3d9"
       }
     },
     //Ep 4  
@@ -32110,7 +32292,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/dtbbu2txbxb2o2b"
       },
       links: {
-        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a1a2e74d1ce1ef7405049a4f64090b17?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131203Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20Tomb%20Raider%20King%20S01E04%201080p%20x264%20HQ%20WEB-DL%20Multi%20Audio%20ESub.mkv%22&X-Amz-Signature=bf36b18023e84f0429ae2a8f62eacf9001b486d03b48d7ded8d7b9bc484d68f9"
+        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/a1a2e74d1ce1ef7405049a4f64090b17?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122638Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20Tomb%20Raider%20King%20S01E04%201080p%20x264%20HQ%20WEB-DL%20Multi%20Audio%20ESub.mkv%22&X-Amz-Signature=73241bbe99fe75f9e309cec40e158eb34c5e60912b199ab44036fa96dc556bc1"
       }
     },
     //Ep 5  
@@ -32122,7 +32304,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/vpq33o3pee3rv1e"
       },
       links: {
-        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/05b607cf81adb8799fb7e3cc40ddb67b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131207Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20Tomb%20Raider%20King%20S01E05%201080p%20x264%20HQ%20WEB-DL%20Multi%20Audio%20ESub.mkv%22&X-Amz-Signature=805c5c18cfa8a89416c21b4c809b02697216751e98fe37daf419befe8813af2f"
+        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/05b607cf81adb8799fb7e3cc40ddb67b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122642Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20Tomb%20Raider%20King%20S01E05%201080p%20x264%20HQ%20WEB-DL%20Multi%20Audio%20ESub.mkv%22&X-Amz-Signature=cc3a6306e6cdd161a8b6f738b7c6bc8196bf9985a1fd24bb374362875ceefee5"
       }
     },
     //Ep 6  
@@ -32134,7 +32316,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/u4h4cutgslcglts"
       },
       links: {
-        "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/82f774335098e8755be6439d95dec3b2?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131210Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20Tomb%20Raider%20King%20S01E06%201080p%20x264%20HQ%20WEB-DL%20Multi%20Audio%20ESub.mkv%22&X-Amz-Signature=e6685f83068bc353e4c9114108cbcf38dcfef3b0f9acf0ff0ac5a629e4165f7f"
+        "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/82f774335098e8755be6439d95dec3b2?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122648Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20Tomb%20Raider%20King%20S01E06%201080p%20x264%20HQ%20WEB-DL%20Multi%20Audio%20ESub.mkv%22&X-Amz-Signature=eef765470c859ca7690aa6283e2f4e12e7195715d823d64258b28f7e22958aa1"
       }
     },
     //Ep 7  
@@ -32146,7 +32328,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/vcibgfvp3cocyg0"
       },
       links: {
-        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/58725dd1396ee553c1902ee45e1cd849?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131213Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20Tomb%20Raider%20King%20S01E07%201080p%20x264%20HQ%20WEB-DL%20Multi%20Audio%20ESub.mkv%22&X-Amz-Signature=ab7ae11ad26169c9b71028c5102d826c741e2f0cd7a91ca81103debb90bb8c1a"
+        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/58725dd1396ee553c1902ee45e1cd849?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122652Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20Tomb%20Raider%20King%20S01E07%201080p%20x264%20HQ%20WEB-DL%20Multi%20Audio%20ESub.mkv%22&X-Amz-Signature=787905a2914f1a32a225d01d711ecdd6f008609fdf266c7744683a23193c9cb1"
       }
     },
     //Ep 8  
@@ -32158,7 +32340,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/r1bbbq8aodqtqpt"
       },
       links: {
-        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/2ed88eb52f7bae2732b01b9b36193ce0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131216Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20Tomb%20Raider%20King%20S01E08%201080p%20x264%20HQ%20WEB-DL%20Multi%20Audio%20ESub.mkv%22&X-Amz-Signature=074921f400c9365d631677e93880015c84d91fa42fb1eb45b9bc7bcf515eb261"
+        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/2ed88eb52f7bae2732b01b9b36193ce0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122655Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20Tomb%20Raider%20King%20S01E08%201080p%20x264%20HQ%20WEB-DL%20Multi%20Audio%20ESub.mkv%22&X-Amz-Signature=21baf53a35215651a4b4b6411faf3bfaeebe679e83c1c358d4e582d6a48d68ac"
       }
     },
     //Ep 9  
@@ -32170,7 +32352,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/luro6r6pzmurmvc"
       },
       links: {
-        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/bbe6af367c7ff202e4f11740c0c3ab18?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131219Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20Tomb%20Raider%20King%20S01E09%201080p%20x264%20HQ%20WEB-DL%20Multi%20Audio%20ESub.mkv%22&X-Amz-Signature=2422671c6453eb40248710bf52d43707de336f7c6e7767d891a1fd1420a60117"
+        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/bbe6af367c7ff202e4f11740c0c3ab18?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122659Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20Tomb%20Raider%20King%20S01E09%201080p%20x264%20HQ%20WEB-DL%20Multi%20Audio%20ESub.mkv%22&X-Amz-Signature=5bcc80df60398db248b44eb1454fad1ea473326f91b1b1ab79549cf54846219a"
       }
     },
     //Ep 10  
@@ -32182,10 +32364,22 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/8uxyiffnm1wsjyy"
       },
       links: {
-        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/addec9bbf0e7677d1b905b89c3b51de3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131223Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20Tomb%20Raider%20King%20S01E10%201080p%20x264%20HQ%20WEB-DL%20Multi%20Audio%20ESub.mkv%22&X-Amz-Signature=6e88feddba0a886654c030fb6a48ebe5810e722196f10d75af621ba6763c59a4"
+        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/addec9bbf0e7677d1b905b89c3b51de3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122703Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20Tomb%20Raider%20King%20S01E10%201080p%20x264%20HQ%20WEB-DL%20Multi%20Audio%20ESub.mkv%22&X-Amz-Signature=bb852427a11a5c5031818870ab3775f5f6f8d06d41c2937b56379d59472f5d68"
       }
     },
-    // 11
+    //Ep 11  
+    {
+      epNumber: 11,
+      title: "Episode 11",
+      thumbnail: "https://m.media-amazon.com/images/S/pv-target-images/4f053f9d05e053ea0d48b65ec036515ade9a81114d1b0de5635627d43a110f65._BR-6_AC_SX360_FMavif_PQ65_.jpg",
+      hubcloudLinks: {
+        "1080p": "https://hubcloud.ist/drive/mpkzt25q1fkvtpk"
+      },
+      links: {
+        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/6bd24e5c441c27da2c6ffcc1f30ff52b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122707Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20Tomb%20Raider%20King%20S01E11%201080p%20x264%20HQ%20WEB-DL%20Multi%20Audio%20ESub.mkv%22&X-Amz-Signature=431dccdb87046063844bb2828df7a69e2de23b8498fb3c70fe27c4d336f76522"
+      }
+    },
+    // 12
     {
       title: "! New Episode Every Wednesday !",
       thumbnail: "https://img.freepik.com/premium-vector/coming-soon-banner-with-grunge-brush-stroke-vector-illustration_275806-2107.jpg",
@@ -32236,7 +32430,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/k5p7php751h7wdk"
       },
       links: {
-        "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/e6a83dbbba2061f896676d70ba8e1e37?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131226Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20I%20Became%20a%20Legend%20After%20My%2010%20Year%20Long%20Last%20Stand%20S01E01%20720p%20x264%20WEB-DL%20%5BHindi-Jap%5D%20ESub.mkv%22&X-Amz-Signature=bd9253384db10756d242ae2bf09e8f238f89c2300ab4c3a81f58b054ef56b07e"
+        "1080p": "https://c357acb652b7e4cc192420afdff05f44.r2.cloudflarestorage.com/hub/e6a83dbbba2061f896676d70ba8e1e37?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d6a0cd327387c6fca20391dfe93d98cf%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122711Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20I%20Became%20a%20Legend%20After%20My%2010%20Year%20Long%20Last%20Stand%20S01E01%20720p%20x264%20WEB-DL%20%5BHindi-Jap%5D%20ESub.mkv%22&X-Amz-Signature=503024adc638c5a54ff497acccfe1b3d2c45f2e570c8606b12d3ec3c6caad4c6"
       }
     },
     //Ep 2  
@@ -32248,7 +32442,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/hintjp3deekl3iu"
       },
       links: {
-        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/71e35f4a4ef41162fa0a3a7137cfa5ed?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131229Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20I%20Became%20a%20Legend%20After%20My%2010%20Year%20Long%20Last%20Stand%20S01E02%20720p%20x264%20WEB-DL%20%5BHindi-Jap%5D%20ESub.mkv%22&X-Amz-Signature=5991e136f8a2c55653c455b09a814a6afdfaad32f7c134fd75513d1784a7fa20"
+        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/71e35f4a4ef41162fa0a3a7137cfa5ed?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122715Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20I%20Became%20a%20Legend%20After%20My%2010%20Year%20Long%20Last%20Stand%20S01E02%20720p%20x264%20WEB-DL%20%5BHindi-Jap%5D%20ESub.mkv%22&X-Amz-Signature=0c3460c5ef485df5324cefe4ed68dc5d108eb5809a98bb3f88110be2a535b6d7"
       }
     },
     //Ep 3  
@@ -32260,7 +32454,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/gky75uykyzdqm2e"
       },
       links: {
-        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/39f7d606c5a22601b2deb272b4ba51a8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131233Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20I%20Became%20a%20Legend%20After%20My%2010%20Year%20Long%20Last%20Stand%20S01E03%20720p%20x264%20WEB-DL%20%5BHindi-Jap%5D%20ESub.mkv%22&X-Amz-Signature=d98e2fcc21e576af8f64a24d683a22f84491709ad6226e8f47a66512d307d4b3"
+        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/39f7d606c5a22601b2deb272b4ba51a8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122718Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20I%20Became%20a%20Legend%20After%20My%2010%20Year%20Long%20Last%20Stand%20S01E03%20720p%20x264%20WEB-DL%20%5BHindi-Jap%5D%20ESub.mkv%22&X-Amz-Signature=73fadff54cdec1f16bc0d6da6439acd4f540dc7b4e3801dabd085ee30313fbb9"
       }
     },
     //Ep 4  
@@ -32272,7 +32466,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/2uubrf2u3rjrxju"
       },
       links: {
-        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/844a543f37e0fca1561f222a8a70651b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131236Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20I%20Became%20a%20Legend%20After%20My%2010%20Year%20Long%20Last%20Stand%20S01E04%20720p%20x264%20WEB-DL%20%5BHindi-Jap%5D%20ESub.mkv%22&X-Amz-Signature=e9c1378be97db668f6fa1c4f828096e56fd271a02ed3f560a9aa6ee5b9b3b4aa"
+        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/844a543f37e0fca1561f222a8a70651b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122722Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20I%20Became%20a%20Legend%20After%20My%2010%20Year%20Long%20Last%20Stand%20S01E04%20720p%20x264%20WEB-DL%20%5BHindi-Jap%5D%20ESub.mkv%22&X-Amz-Signature=edad4b61f91b3886ce37257492a41ebdb5c7fff985c00726cb9bbd26c8576107"
       }
     },
     //Ep 5  
@@ -32284,7 +32478,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/6zc8tietil6w9af"
       },
       links: {
-        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/8dfef9d7c71c8f05e22085eea6fa93eb?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T121528Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20I%20Became%20a%20Legend%20After%20My%2010%20Year%20Long%20Last%20Stand%20S01E05%20720p%20x264%20WEB-DL%20%5BHindi-Jap%5D%20ESub.mkv%22&X-Amz-Signature=448a81d747ffdc123e3c7140409550b640018e33da27318285e8611de78d1334"
+        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/8dfef9d7c71c8f05e22085eea6fa93eb?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122726Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20I%20Became%20a%20Legend%20After%20My%2010%20Year%20Long%20Last%20Stand%20S01E05%20720p%20x264%20WEB-DL%20%5BHindi-Jap%5D%20ESub.mkv%22&X-Amz-Signature=6f09338d17bc4a51b72561dba458759eea310c6b7b73a96d7fcb3569faa61f98"
       }
     },
     //Ep 6  
@@ -32296,7 +32490,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/3exnqqan2zjrfeo"
       },
       links: {
-        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/be86c2d9cea17075ca04bba3457a3009?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T121516Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20I%20Became%20a%20Legend%20After%20My%2010%20Year%20Long%20Last%20Stand%20S01E06%20720p%20x264%20WEB-DL%20%5BHindi-Jap%5D%20ESub.mkv%22&X-Amz-Signature=d9e6bebc385acb9f062c30bfdca0a46ef77ec7e404c89bba07a94c5acb40f60f"
+        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/be86c2d9cea17075ca04bba3457a3009?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122730Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20I%20Became%20a%20Legend%20After%20My%2010%20Year%20Long%20Last%20Stand%20S01E06%20720p%20x264%20WEB-DL%20%5BHindi-Jap%5D%20ESub.mkv%22&X-Amz-Signature=ee1e4203680024aad1be00c579d0df8befa51217eb07a625e68a34b36731adbe"
       }
     },
     //Ep 7  
@@ -32308,7 +32502,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/1wzpew1onwgiins"
       },
       links: {
-        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/4940489889098ce1279f9b3332018620?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T121448Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20I%20Became%20a%20Legend%20After%20My%2010%20Year%20Long%20Last%20Stand%20S01E07%20720p%20x264%20WEB-DL%20%5BHindi-Jap%5D%20ESub.mkv%22&X-Amz-Signature=cc9bbae53a18c26b5f2eae75f8cf622e05791416a0222e4b71c76b570ce6beb6"
+        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/4940489889098ce1279f9b3332018620?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122733Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20I%20Became%20a%20Legend%20After%20My%2010%20Year%20Long%20Last%20Stand%20S01E07%20720p%20x264%20WEB-DL%20%5BHindi-Jap%5D%20ESub.mkv%22&X-Amz-Signature=722cc0e47799328311f2380b6d9a25d1ab10aa94a3da6096a61f315c3649a4ea"
       }
     },
     //Ep 8  
@@ -32320,7 +32514,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/ft5vyzvvbkzfzvk"
       },
       links: {
-        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/0d9f22614227620fd1d95c3bc051c915?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T121427Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20I%20Became%20a%20Legend%20After%20My%2010%20Year%20Long%20Last%20Stand%20S01E08%20720p%20x264%20WEB-DL%20%5BHindi-Jap%5D%20ESub.mkv%22&X-Amz-Signature=9998f042868640f26a123b5e10a1cdf0dfbe356bc521d3a65d0319c28b0edf4c"
+        "1080p": "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/0d9f22614227620fd1d95c3bc051c915?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122738Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20I%20Became%20a%20Legend%20After%20My%2010%20Year%20Long%20Last%20Stand%20S01E08%20720p%20x264%20WEB-DL%20%5BHindi-Jap%5D%20ESub.mkv%22&X-Amz-Signature=70662850526b1bc7c95ee44aff37e8ea58d935779df25fc52653fd2e048754ab"
       }
     },
     //Ep 9  
@@ -32332,7 +32526,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/wy1ftpvzd1fzzzt"
       },
       links: {
-        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/7a54fc5cda8766d0a7e84e3922e0636a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T121400Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20I%20Became%20a%20Legend%20After%20My%2010%20Year%20Long%20Last%20Stand%20S01E09%20720p%20x264%20WEB-DL%20%5BHindi-Jap%5D%20ESub.mkv%22&X-Amz-Signature=0a5c75e6ac76e38746245ee046d182cca6d0c7422f5d4228e190ef9fa0247176"
+        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/7a54fc5cda8766d0a7e84e3922e0636a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122742Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20I%20Became%20a%20Legend%20After%20My%2010%20Year%20Long%20Last%20Stand%20S01E09%20720p%20x264%20WEB-DL%20%5BHindi-Jap%5D%20ESub.mkv%22&X-Amz-Signature=6cf3c45f4e7e6fa701e504c98c3ad2f2e6cbfecb84352200068ba89162215171"
       }
     },
     //Ep 10  
@@ -32344,7 +32538,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/ndhqdrhhbxd35bn"
       },
       links: {
-        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/fc5662c8fbc959aa9673ee28c38e2746?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T121336Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20I%20Became%20a%20Legend%20After%20My%2010%20Year%20Long%20Last%20Stand%20S01E10%20720p%20x264%20WEB-DL%20%5BHindi-Jap%5D%20ESub.mkv%22&X-Amz-Signature=5c92c7d57217132b54824be67a664b3317603d1a12594bdbdec9488f6a3765ac"
+        "1080p": "https://297de52426dc9b4d861466cc51253577.r2.cloudflarestorage.com/hub/fc5662c8fbc959aa9673ee28c38e2746?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=fa801ac783e98664431613d099110c43%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122746Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20I%20Became%20a%20Legend%20After%20My%2010%20Year%20Long%20Last%20Stand%20S01E10%20720p%20x264%20WEB-DL%20%5BHindi-Jap%5D%20ESub.mkv%22&X-Amz-Signature=85e217791d48604168ac5b75d497bbfeca1fbc3914384e897d1c4d041fdb6c92"
       }
     },
     //Ep 11  
@@ -32356,7 +32550,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/gixwglg1be9iby3"
       },
       links: {
-        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/a1623f83e94ce2744db4a73dd821ff58?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T125809Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20I%20Became%20a%20Legend%20After%20My%2010%20Year%20Long%20Last%20Stand%20S01E11%20720p%20x264%20WEB-DL%20%5BHindi-Jap%5D%20ESub.mkv%22&X-Amz-Signature=04217fe96547f61cba0e0198b7b27379f2d13982eb539072adf5f10742437cb5"
+        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/a1623f83e94ce2744db4a73dd821ff58?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122750Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20I%20Became%20a%20Legend%20After%20My%2010%20Year%20Long%20Last%20Stand%20S01E11%20720p%20x264%20WEB-DL%20%5BHindi-Jap%5D%20ESub.mkv%22&X-Amz-Signature=598d06e1ea220be75888522ec44daf4e2da9132a32cda9cfff9ce76861566807"
       }
     },
     // 12
@@ -32768,8 +32962,8 @@ const movies = [
 
     qualities: [
 
-    { name: "720p x264", size: "3GB", hubcloud: "https://hubcloud.ist/drive/qiamgb2bwiwaqbi", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/bb95c869615578700d8d270d0fced482?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131259Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22First.Dragon.S01.720p.AMZN.WEB-DL.Hindi.DDP2.0-Chinese.DDP2.0.H.265-4kHdHub.Com.zip%22&X-Amz-Signature=b2f34a7c67b0283f5b5029427c5938123dc8b7e53f661782c9c5e7479548cb55" },
-    { name: "1080p x264", size: "10GB", hubcloud: "https://hubcloud.ist/drive/chpdcw9cdhrhcoc", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/3680891f68edf3dbbe534d8b5c805e44?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131303Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22First.Dragon.S01.1080p.AMZN.WEB-DL.Hindi.DDP2.0-Chinese.DDP2.0.H.265-4kHdHub.Com.zip%22&X-Amz-Signature=f6221d3ed50258366cb8c5773152c00367ad7f666f4a79356560dcf67f5f0ddd" }],
+    { name: "720p x264", size: "3GB", hubcloud: "https://hubcloud.ist/drive/qiamgb2bwiwaqbi", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/bb95c869615578700d8d270d0fced482?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T121016Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22First.Dragon.S01.720p.AMZN.WEB-DL.Hindi.DDP2.0-Chinese.DDP2.0.H.265-4kHdHub.Com.zip%22&X-Amz-Signature=e36228ccb12fc04a0156cd7158bd39701087af600ffe33b9572fca1ef8893e17" },
+    { name: "1080p x264", size: "10GB", hubcloud: "https://hubcloud.ist/drive/chpdcw9cdhrhcoc", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/3680891f68edf3dbbe534d8b5c805e44?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122757Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22First.Dragon.S01.1080p.AMZN.WEB-DL.Hindi.DDP2.0-Chinese.DDP2.0.H.265-4kHdHub.Com.zip%22&X-Amz-Signature=449159f3367243c2b2cf488685dc75034928c09f3838a219268710e41f2e4936" }],
 
 
 
@@ -32783,7 +32977,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/azzaharvvfdsvsd"
       },
       links: {
-        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/1f1f4fa9c58d8182c65bece9caf3460d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131306Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20First%20Dragon%20S01E01%20720p%20x264%20WEB-DL%20Dual%20Audio%20ESub.mkv%22&X-Amz-Signature=67993e42b92f8e75c75a395b603c02325f3ae4c6cd0e80857ed6b9e180874958"
+        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/1f1f4fa9c58d8182c65bece9caf3460d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122800Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20First%20Dragon%20S01E01%20720p%20x264%20WEB-DL%20Dual%20Audio%20ESub.mkv%22&X-Amz-Signature=aef779b9565a6f5efcd39fa2dc6d4120ea00cca79a8d1b1648af2f012a7e2e60"
       }
     },
     //Ep 2  
@@ -32795,7 +32989,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/boypsrhhyegjqin"
       },
       links: {
-        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/453702caec8a711e47efe403b0b49671?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131309Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20First%20Dragon%20S01E02%20720p%20x264%20WEB-DL%20Dual%20Audio%20ESub.mkv%22&X-Amz-Signature=5712e7a060f79251ad8f0aaaae98afbd993b27914fc96655e08724f01aa76900"
+        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/453702caec8a711e47efe403b0b49671?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122804Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20First%20Dragon%20S01E02%20720p%20x264%20WEB-DL%20Dual%20Audio%20ESub.mkv%22&X-Amz-Signature=903c61f6a535f32f47d14047dafa1f62989c431f4064670024f549cac46f3e79"
       }
     },
     //Ep 3  
@@ -32807,7 +33001,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/efb9vbxxpiufipv"
       },
       links: {
-        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/a04d8f0fb17921c1706c273f41ebca08?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131313Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20First%20Dragon%20S01E03%20720p%20x264%20WEB-DL%20Dual%20Audio%20ESub.mkv%22&X-Amz-Signature=194d5163ee94da705f357a261c6283162001b3e8da96406bb21ba23f9f6e8112"
+        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/a04d8f0fb17921c1706c273f41ebca08?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122808Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20First%20Dragon%20S01E03%20720p%20x264%20WEB-DL%20Dual%20Audio%20ESub.mkv%22&X-Amz-Signature=24067bf0e205a4cd9dc217b54288077a4af760a6ef2e95cc58a0350ba6f7cfed"
       }
     },
     //Ep 4  
@@ -32819,7 +33013,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/feugkciuigfe8gx"
       },
       links: {
-        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/daa10aa788561f71918ef8298b8eb833?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131316Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20First%20Dragon%20S01E04%20720p%20x264%20WEB-DL%20Dual%20Audio%20ESub.mkv%22&X-Amz-Signature=295f0c9124efc04b9a5d03834e1960b5fb4174df438ad2000d02b2e8bad8a0a1"
+        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/daa10aa788561f71918ef8298b8eb833?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122811Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20First%20Dragon%20S01E04%20720p%20x264%20WEB-DL%20Dual%20Audio%20ESub.mkv%22&X-Amz-Signature=c20bde70d3b313655fb35376110936fff1f3d2d4f56d724405f417784e3701ed"
       }
     },
     //Ep 5  
@@ -32831,7 +33025,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/hfttnhmtngaannt"
       },
       links: {
-        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/60562297806d9eaaa2ceb77b24775c95?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131319Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20First%20Dragon%20S01E05%20720p%20x264%20WEB-DL%20Dual%20Audio%20ESub.mkv%22&X-Amz-Signature=2e9b3b5ea82f76ddd1e6d587c4ac7c9c19e0b5366a009d57587dd7c17cf1b8eb"
+        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/60562297806d9eaaa2ceb77b24775c95?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122815Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20First%20Dragon%20S01E05%20720p%20x264%20WEB-DL%20Dual%20Audio%20ESub.mkv%22&X-Amz-Signature=a2393bb7304e85fdea0b05725013b6fafe4e628d35c60dd38c92293a642b2fd9"
       }
     },
     //Ep 6  
@@ -32843,7 +33037,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/trw1lkvk6k3mm1k"
       },
       links: {
-        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/c6ab98739f98ecfa718ac03f4bb86428?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131322Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20First%20Dragon%20S01E06%20720p%20x264%20WEB-DL%20Dual%20Audio%20ESub.mkv%22&X-Amz-Signature=3f74dbffc43976062686c45ada564e7192bd3ea28470671be3c2c3afba5fcce5"
+        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/c6ab98739f98ecfa718ac03f4bb86428?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122819Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20First%20Dragon%20S01E06%20720p%20x264%20WEB-DL%20Dual%20Audio%20ESub.mkv%22&X-Amz-Signature=327b375eb0ccf8aeb7353cefe32c2b03e12e96f1efbfeaaca1e166f67f4d97a5"
       }
     },
     //Ep 7  
@@ -32855,7 +33049,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/yy7g55gvvhgh15n"
       },
       links: {
-        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/befc1c3ab9af3ddbfa64ba49474c0a7e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T121357Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20First%20Dragon%20S01E07%20720p%20x264%20WEB-DL%20Dual%20Audio%20ESub.mkv%22&X-Amz-Signature=8b266a2e127efaeb1e6a32bcc5f00a7108a7204225dc1b42ebbe4abf3b279ce0"
+        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/befc1c3ab9af3ddbfa64ba49474c0a7e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122823Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20First%20Dragon%20S01E07%20720p%20x264%20WEB-DL%20Dual%20Audio%20ESub.mkv%22&X-Amz-Signature=f146d92494f83c602c12f19ab1fcaf484316306343aa67ce27ba80a3f6df5eb2"
       }
     },
     //Ep 8  
@@ -32867,7 +33061,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/1duskbwroggokb5"
       },
       links: {
-        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/d87d85c3e4339f3aac78ed82e0988235?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131329Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20First%20Dragon%20S01E08%20720p%20x264%20WEB-DL%20Dual%20Audio%20ESub.mkv%22&X-Amz-Signature=70b5c3b0bcf989137bb97c5cdb404bf836141d77b60e297440c0c1ef7ee94da5"
+        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/d87d85c3e4339f3aac78ed82e0988235?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122827Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20First%20Dragon%20S01E08%20720p%20x264%20WEB-DL%20Dual%20Audio%20ESub.mkv%22&X-Amz-Signature=21f21fcefea54a85b6f8aa3441dc120a10e981eaed40b9b1aa6b4362417b3e43"
       }
     },
     //Ep 9  
@@ -32879,7 +33073,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/1f1szz861z68su0"
       },
       links: {
-        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/197135fb76bbf8ff19fe0a8aa50c2e53?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131332Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20First%20Dragon%20S01E09%20720p%20x264%20WEB-DL%20Dual%20Audio%20ESub.mkv%22&X-Amz-Signature=90d713315be305ac5ec7592df4dd197d5db11d95af428a076ffdfb0cb6a2c350"
+        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/197135fb76bbf8ff19fe0a8aa50c2e53?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122831Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20First%20Dragon%20S01E09%20720p%20x264%20WEB-DL%20Dual%20Audio%20ESub.mkv%22&X-Amz-Signature=0bc56577ec62cf87a5ec2bcf0091f8ba2e021897bb74e5d4e1d731857f9c3e0e"
       }
     },
     //Ep 10  
@@ -32891,7 +33085,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/dx1sxwb4dt2xvhx"
       },
       links: {
-        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/d140d901ebe07a02ed1e3daa55675a03?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131335Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20First%20Dragon%20S01E10%20720p%20x264%20WEB-DL%20Dual%20Audio%20ESub.mkv%22&X-Amz-Signature=0af26d81b9f71150636e5fa842a3537b36fd85439eeecd4660694e922d57e70a"
+        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/d140d901ebe07a02ed1e3daa55675a03?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122835Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20First%20Dragon%20S01E10%20720p%20x264%20WEB-DL%20Dual%20Audio%20ESub.mkv%22&X-Amz-Signature=171288ba2d38583e5157e4051ea76cf2e9a664c68338209881a359db0f780ebe"
       }
     },
     //Ep 11  
@@ -32903,7 +33097,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/kkvvzlqnbgiqkz2"
       },
       links: {
-        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/489415232d23afea914087962a44a3ad?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131338Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20First%20Dragon%20S01E11%20720p%20x264%20WEB-DL%20Dual%20Audio%20ESub.mkv%22&X-Amz-Signature=41247e53fe189c34a848e50a6560f1edb2f25a5e1cdda971e32d856ed1b02802"
+        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/489415232d23afea914087962a44a3ad?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122839Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20First%20Dragon%20S01E11%20720p%20x264%20WEB-DL%20Dual%20Audio%20ESub.mkv%22&X-Amz-Signature=cb3d71de9f200c1a67bc6e8e5ca92a71fb2c11975b57eb17659993a044c49551"
       }
     },
     //Ep 1  
@@ -32915,7 +33109,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/e1u1nknul1881lu"
       },
       links: {
-        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/581fb2484fc30a07e74eeceebd0f19e9?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131342Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20First%20Dragon%20S01E12%20720p%20x264%20WEB-DL%20Dual%20Audio%20ESub.mkv%22&X-Amz-Signature=b7c41a19fa034088498877f1430f93a41f66d2900056096814ad45e8f5fd9dfd"
+        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/581fb2484fc30a07e74eeceebd0f19e9?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122843Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20First%20Dragon%20S01E12%20720p%20x264%20WEB-DL%20Dual%20Audio%20ESub.mkv%22&X-Amz-Signature=9e866aae87f841a85e84723d426b66eb26390620bcb495b8a9595790d047b41f"
       }
     },
     //Ep 13  
@@ -32927,7 +33121,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/1r11w6yvyxm3y0v"
       },
       links: {
-        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/b470d347f2ce81330301553980001ca3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131345Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20First%20Dragon%20S01E13%20720p%20x264%20WEB-DL%20Dual%20Audio%20ESub.mkv%22&X-Amz-Signature=a204b0168cd90dd5df518a11ef65f1ea628ed0806572c73a2e00c653e3f00833"
+        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/b470d347f2ce81330301553980001ca3?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122846Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20First%20Dragon%20S01E13%20720p%20x264%20WEB-DL%20Dual%20Audio%20ESub.mkv%22&X-Amz-Signature=abdfa62be480a67c9ccb6b5556d7ad05c94b15787795089066764aef8025727e"
       }
     },
     //Ep 14  
@@ -32939,7 +33133,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/yseepq8esigei68"
       },
       links: {
-        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/fd7ef285ff3b6daeb39c23c73c6a386e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131348Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20First%20Dragon%20S01E14%20720p%20x264%20WEB-DL%20Dual%20Audio%20ESub.mkv%22&X-Amz-Signature=6303aa8ce67ff4f68635a405b2a99bb04d8db99e211ecd6ad6da60fd4f7521da"
+        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/fd7ef285ff3b6daeb39c23c73c6a386e?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122850Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20First%20Dragon%20S01E14%20720p%20x264%20WEB-DL%20Dual%20Audio%20ESub.mkv%22&X-Amz-Signature=a0b889d69e24b9ca885b8f14ce3467cd43bb88bf7bfd2ed63db998b22220e31b"
       }
     },
     //Ep 14  
@@ -32951,7 +33145,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/ugnpjpgzxtqq7xx"
       },
       links: {
-        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/e54c61be3f01705343fc5fb47b1786cc?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131351Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20First%20Dragon%20S01E15%20720p%20x264%20WEB-DL%20Dual%20Audio%20ESub.mkv%22&X-Amz-Signature=51cbf56d434312f9fa51c9aa071c31ad40fc11c1a23ea603571a11f67bb25988"
+        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/e54c61be3f01705343fc5fb47b1786cc?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122854Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20First%20Dragon%20S01E15%20720p%20x264%20WEB-DL%20Dual%20Audio%20ESub.mkv%22&X-Amz-Signature=1da31b3b44c2b216948370e8082934360cafa10dc02635d40d067aa87b5f6b32"
       }
     },
     //Ep 16  
@@ -32963,7 +33157,7 @@ const movies = [
         "1080p": "https://hubcloud.ist/drive/jt11j3mifp1wfjw"
       },
       links: {
-        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/705f470f4d8e541aeda9030633af91be?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261007%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261007T131355Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20First%20Dragon%20S01E16%20720p%20x264%20WEB-DL%20Dual%20Audio%20ESub.mkv%22&X-Amz-Signature=fdc94f367531691d4f07d6710c6d7b0173463cfb92641d959b899c148ce8c0de"
+        "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/705f470f4d8e541aeda9030633af91be?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261008%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261008T122858Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%5BAnimeDubHindi%5D%20First%20Dragon%20S01E16%20720p%20x264%20WEB-DL%20Dual%20Audio%20ESub.mkv%22&X-Amz-Signature=8de09d2519e4a526c5a860496503f11db723f652e95e8a7ab945f6b751097a99"
       }
     }]
 
