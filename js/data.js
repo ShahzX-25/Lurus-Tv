@@ -103,6 +103,10 @@ const movies = [
 
 // =========================================This is creting ariya========>
 
+ 
+
+  
+
 
 
 
@@ -127,6 +131,72 @@ const movies = [
 
 
 //================= letest Releases Movie =====================\\
+
+ {
+  id: "Adam And Eve",
+  title: "Adam And Eve",
+  year: "2026",
+  imdb: "x",
+  type: "movie",
+  updatedAt: "2026-10-10 10:38",
+  category: ["movies","drama","romance","bollywood","latestReleases" ],
+  duration: "40m",
+  description: "A dramatic retelling of the timeless Biblical story of Adam and Eve to Cain and Abel...",
+  image: "https://catimages.org/images/2026/10/10/Adam-and-Eve-2026-HDhub4u-Poster.jpg",
+  banner: "https://catimages.org/images/2026/10/10/Adam-and-Eve-2026-HDhub4u-Poster.jpg",
+
+  qualities: [
+
+    { name: "480p", size: "160MB", link: "https://pub-784229593bf64c1ca1b45bed1c791f9e.r2.dev/525b8d0a53d6980c08d5f4b5ea4d3e5a" },
+    { name: "720p x264", size: "400MB", link: "https://pub-784229593bf64c1ca1b45bed1c791f9e.r2.dev/97c2aaf8933e3c54a84df60cd4f86fb6" },
+    { name: "1080p x264", size: "860MB", link: "https://pub-784229593bf64c1ca1b45bed1c791f9e.r2.dev/34ed1eaa57caa7afd81138dce6ff5334" },    
+
+  ],
+
+
+
+  link: {
+
+    "480p": "https://pub-784229593bf64c1ca1b45bed1c791f9e.r2.dev/525b8d0a53d6980c08d5f4b5ea4d3e5a",
+    "720p": "https://pub-784229593bf64c1ca1b45bed1c791f9e.r2.dev/97c2aaf8933e3c54a84df60cd4f86fb6",
+    "1080p": "https://pub-784229593bf64c1ca1b45bed1c791f9e.r2.dev/34ed1eaa57caa7afd81138dce6ff5334"
+
+  }
+
+},
+
+{
+  id: "Only Me",
+  title: "Only Me",
+  year: "2026",
+  imdb: "x",
+  type: "movie",
+  updatedAt: "2026-10-11 10:31",
+  category: ["movies","drama","romance","horror","bollywood","latestReleases" ],
+  duration: "27m",
+  description: "A mysterious Mumbai model orchestrates a series of murders, carefully making herself appea...",
+  image: "https://catimages.org/images/2026/10/10/Only-Me-2026-HDhub4u-Poster.jpg",
+  banner: "https://mediaready.videoready.tv/tatasky/image/fetch/f_auto,fl_lossy,q_auto,w_926,h_462/https://cms-cdn-bucket-prod.lionmultiverse.com/Media/ONLYMEY_2026_MHI_Landscape_hero_main_f83d1499c4.png",
+
+  qualities: [
+
+    { name: "480p", size: "110MB", link: "https://pub-784229593bf64c1ca1b45bed1c791f9e.r2.dev/b4e695af88ab2fb891768b71eee9d142" },
+    { name: "720p x264", size: "280MB", link: "https://pub-784229593bf64c1ca1b45bed1c791f9e.r2.dev/d3e28c16530ba5ae7637db9dfdfbb9d4" },
+    { name: "1080p x264", size: "590MB", link: "https://pub-784229593bf64c1ca1b45bed1c791f9e.r2.dev/1efa7f48acccf842b8dd19c1cb680bc7" },    
+
+  ],
+
+
+
+  link: {
+
+    "480p": "https://pub-784229593bf64c1ca1b45bed1c791f9e.r2.dev/b4e695af88ab2fb891768b71eee9d142",
+    "720p": "https://pub-784229593bf64c1ca1b45bed1c791f9e.r2.dev/d3e28c16530ba5ae7637db9dfdfbb9d4",
+    "1080p": "https://pub-784229593bf64c1ca1b45bed1c791f9e.r2.dev/1efa7f48acccf842b8dd19c1cb680bc7"
+
+  }
+
+},
 
 {
   id: "Adbhut",
@@ -17347,7 +17417,7 @@ const movies = [
   year: "2026",
   imdb: "8.3",
   type: "show",
-  updatedAt: "2026-10-08 16:14",
+  updatedAt: "2026-10-11 10:55",
   duration: "Season 1",
   category: ["tvShows", "drama", "romance", "latestReleases"],
   description: "A realistic, emotionally resonant romance about a couple in their tenth...",
@@ -17425,7 +17495,16 @@ const movies = [
         "1080p": "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/22bfc17b5c4766197362cab3ea54812b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261010%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261010T102834Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22A.Love.Other.Than.Yours.S01E06.1080p.WEB-DL.Hindi.2.0-English.2.0.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=430df066582b75fbb166550f12b6f73a1b86c993a7c1f5627b4895e9db179c7a"
       }
     },
-    // 7
+    //Ep 7  
+    {
+      title: "Are We Allies or Enemies?",
+      thumbnail: "https://m.media-amazon.com/images/S/pv-target-images/744594c34dddf0322142a6a76417cfac4b91f360e720bc39a57ccea70b204613._BR-6_AC_SX360_FMavif_PQ65_.jpg",
+      links: {
+        "720p": "https://pub-784229593bf64c1ca1b45bed1c791f9e.r2.dev/1c8aa2f337a45c3d06f5597dcfa8bea9",
+        "1080p": "https://pub-784229593bf64c1ca1b45bed1c791f9e.r2.dev/dd49a0aff893b026e4250d0ebf558945"
+      }
+    },
+    // 8
     {
       title: "! New Eps Every Week !",
       thumbnail: "https://img.freepik.com/premium-vector/coming-soon-banner-with-grunge-brush-stroke-vector-illustration_275806-2107.jpg",
@@ -17449,7 +17528,7 @@ const movies = [
   year: "2026",
   imdb: "x",
   type: "show",
-  updatedAt: "2026-10-10 14:51",
+  updatedAt: "2026-10-11 10:56",
   duration: "Season 20",
   category: ["tvShows", "drama", "bollywood", "latestReleases"],
   description: "Salman Khan brings season 20 of the greatest reality show, serving entertainment and drama—unfilte...",
@@ -17778,7 +17857,16 @@ const movies = [
         "1080p": "https://pub-784229593bf64c1ca1b45bed1c791f9e.r2.dev/757a3ea6d73a3dd5b3ecf5a4b642fa0a"
       }
     },
-    // 35
+    //Ep 35  
+    {
+      title: "Whose Game Needs",
+      thumbnail: "https://img10.hotstar.com/image/upload/f_auto,h_124/sources/r1/cms/prod/543/1791642350543-h",
+      links: {
+        "720p": "https://pub-784229593bf64c1ca1b45bed1c791f9e.r2.dev/5d23cd6e897734bf2f3c8d3a2ee3a78f",
+        "1080p": "https://pub-784229593bf64c1ca1b45bed1c791f9e.r2.dev/cb81be764f31e916ee69a657456eff44"
+      }
+    },
+    // 36
     {
       title: "! New Episodes Everyday !",
       thumbnail: "https://img.freepik.com/premium-vector/coming-soon-banner-with-grunge-brush-stroke-vector-illustration_275806-2107.jpg",
@@ -18011,405 +18099,6 @@ const movies = [
 
 
 },
-
-{
-  id: "Gullak",
-  title: "Gullak",
-  year: "2026",
-  imdb: "9.1",
-  type: "show",
-  updatedAt: "2026-06-14 07:12",
-  duration: "Season 5",
-  category: ["tvShows", "comedy", "drama", "family", "latestReleases"],
-  description: "Watch Gullak Season 5 Latest Episodes Online in full HD on Sony LIV. Enjoy Gullak Season 5 best...",
-  image: "https://image.tmdb.org/t/p/w500/zv53kjheYrAQAL0rVJXqNj3bhEC.jpg",
-  banner: "https://origin-staticv2.sonyliv.com/videoasset_images/promo_gullak_s4_moment_envelope_54_sec_hor_wosub_wobug_sn_app_landscape_thumb.jpg",
-
-
-  seasons: [
-  {
-    seasonNumber: 5,
-
-    // qualities: [
-    //   { name: "480p", size: "470MB", link: "" },
-    //   { name: "720p HEVC", size: "1GB", link: "" },
-    //   { name: "720p x264", size: "1GB", link: "" },
-    //   { name: "1080p HEVC", size: "2.1GB", link: "" },
-    //   { name: "1080p x264", size: "2.7GB", link: "" },
-    //   { name: "1440p MULTi WEB-DL", size: "5GB", link: "" }
-
-    // ],
-
-
-    episodes: [
-    // 1
-    {
-      title: "Putaai",
-      thumbnail: "https://images.slivcdn.com/videoasset_images/manage_file/1000019194/178058686609120_Gullak_S05_Ep01_landscape_thumb.jpg?h=131&w=234&q=high",
-      links: { "720p": "https://pub-b9efa4e29b5b4f1ab376a8a73427c4de.r2.dev/18dc8da96d84cb0396251df2aad43431?token=1783077181", "1080p": "https://pub-b9efa4e29b5b4f1ab376a8a73427c4de.r2.dev/47eae7e9739fcffc450b95148c769437?token=1783079665133" }
-    },
-    // 2
-    {
-      title: "Nakli Paneer",
-      thumbnail: "https://images.slivcdn.com/videoasset_images/manage_file/1000019194/178058683745820_Gullak_S05_Ep02_landscape_thumb.jpg?h=131&w=234&q=high",
-      links: { "720p": "https://pub-b9efa4e29b5b4f1ab376a8a73427c4de.r2.dev/033d660e7c3141b8d257bc683853ef8e?token=1783077496", "1080p": "https://pub-b9efa4e29b5b4f1ab376a8a73427c4de.r2.dev/74cca59c3d371afa693d65487b9eefcc?token=1783078542124" }
-    },
-    // 3
-    {
-      title: "Puncture Maar",
-      thumbnail: "https://images.slivcdn.com/videoasset_images/manage_file/1000019512/178110486084758_Gullak_S05_Ep03_landscape_thumb.jpg?h=131&w=234&q=high",
-      links: { "720p": "https://hub.whistle.lat/af0de82da301a215d0b0f3da0840a7b0?token=1783076640125", "1080p": "https://hub.whistle.lat/c07abf1d1cdcdc9ee878e24631327c41?token=1783079726" }
-    },
-    // 4
-    {
-      title: "Akkal Daadh",
-      thumbnail: "https://images.slivcdn.com/videoasset_images/manage_file/1000019512/178110490900658_Gullak_S05_Ep04_landscape_thumb.jpg?h=131&w=234&q=high",
-      links: { "720p": "https://hub.whistle.lat/e04ca1824bf95ea7543f90147e02d51d?token=1783077436", "1080p": "https://hub.whistle.lat/ed3720136811482ceca27288c02fd303?token=1783078627125" }
-    },
-    // 5
-    {
-      title: "Striling - Puling",
-      thumbnail: "https://images.slivcdn.com/videoasset_images/manage_file/1000019684/1781705456823731_Gullak_S05_Ep05_landscape.jpg?h=131&w=234&q=high",
-      links: { "720p": "https://hub.pyramid.surf/18bbf81e0809c28dca6f8e978490d4a1?token=1783076348126", "1080p": "https://hub.pyramid.surf/dfa441aa81c1136585668d84f31a5a5c?token=1783076213126" }
-    },
-    // 6
-    {
-      title: "Svatantra Iccha",
-      thumbnail: "https://images.slivcdn.com/videoasset_images/manage_file/1000019684/1781705391740731_Gullak_S05_Ep06_landscape.jpg?h=131&w=234&q=high",
-      links: { "720p": "https://hub.pyramid.surf/0d1c172f52a0b8bd639d7c167d0cb638?token=1783076366", "1080p": "https://hub.pyramid.surf/519edb71c4762098b838524a82e669bb?token=1783078329" }
-    },
-    // 7
-    {
-      title: "Kinkartavyavimudh",
-      thumbnail: "https://images.slivcdn.com/videoasset_images/manage_file/1000019684/1781705347559731_Gullak_S05_Ep07_landscape.jpg?h=131&w=234&q=high",
-      links: { "720p": "https://hub.pyramid.surf/39fce6ceb6f1141a76d59cfd02f5c6c2?token=1783074339128", "1080p": "https://hub.pyramid.surf/4e7850ab3af68345b240953fb9aaef4b?token=1783076884128" }
-    },
-    // 8
-    {
-      title: "! New Episode Every Friday !",
-      thumbnail: "https://img.freepik.com/premium-vector/coming-soon-banner-with-grunge-brush-stroke-vector-illustration_275806-2107.jpg",
-      links: { "New Episodes Coming soon": "" }
-    }]
-
-
-
-
-
-
-  }]
-
-
-
-
-},
-
-{
-  id: "Dutton Ranch",
-  title: "Dutton Ranch",
-  year: "2026",
-  imdb: "8.4",
-  type: "show",
-  updatedAt: "2026-05-17 10:42",
-  duration: "Season 1",
-  category: ["tvShows", "drama", "latestReleases"],
-  description: "With tough times and stiff competition, Beth and Rip do what they must to survive, all while...",
-  image: "https://image.tmdb.org/t/p/w500/xsiecCxd8lkcAluw0wWwbW5CwSv.jpg",
-  banner: "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/5996/1778492385996-i",
-
-
-  seasons: [
-  {
-    seasonNumber: 1,
-
-    // qualities: [
-    //   { name: "480p", size: "470MB", link: "" },
-    //   { name: "720p HEVC", size: "1GB", link: "" },
-    //   { name: "720p x264", size: "1GB", link: "" },
-    //   { name: "1080p HEVC", size: "2.1GB", link: "" },
-    //   { name: "1080p x264", size: "2.7GB", link: "" },
-    //   { name: "1440p MULTi WEB-DL", size: "5GB", link: "" }
-
-    // ],
-
-
-    episodes: [
-    // 1
-    {
-      title: "The Untold Want",
-      thumbnail: "https://img10.hotstar.com/image/upload/f_auto,h_124/sources/r1/cms/prod/6086/1778742866086-h",
-      links: { "720p": "https://hub.pyramid.surf/6d3579113a1420062f33494f444e3906?token=1782874055117", "1080p": "https://hub.pyramid.surf/ae8d77335a8ee1c3b9618e7baf75171e?token=1782874070117" }
-    },
-    // 2
-    {
-      title: "Earn Another Day",
-      thumbnail: "https://img10.hotstar.com/image/upload/f_auto,h_124/sources/r1/cms/prod/5486/1778749215486-h",
-      links: { "720p": "https://hub.pyramid.surf/d47e77b7633d21b3102094b19c2a43ea?token=1782874115118", "1080p": "https://hub.pyramid.surf/082770d338ce92a6ee399dca511ebd06?token=1782874129118" }
-    },
-    // 3
-    {
-      title: "Act of God Business",
-      thumbnail: "https://img10.hotstar.com/image/upload/f_auto,h_124/sources/r1/cms/prod/4118/1779201074118-h",
-      links: { "720p": "https://pub-f4ba9fb2017042968ec12c06f4b42344.r2.dev/dee7a6dd2cc79c284943741f5417fe87?token=1783132534", "1080p": "https://pub-f4ba9fb2017042968ec12c06f4b42344.r2.dev/1e0e26ac501c7e398c5c10b1abe1cfc0?token=1783132585" }
-    },
-    // 4
-    {
-      title: "Start With a Bullet",
-      thumbnail: "https://img10.hotstar.com/image/upload/f_auto,h_124/sources/r1/cms/prod/3572/1779707593572-h",
-      links: { "720p": "https://hub.noirspy.buzz/18526572f92886e29cf35a020c120bd0?token=1782874220120", "1080p": "https://hub.noirspy.buzz/50486add03c34e89da83e4d264dcba41?token=1782868975120" }
-    },
-    // 5
-    {
-      title: "Peaceful Find Peace",
-      thumbnail: "https://img10.hotstar.com/image/upload/f_auto,h_124/sources/r1/cms/prod/4317/1780339644317-h",
-      links: { "720p": "https://pub-c536eeefe2f9452998643b08136745fb.r2.dev/ec74f96cdabea9f728a73e398b607056?token=1782870060121", "1080p": "https://pub-c536eeefe2f9452998643b08136745fb.r2.dev/aea5caf511c21a65f2ccc114593b3064?token=1782874284121" }
-    },
-    // 6
-    {
-      title: "A Cowboy Saint",
-      thumbnail: "https://img10.hotstar.com/image/upload/f_auto,h_124/sources/r1/cms/prod/8314/1780648248314-h",
-      links: { "720p": "https://hub.whistle.lat/f36cce176c8fe886771fa1a24da90449?token=1782870062121", "1080p": "https://hub.whistle.lat/aac97382edf484d89eada2701e8e6029?token=1782874332122" }
-    },
-    // 7
-    {
-      title: "Den of Sin",
-      thumbnail: "https://img10.hotstar.com/image/upload/f_auto,h_124/sources/r1/cms/prod/9301/1780942559301-h",
-      links: { "720p": "https://hub.pyramid.surf/e5aecf9504a5e707ebaf62823d2fcdb0?token=1782870063", "1080p": "https://hub.pyramid.surf/97b9ab07e7943d296a7ec3a04661a9e2?token=1782874379122" }
-    },
-    // 8
-    {
-      title: "Whiskey Limits",
-      thumbnail: "https://img10.hotstar.com/image/upload/f_auto,h_124/sources/r1/cms/prod/7745/1782113077745-h",
-      links: { "720p": "https://pub-f4ba9fb2017042968ec12c06f4b42344.r2.dev/9a2c66287b9ab3377ff18e06f5bf21a0?token=1783132565", "1080p": "https://pub-f4ba9fb2017042968ec12c06f4b42344.r2.dev/148fbf310fc9b95ccdcbed2f327594a9?token=1783132606" }
-    },
-    // 9
-    {
-      title: "El Padrino",
-      thumbnail: "https://img10.hotstar.com/image/upload/f_auto,h_124/sources/r1/cms/prod/6189/1782895076189-h",
-      links: { "720p": "https://pub-f4ba9fb2017042968ec12c06f4b42344.r2.dev/57dd098a27b2f93147de35c4b04f5ef5?token=1783226974", "1080p": "https://pub-f4ba9fb2017042968ec12c06f4b42344.r2.dev/391a26e24a94cace17673d6031c12740?token=1783226946" }
-    },
-    // 10
-    {
-      title: "! New Episode Releasing SooN !",
-      thumbnail: "https://img.freepik.com/premium-vector/coming-soon-banner-with-grunge-brush-stroke-vector-illustration_275806-2107.jpg",
-      links: { "New Episodes Coming soon": "" }
-    }]
-
-
-
-
-
-  }]
-
-
-
-
-},
-
-
-{
-  id: "The Hunting Party",
-  title: "The Hunting Party",
-  year: "2026",
-  type: "show",
-  imdb: "7.8",
-  updatedAt: "2026-04-24 16:39",
-  duration: "Season 2",
-  category: ["tvShows", "drama", "crime", "latestReleases"],
-  description: "Serial killer Byron May returns to freedom, secretly inhabiting another person's residence.",
-  image: "https://m.media-amazon.com/images/M/MV5BYmQ2MWUzMDYtZmUzYS00MjRmLWJkMjktOTgxN2M0ZjE5NDZlXkEyXkFqcGc@._V1_.jpg",
-  banner: "https://m.media-amazon.com/images/S/pv-target-images/a0638e34085031ba98812094ddefc46fcfc243737402efa43bb113b6eccaaf28.jpg",
-
-
-  seasons: [
-  {
-    seasonNumber: 2,
-
-    // qualities: [
-    //   { name: "480p", size: "470MB", link: "" },
-    //   { name: "720p HEVC", size: "1GB", link: "" },
-    //   { name: "720p x264", size: "1GB", link: "" },
-    //   { name: "1080p HEVC", size: "2.1GB", link: "" },
-    //   { name: "1080p x264", size: "2.7GB", link: "" },
-    //   { name: "1440p MULTi WEB-DL", size: "5GB", link: "" }
-
-    // ],
-
-
-    episodes: [
-    // 1
-    {
-      title: "Ron Simms",
-      thumbnail: "https://m.media-amazon.com/images/M/MV5BYjljMzc3ZDgtNGUwMy00ZDY4LTk1YmEtZDU3MmE1MDA5NzJkXkEyXkFqcGc@._V1_QL75_UX500_CR0,26,500,281_.jpg",
-      links: { "1080p": "https://hub.mayhem.buzz/2cf4e806fdda05c259080496b0a11f87?token=1776479078154" }
-    },
-    // 2
-    {
-      title: "Adrian Gallo",
-      thumbnail: "https://m.media-amazon.com/images/M/MV5BNTQzZjY1ZGYtNzhhZS00M2JmLTkwMmUtOTI1NTE4OGJiYjllXkEyXkFqcGc@._V1_QL75_UX500_CR0,26,500,281_.jpg",
-      links: { "720p": "https://hub.odyssey.surf/a2858229b5c0b9af84348c02fde19773?token=1776476740155", "1080p": "https://hub.odyssey.surf/1f3d3b66f830c60a7fe4b04e9c47e2c7?token=1776476741156" }
-    },
-    // 3
-    {
-      title: "Zack Lang",
-      thumbnail: "https://m.media-amazon.com/images/M/MV5BMTI3OTRhOWYtZDI5OS00NzM4LWIzYTQtNjg5NzM5ZGIzYjc3XkEyXkFqcGc@._V1_QL75_UX500_CR0,26,500,281_.jpg",
-      links: { "720p": "https://hub.mayhem.buzz/85a08c7277a86eb37175b3eedd78fec3?token=1776476743157", "1080p": "https://hub.mayhem.buzz/73f4c505d2cf37f8ff10c7f16bbee5f2?token=1776476743158" }
-    },
-    // 4
-    {
-      title: "Amanda Weiss",
-      thumbnail: "https://m.media-amazon.com/images/M/MV5BOTZhMTZhMzUtNzY5MC00YmQwLThhN2ItZjM0NmFjYTRkMWQ5XkEyXkFqcGc@._V1_QL75_UX500_CR0,26,500,281_.jpg",
-      links: { "720p": "https://hub.mayhem.buzz/258be02283e396df4fc350a1b238939e?token=1776479327158", "1080p": "https://hub.mayhem.buzz/97bdc811b8bfa0c0e1e67a1670f4ab3d?token=1776479349159" }
-    },
-    // 5
-    {
-      title: "Noah Cyrus",
-      thumbnail: "https://m.media-amazon.com/images/M/MV5BZjJmNjYzODAtNjJmNS00NjE1LWExYzktODFhNDVlOWZkNzAxXkEyXkFqcGc@._V1_QL75_UX500_CR0,26,500,281_.jpg",
-      links: { "720p": "https://hub.hailmary.lat/6f9e53bfbcbc76f692eb91910a0bb367?token=1776479393159", "1080p": "https://hub.hailmary.lat/68bdd6c14a667384eee6be30cc0a5b54?token=177647940810" }
-    },
-    // 6
-    {
-      title: "Lou Kaplan",
-      thumbnail: "https://m.media-amazon.com/images/M/MV5BZTkzMTlkYmYtNDhmNS00YWQ3LTk2MTMtOTgwNzUyMzgxYmE1XkEyXkFqcGc@._V1_QL75_UX500_CR0,26,500,281_.jpg",
-      links: { "720p": "https://hub.odyssey.surf/887fe800c1729db6b9251b014b40aef9?token=177647953412", "1080p": "https://hub.odyssey.surf/3556687a231fb47b695b693476f120e8?token=177647956812" }
-    },
-    // 7
-    {
-      title: "Sidney Fairfax",
-      thumbnail: "https://m.media-amazon.com/images/M/MV5BYTQ0MWE3YTEtMjk3NS00NGVkLWI0YzQtMjliMjRmNDBjMWI5XkEyXkFqcGc@._V1_QL75_UX500_CR0,26,500,281_.jpg",
-      links: { "720p": "https://hub.mayhem.buzz/c315e3b27d35d413e57d6cf450fd3150?token=177647345413", "1080p": "https://hub.mayhem.buzz/3360cfdd4c0724d8a017108b3013ef9c?token=177647963313" }
-    },
-    // 8
-    {
-      title: "Elliot Carr",
-      thumbnail: "https://m.media-amazon.com/images/M/MV5BNmY3MmQ5YWUtOTE2Zi00Yzg2LWJlZWUtMWEwNjk2YTA4MTgzXkEyXkFqcGc@._V1_QL75_UX500_CR0,26,500,281_.jpg",
-      links: { "720p": "https://hub.odyssey.surf/a9a562b6646391e4ad283d94da253bf7?token=177647968314", "1080p": "https://hub.odyssey.surf/55c4193bb660c6fd3677470aa28a5fe3?token=177647675214" }
-    },
-    // 9
-    {
-      title: "Colette Akins",
-      thumbnail: "https://m.media-amazon.com/images/M/MV5BZDI4ZGI2MGYtMmU4NS00MGNmLTgzMGEtYTE4YzllODBiMTA1XkEyXkFqcGc@._V1_QL75_UX500_CR0,26,500,281_.jpg",
-      links: { "720p": "https://hub.odyssey.surf/86f452fbbbe02ce50c0f87234ed862bd?token=1776478572", "1080p": "https://hub.odyssey.surf/0577fd8f49d41fb93f7d640df3d505b4?token=177647486116" }
-    },
-    // 10
-    {
-      title: "Coming soon",
-      thumbnail: "https://img.freepik.com/premium-vector/coming-soon-banner-with-grunge-brush-stroke-vector-illustration_275806-2107.jpg",
-      links: { "New Episodes Coming soon": "" }
-    }]
-
-
-
-
-
-  }]
-
-
-
-
-},
-
-{
-  id: "Perfect Family",
-  title: "Perfect Family",
-  year: "2026",
-  imdb: "8.6",
-  type: "show",
-  updatedAt: "2026-07-19 07:07",
-  duration: "Season 1",
-  category: ["tvShows", "family", "drama", "bollywood", "latestReleases"],
-  description: "Perfect Family is a deeply emotional and relatable family drama that hits close to home It beautifu...",
-  image: "https://image.tmdb.org/t/p/w400/4HZCp7StTidUMJvty4fZ2VJaQgm.jpg",
-  banner: "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000020638/1784197702176700_Perfect-Family_Ep07_landscape.jpg",
-
-
-  seasons: [
-  {
-    seasonNumber: 1,
-
-    qualities: [
-
-      // { name: "480p", size: "470MB", link: "" },
-      // { name: "720p x264", size: "1GB", link: "" },
-      // { name: "1080p x264", size: "2.7GB", link: "" },
-    ],
-
-
-
-    episodes: [
-    // 1
-    {
-      title: "Kidhar Hai Chot?",
-      thumbnail: "https://images.slivcdn.com/videoasset_images/manage_file/1000019989/1782397557136685_Perfect-Family_Ep01_landscape.jpg?h=131&w=234&q=high",
-      links: { "720p": "https://pub-49f66803e6de43978aceb51d29821c2e.r2.dev/7dd37f742e956158d07202ede89bc366", "1080p": "https://pub-49f66803e6de43978aceb51d29821c2e.r2.dev/54f1ef425074b5da4da4e5e3df2edad1" }
-    },
-    // 2
-    {
-      title: "From The Top",
-      thumbnail: "https://images.slivcdn.com/videoasset_images/manage_file/1000019989/1782397587918685_Perfect-Family_Ep02_landscape.jpg?h=131&w=234&q=high",
-      links: { "720p": "https://pub-49f66803e6de43978aceb51d29821c2e.r2.dev/b514a5524cefe231b93526cccf928952", "1080p": "https://pub-49f66803e6de43978aceb51d29821c2e.r2.dev/67255f462bcc4f6cf5889c878e469d02" }
-    },
-    // 3
-    {
-      title: "Marriage Material",
-      thumbnail: "https://images.slivcdn.com/videoasset_images/manage_file/1000020266/1782986087066988_Perfect-Family_Ep03_landscape.jpg?h=131&w=234&q=high",
-      links: { "720p": "https://pub-49f66803e6de43978aceb51d29821c2e.r2.dev/5b869d36273f6d595a789a4d3fbf73e9", "1080p": "https://pub-49f66803e6de43978aceb51d29821c2e.r2.dev/508586e5012e127f5c07f09f2ee7f30c" }
-    },
-    // 4
-    {
-      title: "The 12th Birthday",
-      thumbnail: "https://images.slivcdn.com/videoasset_images/manage_file/1000020266/1782986887468988_Perfect-Family_Ep04_landscape.jpg?h=131&w=234&q=high",
-      links: { "720p": "https://pub-49f66803e6de43978aceb51d29821c2e.r2.dev/d314fab7fefb2b34e81e56ea36f39106", "1080p": "https://pub-49f66803e6de43978aceb51d29821c2e.r2.dev/87ad712c00bd301db3365c0cc6c2e696" }
-    },
-    // 5
-    {
-      title: "Empathy: Mothers",
-      thumbnail: "https://images.slivcdn.com/videoasset_images/manage_file/1000020417/178359814815293_Perfect-Family_Ep05_landscape.jpg?h=131&w=234&q=high",
-      links: { "1080p": "https://pub-49f66803e6de43978aceb51d29821c2e.r2.dev/cac19fa2e28c855d9bc3fb1281db775b" }
-    },
-    // 6
-    {
-      title: "Empathy: Fathers",
-      thumbnail: "https://images.slivcdn.com/videoasset_images/manage_file/1000020417/178359819216493_Perfect-Family_Ep06_landscape.jpg?h=131&w=234&q=high",
-      links: { "720p": "https://pub-49f66803e6de43978aceb51d29821c2e.r2.dev/f41f800d957838b9b72f8ef66481b26d", "1080p": "https://pub-49f66803e6de43978aceb51d29821c2e.r2.dev/6ff8c485f083b6dddc637cd01e1e3908" }
-    },
-    // 7
-    {
-      title: "Coping",
-      thumbnail: "https://images.slivcdn.com/videoasset_images/manage_file/1000020638/1784197702176700_Perfect-Family_Ep07_landscape.jpg?h=131&w=234&q=high",
-      links: { "1080p": "https://pub-49f66803e6de43978aceb51d29821c2e.r2.dev/79dd708460d4f3d8ab4bcba66fc1fec0" }
-    },
-    // 8
-    {
-      title: "Family is Everything",
-      thumbnail: "https://images.slivcdn.com/videoasset_images/manage_file/1000020638/1784197736082700_Perfect-Family_Ep08_landscape.jpg?h=131&w=234&q=high",
-      links: { "1080p": "https://pub-49f66803e6de43978aceb51d29821c2e.r2.dev/db0711192f2121a73a2c06402ae50739" }
-    }]
-
-
-
-
-
-  }]
-
-
-
-
-},
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -19219,7 +18908,7 @@ const movies = [
   year: "2026",
   imdb: "6.5",
   type: "show",
-  updatedAt: "2026-10-04 13:14",
+  updatedAt: "2026-10-10 11:22",
   duration: "Season 5",
   category: ["tvShows", "comedy", "bollywood", "latestReleases"],
   description: "Comedian Kapil Sharma hosts this laugh-out-loud variety talk sho...",
@@ -19365,7 +19054,16 @@ const movies = [
         "1080p": "https://pub-c0bc7d68be164405894468aae95cff8f.r2.dev/04cfa45fd33fb3159f4318399abbd932"
       }
     },
-    // 3
+    //Ep 3  
+    {
+      title: "Beyond the Boundary",
+      thumbnail: "https://occ-0-2590-3647.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbWczF28mzNKEP14zMgm_R0PsCD2qTiLvimi2E2h8_5RKHE_tNFKWMV6KJdngY5ooC-WA9MOz78pf_chdsRcij9w6dcp600yHUc.webp?r=159",
+      links: {
+        "720p": "https://pub-784229593bf64c1ca1b45bed1c791f9e.r2.dev/bd7dfffbb34ca26f8d4d79b05d96efe3",
+        "1080p": "https://pub-784229593bf64c1ca1b45bed1c791f9e.r2.dev/6309444b89d755822789bc1941aa968d"
+      }
+    },
+    // 4
     {
       title: "! New Eps Every Saturday !",
       thumbnail: "https://img.freepik.com/premium-vector/coming-soon-banner-with-grunge-brush-stroke-vector-illustration_275806-2107.jpg",
