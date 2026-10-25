@@ -1,5 +1,5 @@
 const movies = [
-// 1 git pull origin main --forcee
+// 1 git pull origin main --force
 // 2 git add .
 // 3 git commit -m "added new Update successfully"
 // 4 git push origin main --force
