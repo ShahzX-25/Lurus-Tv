@@ -1,8 +1,9 @@
 const movies = [
 // 1 git pull origin main --force
-// 2 git add ..
-// 3 git commit -m "added new Update successfully"
-// 4 git push origin main --force
+// 2 git add . this all fils not use
+// 3 git add js/data.js index.html
+// 4 git commit -m "added new Update successfully"
+// 5 git push origin main --force
 
 // =================this is show
 
