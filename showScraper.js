@@ -192,7 +192,19 @@ async function startShowScraper() {
 
               if (hubUrl && hubUrl.includes('hubcloud')) {
                 console.log(`  🎬 Episode [${epTitle}] -> Quality [${resKey}]...`);
-                const freshLink = await extractDirectLink(page, hubUrl);
+                
+                let freshLink = null;
+                try {
+                  freshLink = await extractDirectLink(page, hubUrl);
+                } catch (err) {
+                  console.log(`    ⚠️ Page context lost, recreating page for next link...`);
+                  try {
+                    await page.close();
+                  } catch(e) {}
+                  page = await browser.newPage();
+                  await page.setUserAgent('Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0 Safari/537.36');
+                  freshLink = await extractDirectLink(page, hubUrl);
+                }
 
                 if (freshLink) {
                   let existingResProp = linksProp.value.properties.find(p => p.key && (p.key.name === resKey || p.key.value === resKey));
@@ -204,6 +216,9 @@ async function startShowScraper() {
                   totalInjections++;
                   console.log(`    ✅ Injected Episode Stream Link [${epTitle} - ${resKey}]`);
                 }
+
+                // Chota sa gap taaki server block na kare
+                await new Promise(r => setTimeout(r, 1000));
               }
             }
           }

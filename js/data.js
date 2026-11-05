@@ -100,80 +100,7 @@ const movies = [
 
 // =========================================This is creting ariya========>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+  
 
 
 
@@ -187,6 +114,39 @@ const movies = [
 
 
 //================= letest Releases Movie =====================\\
+
+{
+  id: "The Mongoose",
+  title: "The Mongoose",
+  year: "2026",
+  imdb: "5",
+  type: "movie",
+  updatedAt: "2026-11-05 10:49",
+  category: ["movies","action","thriller","hollywood" ],
+  duration: "1h 40m",
+  description: "Accused of a crime he didn't commit and with nothing to lose, a war hero (Liam Neeson) battli...",
+  image: "https://image.tmdb.org/t/p/w400/eSS5mvSG84UUuvtbHel5Yu3Wik4.jpg",
+  banner: "https://m.media-amazon.com/images/S/pv-target-images/da943587c64356285fcb747c3201b0b8806e0fd4ae8c71a2012573defd9ae2d0._SX1920_FMavif_PQ65_.jpg",
+
+  qualities: [
+
+    { name: "480p", size: "470MB", link: "https://pub-e24ad05d9b7a4eb5aefd136f9c975e8d.r2.dev/70615839f7b1c4a7b0918de199febf78" },
+    { name: "720p x264", size: "970MB", link: "https://pub-e24ad05d9b7a4eb5aefd136f9c975e8d.r2.dev/c11cb6908f0b822b95b0b006c88c125a" },
+    { name: "1080p x264", size: "2.1GB", link: "https://pub-e24ad05d9b7a4eb5aefd136f9c975e8d.r2.dev/866be4c75f8109d041889b006f686626" },    
+
+  ],
+
+
+
+  link: {
+
+    "480p": "https://pub-e24ad05d9b7a4eb5aefd136f9c975e8d.r2.dev/70615839f7b1c4a7b0918de199febf78",
+    "720p": "https://pub-e24ad05d9b7a4eb5aefd136f9c975e8d.r2.dev/c11cb6908f0b822b95b0b006c88c125a",
+    "1080p": "https://pub-e24ad05d9b7a4eb5aefd136f9c975e8d.r2.dev/866be4c75f8109d041889b006f686626"
+
+  }
+
+},
 
 {
   id: "Anakapalli",
@@ -3644,8 +3604,9 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "530MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/c25d98b1e9c282fc1e69c04f2b26b7fc" },
-  { name: "720p x264", size: "1.3GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/5f2a100cbc94f822380a019674449107" },
-  { name: "1080p x264", size: "3GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/d5a434378cda6fa78c46c275eca71572" }],
+  { name: "720p x264", size: "1.3GB", hubcloud: "https://hubcloud.ist/drive/yi6gkyrpy2dlpyv", link: "" },
+  { name: "1080p x264", size: "3GB", hubcloud: "https://hubcloud.ist/drive/xnxoproflpuqiqg", link: "" }
+ ],
 
 
 
@@ -3653,7 +3614,6 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/c25d98b1e9c282fc1e69c04f2b26b7fc",
     "720p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/5f2a100cbc94f822380a019674449107",
     "1080p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/d5a434378cda6fa78c46c275eca71572"
 
@@ -3677,8 +3637,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "600MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/04cb983ae066777f092e74f3a45473be" },
-  { name: "720p x264", size: "1.4GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/a269296c9aee03f72589607a1b3bf98e" },
-  { name: "1080p x264", size: "3.4GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/a62d669f83d1604efe47222e0023d5e5" }],
+  { name: "720p x264", size: "1.4GB", link: "https://hubcloud.ist/drive/aakft59ub1a5q1d" },
+  { name: "1080p x264", size: "3.4GB", hubcloud: "https://hubcloud.ist/drive/wzppvyp8zpeqvnv", link: "" }],
 
 
 
@@ -3686,8 +3646,6 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/04cb983ae066777f092e74f3a45473be",
-    "720p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/a269296c9aee03f72589607a1b3bf98e",
     "1080p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/a62d669f83d1604efe47222e0023d5e5"
 
   }
@@ -3710,8 +3668,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "370MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/30e65d006d80fe92830fe9e578ac5305" },
-  { name: "720p x264", size: "960MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/f158fce8059f5e5bea841e7b6c930e99" },
-  { name: "1080p x264", size: "2.1GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/9082ba8e46de4ce7454130da046e9915" }],
+  { name: "720p x264", size: "960MB", link: "https://hubcloud.ist/drive/geqzu5tzewzxmyi" },
+  { name: "1080p x264", size: "2.1GB", hubcloud: "https://hubcloud.ist/drive/uk50qfop03f76k7", link: "" }],
 
 
 
@@ -3719,8 +3677,6 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/30e65d006d80fe92830fe9e578ac5305",
-    "720p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/f158fce8059f5e5bea841e7b6c930e99",
     "1080p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/9082ba8e46de4ce7454130da046e9915"
 
   }
@@ -3743,8 +3699,9 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "550MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/ca876f4c8a81b6950e231dfe5c1e2773" },
-  { name: "720p x264", size: "1.1GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/148e688e98360fea1f870e25e3c85264" },
-  { name: "1080p x264", size: "2.9GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/ecb37e2718864ab2ac1c879df32cdc1f" }],
+  { name: "720p x264", size: "1.1GB", hubcloud: "https://hubcloud.ist/drive/176iwppioriw901", link: "" },
+  { name: "1080p x264", size: "2.9GB", hubcloud: "https://hubcloud.ist/drive/iq25ylg4yl0l1yx", link: "" }
+ ],
 
 
 
@@ -3752,7 +3709,6 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/ca876f4c8a81b6950e231dfe5c1e2773",
     "720p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/148e688e98360fea1f870e25e3c85264",
     "1080p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/ecb37e2718864ab2ac1c879df32cdc1f"
 
@@ -3776,8 +3732,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "510MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/2873a225c8299cce46866dc3cc30f897" },
-  { name: "720p x264", size: "1.3GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/f326b5020265fba87c5adaebcce7b989" },
-  { name: "1080p x264", size: "3GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/af7cb2206c749bb8c875ba72847b5105" }],
+  { name: "720p x264", size: "1.3GB", hubcloud: "https://hubcloud.ist/drive/dwjexbejkk6xajp", link: "" },
+  { name: "1080p x264", size: "3GB", hubcloud: "https://hubcloud.ist/drive/gmzyguffbzgydsz", link: "" }],
 
 
 
@@ -3785,7 +3741,6 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/2873a225c8299cce46866dc3cc30f897",
     "720p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/f326b5020265fba87c5adaebcce7b989",
     "1080p": ""
 
@@ -3809,8 +3764,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "540MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/a67b291f5b8184947be04c617533b770" },
-  { name: "720p x264", size: "1.3GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/927c8fac781f3a331cf0dba0d0bc0abd" },
-  { name: "1080p x264", size: "3GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/b1a1094f827f4df8990ae40e997e3fde" }],
+  { name: "720p x264", size: "1.3GB", hubcloud: "https://hubcloud.ist/drive/sgspfq03rgg93kq", link: "" },
+  { name: "1080p x264", size: "3GB", hubcloud: "https://hubcloud.ist/drive/poekyfd3oyeyx2k", link: "" }],
 
 
 
@@ -3818,7 +3773,6 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/a67b291f5b8184947be04c617533b770",
     "720p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/927c8fac781f3a331cf0dba0d0bc0abd",
     "1080p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/b1a1094f827f4df8990ae40e997e3fde"
 
@@ -3842,9 +3796,9 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "370MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/7a0514a9cdaaa2233d9168704334b409" },
-  { name: "720p x264", size: "940MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/7a5bd4e2293dbd9c807c4cfe1de53276" },
-  { name: "1080p x264", size: "2GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/dec8ca83e04aa687018cb942342ba7ca" },
-  { name: "1440p MULTi WEB-DL", size: "5.2GB", hubcloud: "https://hubcloud.ist/drive/4i8tl4mkbficwur", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/3fc9023080ac50ff25bb92d8495e298d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261104%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261104T081750Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Ip.Man.Kung.Fu.Legend.2026.1080p.AMZN.WEB-DL.Multi.DDP2.0.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=7d0aab596e77bd4b36d2186a6413c4d20defb7284b12830e0a77d2512cdfc01b" }],
+  { name: "720p x264", size: "940MB", hubcloud: "https://hubcloud.ist/drive/i3uui6xx3axu6xa", link: "" },
+  { name: "1080p x264", size: "2GB", hubcloud: "https://hubcloud.ist/drive/vp6h1vxvvrvx51d", link: "" },
+ ],
 
 
 
@@ -3852,7 +3806,6 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/7a0514a9cdaaa2233d9168704334b409",
     "720p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/7a5bd4e2293dbd9c807c4cfe1de53276",
     "1080p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/dec8ca83e04aa687018cb942342ba7ca"
 
@@ -3876,8 +3829,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "330MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/70f79f6966fd7dc3d584bef2637227e1" },
-  { name: "720p x264", size: "870MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/edf4fede9c1b8f2280fa8171af886fda" },
-  { name: "1080p x264", size: "1.8GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/b4b2ca26ed3a21f807505c73e8941cd5" }],
+  { name: "720p x264", size: "870MB", hubcloud: "https://hubcloud.ist/drive/z1mygx7ma7aot8n", link: "" },
+  { name: "1080p x264", size: "1.8GB", hubcloud: "https://hubcloud.ist/drive/sh80bgscqa1c78d", link: "" }],
 
 
 
@@ -3885,7 +3838,6 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/70f79f6966fd7dc3d584bef2637227e1",
     "720p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/edf4fede9c1b8f2280fa8171af886fda",
     "1080p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/b4b2ca26ed3a21f807505c73e8941cd5"
 
@@ -3909,8 +3861,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "510MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/2502a9c5066f3a1bc9dfe41ff6060a64" },
-  { name: "720p x264", size: "1.2GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/d1bfa1999c04e6a2dc8b41d46f225dec" },
-  { name: "1080p x264", size: "2.8GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/dd002022980e3443b3a07f954f1cf3d1" }],
+  { name: "720p x264", size: "1.2GB", hubcloud: "https://hubcloud.ist/drive/kzhhcbcws1tbhbw", link: "" },
+  { name: "1080p x264", size: "2.8GB", hubcloud: "https://hubcloud.ist/drive/knkjk1vsp1kyyrd", link: "" }],
 
 
 
@@ -3918,7 +3870,6 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/2502a9c5066f3a1bc9dfe41ff6060a64",
     "720p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/d1bfa1999c04e6a2dc8b41d46f225dec",
     "1080p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/dd002022980e3443b3a07f954f1cf3d1"
 
@@ -3942,8 +3893,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "410MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/1a46143d07409cdf5d7d8f6b7143e32e" },
-  { name: "720p x264", size: "1GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/85972cc2d1c33f1e3ab05e7c841d314e" },
-  { name: "1080p x264", size: "2.3GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/50dc2f8c00d6fbb812dda1872c59b6e0" }],
+  { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/jr1zfjprkivzi4w", link: "" },
+  { name: "1080p x264", size: "2.3GB", hubcloud: "https://hubcloud.ist/drive/cub6omc1gfgx4gu", link: "" }],
 
 
 
@@ -3951,7 +3902,6 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/1a46143d07409cdf5d7d8f6b7143e32e",
     "720p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/85972cc2d1c33f1e3ab05e7c841d314e",
     "1080p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/50dc2f8c00d6fbb812dda1872c59b6e0"
 
@@ -3975,9 +3925,9 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "410MB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/faee64df0a234cadb4899fb4265739cc" },
-  { name: "720p x264", size: "1GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/e9c1114dc63a285663c6097c7254eebd" },
-  { name: "1080p x264", size: "2.3GB", link: "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/e3d2cdf3183feb040b62eb1917c0f4bf" },
-  { name: "1440p MULTi WEB-DL", size: "4.6GB", hubcloud: "https://hubcloud.ist/drive/xqynnecwl1hwqfp", link: "https://87bc29edda9ac0f5591377cf744d9a37.r2.cloudflarestorage.com/hub/dc1a7eb7b8caf15a953db01fa9b9295f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=c4a314ca3f1102bcd664fe54764a50f6%2F20261104%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261104T081753Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Hokum.2026.1080p.AMZN.WEB-DL.Multi.DDP2.0.H.264-4kHdHub.Com.mkv%22&X-Amz-Signature=5e69f18b46d67029160698a66b00e2b1e70603946cd3134266ec289e1e49374d" }],
+  { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/ptbncunqqttkttk", link: "" },
+  { name: "1080p x264", size: "2.3GB", hubcloud: "https://hubcloud.ist/drive/ixpio7x8tmo27o7", link: "" },
+ ],
 
 
 
@@ -3985,7 +3935,6 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/faee64df0a234cadb4899fb4265739cc",
     "720p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/e9c1114dc63a285663c6097c7254eebd",
     "1080p": "https://pub-205e2bebe9f34511abb43ec02c17344d.r2.dev/e3d2cdf3183feb040b62eb1917c0f4bf"
 
@@ -4009,9 +3958,9 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "470MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/e5b498e2579b08a848e604d974e5fda6" },
-  { name: "720p x264", size: "1.1GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/6282ca8c42f1cfc85ef9890ab4583b57" },
-  { name: "1080p x264", size: "2.6GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/4b44f08d5b05b5ac667f784b224484bc" },
-  { name: "1440p MULTi WEB-DL", size: "3.8GB", hubcloud: "https://hubcloud.ist/drive/8avfnpm8lbvagpa", link: "https://5cf443a1e229c0b4715020b95fafcbc9.r2.cloudflarestorage.com/hub2/1cc9da319663fc4e0a9589d70dcc4b8a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=73154f7d03f398dbc4ecfff413ad3db3%2F20261104%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261104T070918Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Bombay.Stories.2026.1080p.WEB-DL.Hindi.DDP5.1.H.264-HDHub4u.Ms.mkv%22&X-Amz-Signature=7e4d29e7ee8f59f4c0c4b79883dd0a3020af55e19e2d15811e06103ae11a3e89" }],
+  { name: "720p x264", size: "1.1GB", hubcloud: "https://hubcloud.ist/drive/yutgezutqsu3iif", link: "" },
+  { name: "1080p x264", size: "2.6GB", hubcloud: "https://hubcloud.ist/drive/6ms9obt126bo5nb", link: "" },
+ ],
 
 
 
@@ -4019,7 +3968,6 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-634337561459459daa49b2489f10d39e.r2.dev/e5b498e2579b08a848e604d974e5fda6",
     "720p": "https://pub-634337561459459daa49b2489f10d39e.r2.dev/6282ca8c42f1cfc85ef9890ab4583b57",
     "1080p": "https://pub-634337561459459daa49b2489f10d39e.r2.dev/4b44f08d5b05b5ac667f784b224484bc"
 
@@ -4043,8 +3991,8 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "440MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/0b429707bf49fbe9616f960db0d3b23a" },
-  { name: "720p x264", size: "1GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/6e2bdbe29a6fc95c58fcd8feb9ccd8cb" },
-  { name: "1080p x264", size: "2.3GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/55452a280387511e12762ce0b8e66ce8" }],
+  { name: "720p x264", size: "1GB", hubcloud: "https://hubcloud.ist/drive/obmztvnt7gzd18u", link: "" },
+  { name: "1080p x264", size: "2.3GB", hubcloud: "https://hubcloud.ist/drive/spht1apo6ipwwwh", link: "" }],
 
 
 
@@ -4052,7 +4000,6 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-634337561459459daa49b2489f10d39e.r2.dev/0b429707bf49fbe9616f960db0d3b23a",
     "720p": "https://pub-634337561459459daa49b2489f10d39e.r2.dev/6e2bdbe29a6fc95c58fcd8feb9ccd8cb",
     "1080p": "https://pub-634337561459459daa49b2489f10d39e.r2.dev/55452a280387511e12762ce0b8e66ce8"
 
@@ -4076,9 +4023,9 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "350MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/bdb02ce8f82cc2fa0dee8b1f751bce69" },
-  { name: "720p x264", size: "860", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/d952788cb7f522ff764bcc2a01629b6d" },
-  { name: "1080p x264", size: "1.8GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/875ed2ec8d61483c19195f8f0067a0db" },
-  { name: "HQ 1080p", size: "8.8GB", hubcloud: "https://hubcloud.ist/drive/mbjsujbwx9jjfv1", link: "https://4dad9ad3e94138b7447532d7884e3068.r2.cloudflarestorage.com/hub/e797fe1ed465293d9adc2d6f5960c0ca?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a55b70f3401bb80da58b947f6aa4bbac%2F20261104%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261104T081758Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The%20Woman%20in%20the%20Yard%20%282025%29%201080p%20BluRay%20x264%20%5BHindi%20NF%20DDP%205.1%20640kbps%20%2B%20English%20DDP%207.1%5D%20ESub-%28j3rico-4kHdHub%29.mkv%22&X-Amz-Signature=e4e0c662f2a7dbfea1877a25bba00f432d67396c4bafdceff7dd74a56a03eaf8" }],
+  { name: "720p x264", size: "860", hubcloud: "https://hubcloud.ist/drive/12vvfjlj9gzwhtr", link: "" },
+  { name: "1080p x264", size: "1.8GB", hubcloud: "https://hubcloud.ist/drive/qm9mbmmweeiqnqc", link: "" },
+ ],
 
 
 
@@ -4086,7 +4033,6 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-634337561459459daa49b2489f10d39e.r2.dev/bdb02ce8f82cc2fa0dee8b1f751bce69",
     "720p": "https://pub-634337561459459daa49b2489f10d39e.r2.dev/d952788cb7f522ff764bcc2a01629b6d",
     "1080p": "https://pub-634337561459459daa49b2489f10d39e.r2.dev/875ed2ec8d61483c19195f8f0067a0db"
 
@@ -4110,9 +4056,9 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "490MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/f15ea00ca9179ff56fff699b8aba9b06" },
-  { name: "720p x264", size: "1.1GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/28297efbffab88f095d51bd3f308b588" },
-  { name: "1080p x264", size: "2.5GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/43bd9021c77b4522338dbba578945907" },
-  { name: "1440p MULTi WEB-DL", size: "5.7GB", hubcloud: "https://hubcloud.ist/drive/vawe1xmzk3vljxz", link: "https://b4d59c62522ca804dbeb6ad6c6715e3c.r2.cloudflarestorage.com/hub/abf21bd4931d44479ed2a37b13aa8e89?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a5a6b933fd680a505c98b4169e368b79%2F20261104%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261104T081802Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The%20Friend%20%282024%29%201080p%20AMZN%20WEB-DL%20x264%20%5BHindi%20NF%20DDP%205.1%20640kbps%20%2B%20English%20DDP%205.1%5D%20ESub-%28BYNDR-4kHdHub%29.mkv%22&X-Amz-Signature=af95193232770dfd0df0069348eede62a055d0542ad782af92130a1c76abc1e3" }],
+  { name: "720p x264", size: "1.1GB", hubcloud: "https://hubcloud.ist/drive/32gsbql1v3ylbkv", link: "" },
+  { name: "1080p x264", size: "2.5GB", hubcloud: "https://hubcloud.ist/drive/whwhuozybufjuuw", link: "" },
+ ],
 
 
 
@@ -4120,7 +4066,6 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-634337561459459daa49b2489f10d39e.r2.dev/f15ea00ca9179ff56fff699b8aba9b06",
     "720p": "https://pub-634337561459459daa49b2489f10d39e.r2.dev/28297efbffab88f095d51bd3f308b588",
     "1080p": "https://pub-634337561459459daa49b2489f10d39e.r2.dev/43bd9021c77b4522338dbba578945907"
 
@@ -4144,9 +4089,9 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "590MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/d50b54db9e7ad5ec4709b84dd01d0339" },
-  { name: "720p x264", size: "1.4GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/f144f598998678886cdf5eedfb19d2ec" },
-  { name: "1080p x264", size: "3.2GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/942bc55cee11ddf42282a0ad6c9e685b" },
-  { name: "1440p MULTi WEB-DL", size: "4.1GB", hubcloud: "https://hubcloud.ist/drive/xas9weqsh1fqbe1", link: "https://5cf443a1e229c0b4715020b95fafcbc9.r2.cloudflarestorage.com/hub2/38ac3ea8b1f4a38776541006d9a7f088?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=73154f7d03f398dbc4ecfff413ad3db3%2F20261104%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261104T081804Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Nilakanta.2026.UNCUT.1080p.SNXT.WEB-DL.Hindi.DDP5.1-Telugu.DDP5.1.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=337ed10f96b73e944e29b1897cb434ae1d3b3b681e31d024e71a2bf78c75e694" }],
+  { name: "720p x264", size: "1.4GB", hubcloud: "https://hubcloud.ist/drive/cleyyacky8owasl", link: "" },
+  { name: "1080p x264", size: "3.2GB", hubcloud: "https://hubcloud.ist/drive/ncxfcnn31n2tnsw", link: "" },
+ ],
 
 
 
@@ -4154,7 +4099,6 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-634337561459459daa49b2489f10d39e.r2.dev/d50b54db9e7ad5ec4709b84dd01d0339",
     "720p": "https://pub-634337561459459daa49b2489f10d39e.r2.dev/f144f598998678886cdf5eedfb19d2ec",
     "1080p": "https://pub-634337561459459daa49b2489f10d39e.r2.dev/942bc55cee11ddf42282a0ad6c9e685b"
 
@@ -4178,9 +4122,9 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "450MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/326ffa2b042b6b714dcc1626f2f255be" },
-  { name: "720p x264", size: "1.1GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/f499f306270bd9a1ab3bf8ca9e5a5752" },
-  { name: "1080p x264", size: "2.4GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/889998e5638134def74c86953a0aec35" },
-  { name: "1440p MULTi WEB-DL", size: "2.8GB", hubcloud: "https://hubcloud.ist/drive/1segevm7m8v5e7v", link: "https://5cf443a1e229c0b4715020b95fafcbc9.r2.cloudflarestorage.com/hub2/dc6cb535ffb317c25944b756eaebdc13?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=73154f7d03f398dbc4ecfff413ad3db3%2F20261104%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261104T081807Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Bebe.Main.Badmash.Banuga.2026.1080p.KONE.WEB-DL.Punjabi.AAC2.0.ESub.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=eec482914e7baa3453b13afecd0f9e28b6cc1ba7241057048e448ee4c005a6c4" }],
+  { name: "720p x264", size: "1.1GB", hubcloud: "https://hubcloud.ist/drive/spu3xmiwpp13phs", link: "" },
+  { name: "1080p x264", size: "2.4GB", hubcloud: "https://hubcloud.ist/drive/vp3idsueuuvkkvg", link: "" },
+ ],
 
 
 
@@ -4188,7 +4132,6 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-634337561459459daa49b2489f10d39e.r2.dev/326ffa2b042b6b714dcc1626f2f255be",
     "720p": "https://pub-634337561459459daa49b2489f10d39e.r2.dev/f499f306270bd9a1ab3bf8ca9e5a5752",
     "1080p": "https://pub-634337561459459daa49b2489f10d39e.r2.dev/889998e5638134def74c86953a0aec35"
 
@@ -4212,9 +4155,9 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "610MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/984d1e98ab36a35c9254d014e6666971" },
-  { name: "720p x264", size: "1.5GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/e282800c49f2ab5afbdd560093275ec9" },
-  { name: "1080p x264", size: "3.3GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/1417e026c0078b7e3ede17f155fd8105" },
-  { name: "1440p MULTi WEB-DL", size: "7.5GB", hubcloud: "https://hubcloud.ist/drive/zxdzzoxokaic8eh", link: "https://5cf443a1e229c0b4715020b95fafcbc9.r2.cloudflarestorage.com/hub2/c2b7f2f198a7cad643075af9a2ae1ea0?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=73154f7d03f398dbc4ecfff413ad3db3%2F20261104%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261104T072133Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mahakavya.Shri.Ramayan.Katha.2026.HQ.1080p.HDTC.Hindi.Clean.x264-HDHub4u.Ms.mkv%22&X-Amz-Signature=bfae73e241fe99817b00f3033f31fd0ecd0aeb5d0b1fa41764f09d59504b1f61" }],
+  { name: "720p x264", size: "1.5GB", hubcloud: "https://hubcloud.ist/drive/1ec51d5fjgh3fhj", link: "" },
+  { name: "1080p x264", size: "3.3GB", hubcloud: "https://hubcloud.ist/drive/vptxpzkakkwjvjf", link: "" },
+ ],
 
 
 
@@ -4222,7 +4165,6 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-634337561459459daa49b2489f10d39e.r2.dev/984d1e98ab36a35c9254d014e6666971",
     "720p": "https://pub-634337561459459daa49b2489f10d39e.r2.dev/e282800c49f2ab5afbdd560093275ec9",
     "1080p": "https://pub-634337561459459daa49b2489f10d39e.r2.dev/1417e026c0078b7e3ede17f155fd8105"
 
@@ -4234,7 +4176,7 @@ const movies = [
   id: "The Vvaan",
   title: "The Vvaan",
   year: "2026",
-  imdb: "8.3",
+  imdb: "6.5",
   type: "movie",
   updatedAt: "2026-09-26 16:58",
   category: ["movies", "action", "adventure", "fantasy", "thriller", "bollywood", "latestReleases"],
@@ -4246,10 +4188,9 @@ const movies = [
   qualities: [
 
   { name: "480p", size: "460MB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/5661847a074ac46775873822cc65a0b1" },
-  { name: "720p x264", size: "1.1GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/b0331ffa51e0e29baac9bc7162d8a6fd" },
-  { name: "1080p x264", size: "2.6GB", link: "https://pub-634337561459459daa49b2489f10d39e.r2.dev/8a771bd496e13956e914c897fdcf067f" },
-  { name: "HQ-Rip 1080p", size: "7GB", hubcloud: "https://hubcloud.ist/drive/sz7zbdisz7npnps", link: "https://5cf443a1e229c0b4715020b95fafcbc9.r2.cloudflarestorage.com/hub2/3409da97a36de13d11552ce744ecd555?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=73154f7d03f398dbc4ecfff413ad3db3%2F20261104%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261104T080109Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Vvaan.2026.HQ-Rip.1080p.V2-HDTC.Hindi-LiNE.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=6f3e4843abe719b18962dd8d657ae1a13d5a5148ee9ed6a10bd841d3969758ba" },
-  { name: "HQ 1080p", size: "13.7GB", hubcloud: "https://hubcloud.ist/drive/kepo7jkowv7bp6o", link: "https://5cf443a1e229c0b4715020b95fafcbc9.r2.cloudflarestorage.com/hub2/7581e1d457ca0aee1d3b06a4e1299e5b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=73154f7d03f398dbc4ecfff413ad3db3%2F20261104%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261104T081327Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22The.Vvaan.2026.HQ.1080p.V2-HDTC.Hindi-LiNE.x264-HDHub4u.Ag.mkv%22&X-Amz-Signature=a622c1d8ffc4c98ca83906c7bb11c5987f4b1560f6f5579d769df5eaae1f2cb1" }],
+  { name: "720p x264", size: "1.1GB", hubcloud: "https://hubcloud.ist/drive/b4n5xchub1diob1", link: "" },
+  { name: "1080p x264", size: "2.6GB", hubcloud: "https://hubcloud.ist/drive/omvajaskh1nohmi", link: "" },
+ ],
 
 
 
@@ -4257,7 +4198,6 @@ const movies = [
 
   link: {
 
-    "480p": "https://pub-634337561459459daa49b2489f10d39e.r2.dev/5661847a074ac46775873822cc65a0b1",
     "720p": "https://pub-634337561459459daa49b2489f10d39e.r2.dev/b0331ffa51e0e29baac9bc7162d8a6fd",
     "1080p": "https://pub-634337561459459daa49b2489f10d39e.r2.dev/8a771bd496e13956e914c897fdcf067f"
 
@@ -8708,7 +8648,16 @@ const movies = [
         "1080p": "https://pub-f3076d610ba74486a85f5883cbecb0bd.r2.dev/6c8e1ed32b669ad4067c9bb6c359e0de"
       }
     },
-    // 4
+    //Ep 4  
+    {
+      title: "Saif Ali Khan and Kareena",
+      thumbnail: "https://img10.hotstar.com/image/upload/f_auto,h_124/sources/r1/cms/prod/7112/1793787757112-h",
+      links: {
+        "720p": "https://pub-e24ad05d9b7a4eb5aefd136f9c975e8d.r2.dev/f45ee5d412f0ed8ed5953f56b3b220fb",
+        "1080p": "https://pub-e24ad05d9b7a4eb5aefd136f9c975e8d.r2.dev/44178728050b17448795a39bad98a9d2"
+      }
+    },
+    //Ep 5
     {
       title: "! New Eps Every Week !",
       thumbnail: "https://img.freepik.com/premium-vector/coming-soon-banner-with-grunge-brush-stroke-vector-illustration_275806-2107.jpg",
@@ -9584,7 +9533,16 @@ const movies = [
         "1080p": "https://pub-e24ad05d9b7a4eb5aefd136f9c975e8d.r2.dev/f6f0148741331db684df712123894e57"
       }
     },
-    // 60
+    //Ep 60  
+    {
+      title: "Bada Expose",
+      thumbnail: "https://img10.hotstar.com/image/upload/f_auto,h_124/sources/r1/cms/prod/4301/1793804724301-h",
+      links: {
+        "720p": "https://pub-e24ad05d9b7a4eb5aefd136f9c975e8d.r2.dev/6a06ef15942c4d223304d456afede1c2",
+        "1080p": "https://pub-e24ad05d9b7a4eb5aefd136f9c975e8d.r2.dev/8d3eb23c369130c50ca63b0d53f6083f"
+      }
+    },
+    // 61
     {
       title: "! New Episodes Everyday !",
       thumbnail: "https://img.freepik.com/premium-vector/coming-soon-banner-with-grunge-brush-stroke-vector-illustration_275806-2107.jpg",
