@@ -1,0 +1,57 @@
+name: Lurus TV Auto Link Scraper
+
+on:
+  # # Internal GitHub Cron Schedules (6:00 AM & 1:00 PM IST)
+  # schedule:
+  #   - cron: '30 0 * * *'   # 6:00 AM IST (00:30 UTC)
+  #   - cron: '30 7 * * *'   # 1:00 PM IST (07:30 UTC)
+
+  # External Webhook Trigger (e.g. Cron-Job.org)
+  repository_dispatch:
+    types: [trigger-scraper]
+
+  # Manual trigger via GitHub Actions UI
+  workflow_dispatch:
+
+jobs:
+  scrape-and-push:
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js Environment
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install Dependencies
+        run: |
+          npm ci || npm install
+
+      - name: Run Scrapers
+        run: |
+          echo "🚀 Starting Automated Scraping..."
+          node movieScraper.js || true
+          node showScraper.js || true
+          node animeScraper.js || true
+
+      - name: Commit and Push Changes
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          
+          git add js/data.js
+          
+          if git diff --staged --quiet; then
+            echo "⚠️ No changes detected in js/data.js"
+          else
+            git commit -m "added new Update successfully"
+            git push origin main
+            echo "✅ Successfully updated js/data.js and pushed to main branch!"
+          fi
