@@ -1,0 +1,409 @@
+/* Fonts Page */
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+/* =================GLOBAL=================*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #fff;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+h2 {
+    font-size: 20px;
+    color: #ffffff;
+    letter-spacing: .25px;
+}
+
+h2 a {
+    color: #ccc;
+
+}
+
+h2 a:hover {
+    color: #e70909;
+}
+
+main {
+    /* font */
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+
+/* <!-- ================= HEADER ================= --> */
+.navbar {
+    width: 100%;
+    background: #000000;
+    padding: 12px 4%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+}
+
+/* container keeps everything on one row; allow shrink for search */
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+    /* do NOT allow wrapping so links don't drop below */
+    flex-wrap: nowrap;
+}
+
+/* logo fixed-size */
+.logo {
+    font-size: 25px;
+    font-weight: 700;
+    color: #fff;
+    flex: 0 0 auto;
+    /* never shrink to zero */
+    white-space: nowrap;
+}
+
+.logo span {
+    color: #e50914;
+}
+
+/* NAV LINKS: do not wrap, enable horizontal scroll when needed */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    flex: 0 0 auto;
+    /* keep natural width; don't stretch */
+    white-space: nowrap;
+    /* keep items in one line */
+    overflow-x: auto;
+    /* allow horizontal scroll if not enough space */
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 6px;
+    /* small padding so scroll doesn't cut text */
+}
+
+/* hide native scrollbar but keep scrollable */
+.nav-links::-webkit-scrollbar {
+    height: 6px;
+    display: none;
+}
+
+.nav-links {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+/* individual links */
+.nav-links a {
+    display: inline-block;
+    color: #fff;
+    font-size: 15px;
+    padding: 6px 4px;
+    text-decoration: none;
+
+    /* font */
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.nav-links a:hover {
+    color: #0c70ce;
+    transform: scale(1.1);
+
+}
+
+/* make sure the hamburger/icon (if present) is shown at end */
+.nav-links li img {
+    display: block;
+    height: 20px;
+    width: auto;
+}
+
+/* Sidebar Setup */
+.sidebar {
+    position: fixed;
+    top: 0;
+    right: -280px;
+    /* Shuru mein screen se bahar */
+    width: 260px;
+    height: 100vh;
+    background: #0a0a0a;
+    z-index: 10000;
+    transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex;
+    flex-direction: column;
+    box-shadow: -10px 0 20px rgba(0, 0, 0, 0.8);
+}
+
+.sidebar.active {
+    right: 0;
+    /* Click par andar aayega */
+}
+
+.sidebar-header {
+    padding: 25px 20px;
+    background: #e50914;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+#closeMenu {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+.sidebar-content {
+    display: flex;
+    flex-direction: column;
+    /* Sab ek ke niche ek */
+    padding: 20px 0;
+}
+
+.sidebar-content a {
+    color: #eee;
+    padding: 15px 25px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    border-bottom: 1px solid #1a1a1a;
+    transition: 0.3s;
+}
+
+.sidebar-content a:hover {
+    background: #1a1a1a;
+    color: #e50914;
+    padding-left: 35px;
+}
+
+/* Background Overlay */
+.menu-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 9999;
+    display: none;
+    backdrop-filter: blur(3px);
+}
+
+.menu-overlay.active {
+    display: block;
+}
+
+/* ================= RESPONSIVE ADJUSTMENTS ================= */
+/* tablet-ish: shrink search, smaller gaps */
+@media (max-width:900px) {
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+        padding: 6px 6px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+}
+
+/* mobile narrow: make search tiny but present, ensure links remain visible (scrollable) */
+@media (max-width:480px) {
+
+    .navbar {
+        height: 61px;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 15px;
+        padding: 4px 1px;
+        margin: 1px 0px;
+    }
+
+    .logo {
+        font-size: 23px;
+        margin: 1px -4px;
+    }
+
+    ul .op {
+        display: none;
+    }
+}
+
+/* extra safety: force show nav-links if something else hides them */
+@media (max-width:900px) {
+    .nav-links {
+        display: flex !important;
+    }
+}
+
+
+/* =================================================================== */
+
+.main-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 50px;
+    padding: 80px 5%;
+    flex-wrap: wrap;
+}
+
+/* Poster Styling */
+.poster-side {
+    flex: 1;
+    max-width: 380px;
+    text-align: center;
+}
+
+.movie-banner {
+    width: 100%;
+    height: 60vh;
+    border-radius: 12px;
+    border: 3px solid #e50914;
+    box-shadow: 0 0 25px rgba(229, 9, 20, 0.4);
+}
+
+#dl-title {
+    margin-top: 20px;
+    font-size: 1.8rem;
+    color: #000000;
+}
+
+/* Content & Table Styling */
+.content-side {
+    flex: 1.5;
+    min-width: 320px;
+}
+
+.section-title {
+    color: #e50914;
+    font-size: 1.6rem;
+    margin: 30px 0 15px 0;
+    text-align: left;
+    border-left: 6px solid #e50914;
+    padding-left: 15px;
+}
+
+.dl-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #111;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.dl-table th {
+    background: #e50914;
+    color: #fff;
+    padding: 15px;
+    text-align: left;
+    font-weight: 500;
+}
+
+.dl-table td {
+    padding: 15px;
+    border-bottom: 1px solid #222;
+    font-size: 0.95rem;
+}
+
+.dl-btn {
+    background: #e50914;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.dl-btn:hover {
+    background: #fff;
+    color: #000;
+}
+
+/* Ad Placeholder */
+.ad-slot {
+    background: rgba(255, 255, 255, 0.03);
+    /* border: 1px dashed #444; */
+    height: 90px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #555;
+    font-size: 0.75rem;
+}
+
+@media (max-width: 850px) {
+    .main-container {
+        padding: 40px 5%;
+    }
+
+    .poster-side {
+        max-width: 100%;
+    }
+}
+
+.season-container {
+    display: flex;
+    gap: 10px;
+    margin: 15px 0;
+    flex-wrap: wrap; /* Mobile friendly */
+}
+
+.season-btn {
+    background: #222;
+    color: white;
+    border: 1px solid #444;
+    padding: 8px 15px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.season-btn.active {
+    background: #474747; /* Red for active season */
+    border-color: #867778;
+}
+
+.season-btn:hover {
+    background: #333;
+    border-color: #0e0d0d;
+}

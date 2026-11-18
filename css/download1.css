@@ -1,0 +1,157 @@
+body {
+    background: #ffffff;
+    color: rgb(17, 0, 255);
+    text-align: center;
+    font-family: 'Rubik', sans-serif;
+}
+
+/* Ads Placeholder Styling */
+.ad-slot {
+    background: rgba(255, 255, 255, 0.05);
+    /* border: 1px dashed #444; */
+    margin: 20px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #666;
+    font-size: 0.8rem;
+}
+
+.ad-top {
+    width: 90%;
+    height: 90px;
+}
+
+.ad-side {
+    width: 300px;
+    height: 250px;
+}
+
+.ad-bottom {
+    width: 90%;
+    height: 150px;
+}
+
+/* Timer Circle */
+.timer-container {
+    margin: 40px auto;
+    position: relative;
+    width: 120px;
+    height: 120px;
+}
+
+.circle-svg {
+    transform: rotate(-90deg);
+    width: 120px;
+    height: 120px;
+}
+
+.circle-bg {
+    fill: none;
+    stroke: #222;
+    stroke-width: 8;
+}
+
+.circle-progress {
+    fill: none;
+    stroke: #e1e509;
+    stroke-width: 8;
+    stroke-dasharray: 314;
+    stroke-dashoffset: 0;
+    transition: stroke-dashoffset 1s linear;
+}
+
+.timer-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* Buttons */
+.btn-container {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.dl-btn {
+    padding: 15px 40px;
+    border-radius: 50px;
+    border: none;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: not-allowed;
+    background: #333;
+    color: #888;
+    transition: 0.3s;
+}
+
+.dl-btn.active {
+    background: #e50914;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 0 20px rgba(229, 9, 20, 0.5);
+}
+
+.status-msg {
+    color: #aaa;
+    margin-bottom: 5px;
+}
+
+/* --- Lurus TV Ads Responsive Fix --- */
+
+/* 1. Poore ad container ko center karo aur bahar na nikalne do */
+.ad-slot {
+    width: 100% !important;
+    max-width: 100vw;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    overflow: hidden !important;
+    margin: 10px 0px;
+}
+
+/* 2. Top Banner (728x90) Fix: Mobile par scale chota karega */
+@media screen and (max-width: 768px) {
+
+    .ad-top iframe,
+    .ad-top ins,
+    .ad-top script {
+        transform: scale(0.45) !important;
+        /* Thoda aur chota kiya taaki fit aaye */
+        transform-origin: center center !important;
+        position: absolute !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+        
+    }
+
+    .ad-top {
+        height: 50px;
+        /* Scaling ke baad extra space hatane ke liye */
+    }
+
+    .ad-bottom {
+        display: none !important;
+        /* Mobile par ad gayab ho jayega */
+    }
+
+    /* Square Ads ko mobile par ek ke niche ek dikhane ke liye */
+    div[style*="display: flex"] {
+        flex-direction: column !important;
+        align-items: center !important;
+    }
+
+
+}
+
+/* 3. Bottom Native Banner Fix */
+.ad-bottom div {
+    max-width: 100% !important;
+    width: 100% !important;
+}
